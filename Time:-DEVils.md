@@ -49,7 +49,7 @@
   <tr>
     <td><strong>Parágrafo 2</strong></td>
     <td>Parágrafo sobre as aulas do dia 26/03 e 28/03</td> 
-    <td align="center"><strong>29/03/2018</strong></td> 
+    <td align="center"><strong>02/04/2018</strong></td> 
     <td>Link</td>
   </tr>
 </table>
