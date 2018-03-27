@@ -1,0 +1,60 @@
+
+<BODY>
+   <head>
+     <h1 align="center">DEVils</h1>
+   </head>
+
+   <br>
+
+   <div align="center">
+        <img src="https://scontent.fsdu5-1.fna.fbcdn.net/v/t34.0-12/29549967_2154191981288082_1093814728_n.png?_nc_cat=0&oh=1f2895e8dad3d7916add57e3204e4c1c&oe=5ABCD109" alt="timeDEVils">
+   </div>
+   <br> 
+   <br>
+    <div>
+        <h1 align="center">Sobre</h1>
+          <ul>
+            <li><strong>Integrantes: </strong>Gabriel Ribas, Igor Trotte, Matheus Martins e Ricardo Soares</li>
+            <li><strong>Objetivo: </strong>Desenvolver uma componente de customização de relatórios para o Software público <i>i-Educar</i> passando pela fase de análise de requisitos, codificação, documentação e testes.</li>
+            <li><strong>Professores: </strong>Eber Assis Schmitz e Luis Felipe Coimbra Costa</li>
+          </ul>
+
+   </div>
+   <br> 
+   <hr>
+   <br>
+
+   <div>
+         <h2>Tarefas desenvolvidas pelo grupo</h2>
+     <table>
+  <tr>
+    <th><u>Tarefa</u></th>
+    <th><u>Descrição</u></th>
+    <th><u>Data de Entrega</u></th> 
+    <th><u>Link</u></th>
+  </tr>
+  <tr>
+    <td><strong>Parágrafo 1</strong></td>
+    <td>Parágrafo sobre Desenvolvimento Ágil, Scrum Master e Requisitos</td>
+    <td align="center"><strong>21/03/2018</strong></td> 
+    <td><a href="https://drive.google.com/open?id=165uXumuy6T65srN-3Ez0tEyVxGLmpSbj">Link</a></td>
+  </tr>
+  <tr>
+    <td><strong>PMCanvas</strong></td>
+    <td>Preenchimento do modelo Canvas com base no projeto da disciplina</td> 
+    <td align="center"><strong>26/03/2018</strong></td> 
+    <td><a href="https://drive.google.com/open?id=1s5qs_uX-PYl-iHA7IqinMaU-bJA5dQVU">Link</a></td>
+  </tr>
+  
+  <tr>
+    <td><strong>Parágrafo 3</strong></td>
+    <td>Parágrafo sobre as aulas do dia 26/03 e 28/03</td> 
+    <td align="center"><strong>29/03/2018</strong></td> 
+    <td>Link</td>
+  </tr>
+</table>
+   </div>
+</body>
+
+
+
