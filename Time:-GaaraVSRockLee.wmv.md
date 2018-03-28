@@ -1,7 +1,11 @@
 
 ![Gaara vs Rock Lee](https://i.imgur.com/xesB8Zp.png)
 # Informações
-# Membros 
+Essa sessão é reservada para o grupo GaaraVSRockLee.wmv, da disciplina Fundamentos de Engenharia de Software ministrada em 2018.1 da Universidade Federal do Rio de Janeiro.
+
+Aqui relataremos os conhecimentos obtidos durante as principais etapas do processo de desenvolvimento de software visto ao longo do curso, além das aulas lecionadas pelos professores **Eber Assis Schmidt** e **Luis Felipe Coimbra Costra**.
+
+# Alunos envolvidos 
    * Gabriel Aureo de Oliveira Campos 
    * Henrique Vermelho de Toledo 
    * Matheus Vinicius da Silva de Figueiredo
