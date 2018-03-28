@@ -1,5 +1,5 @@
 # TEDD 
- Desenvolvendo sempre bit a bit
+ Desenvolvendo sempre bit a bit   (Logo oficial em produção)
 
 <a href="https://i.imgur.com/yIylEAl.png">
   <img src="https://imgur.com/yIylEAll.png" />
