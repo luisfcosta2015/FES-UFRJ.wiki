@@ -13,7 +13,7 @@
 Os links concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 
 * [*Métodos Ágeis, Scrum e Análise de Requisitos*](goo.gl/Qp6Mvm) 
-* [*Canvas e Modelos de Desenvolvimento de Projetos (em construção!)*](about:blank)
+* [*Processo de Software e Canvas*](goo.gl/cSvbDn)
 
 ***
 
