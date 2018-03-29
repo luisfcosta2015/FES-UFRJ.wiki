@@ -18,11 +18,12 @@
    * Desenvolvimento de plugin para customização de relatórios para o software [*i-Educar*](https://github.com/ieducar/ieducar).
 
 # Conteúdo
-  * Os conteúdos produzidos serão colocados aqui.
+  ### Os conteúdos produzidos serão colocados aqui.
 1. Trello do time: [*Link*](https://trello.com/b/wgoayWYq/canvas)
-2. Relatórios 
 
-  | Relatorio 1 | Link |
-  * Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
+2. Relatórios 
+Relatório 1 - Link
+  
+Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
 
 ***
