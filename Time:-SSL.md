@@ -13,7 +13,7 @@ Inspirados pela Sociedade do Anel (de O Senhor dos Anéis) e pela movimento do s
 
 
 ### Membros Improváveis
-Nossa equipe não foi criada, ela simplesmente nasceu. Não tínhamos a mínima intenção de formar um grupo, alguns de nós nem sequer se conheciam. Porém, com tudo para dar errado por falta de entrosamento, nós demos super certo. temos não apenas um grupo mas um time, um clã. Estamos sempre dando apoio e nos motivando, para que os objetivos sejam cumpridos. Todos do Time são muito focados e cada um tem habilidades importantes que juntas tornam nosso Clã imbatível.
+Nossa equipe não foi criada, ela simplesmente nasceu. Não tínhamos a mínima intenção de formar um grupo, alguns de nós nem sequer se conheciam. Porém, com tudo para dar errado por falta de entrosamento, nós demos super certo. Temos não apenas um grupo mas um time, um clã. Estamos sempre dando apoio e nos motivando, para que os objetivos sejam cumpridos. Todos do Time são muito focados e cada um tem habilidades importantes que juntas tornam nosso Clã imbatível.
 
 
 ### A Meta
