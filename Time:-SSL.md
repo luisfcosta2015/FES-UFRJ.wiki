@@ -4,4 +4,4 @@
 * Caio Rodrigues
 * Henrique Fernandes
 * Giovani Oliveira
-* Níkolas
+* Níkolas Pimentel
