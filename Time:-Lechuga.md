@@ -25,7 +25,7 @@
 
 Relatório 1 - Link
 
-3. Canvas Online: [*Link*](https://app.projectcanvas.online/#/board/5abd61da65dbf90400334fb3)
+3. Canvas Online: [*Link*](https://app.projectcanvas.online/#/board/5abd61da65dbf90400334fb3) (Link não disponível ao público :( ) 
   
 Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
 
