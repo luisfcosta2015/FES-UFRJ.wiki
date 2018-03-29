@@ -1,5 +1,7 @@
 # SSL - Sociedade do Software Livre
 
+![Sociedade do Software Livre](https://i.imgur.com/zr6YiYz.jpg)
+
 ## Membros
 * Filipe Ramalho
 * Caio Rodrigues
