@@ -43,6 +43,6 @@
     <td> Mapa Mental </td>
     <td> Criar um mapa mental afim de gerenciar melhor o projeto tendo em mente suas necessidades e componentes</td>
     <td> 02/04 </td>
-    <td><a href=""> Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Atividades/relatorio_customizavel.png"> Link</a></td>
   </tr>
 </table>
