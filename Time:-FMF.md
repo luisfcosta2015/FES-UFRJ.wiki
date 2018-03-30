@@ -15,6 +15,6 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 |:---:|:---:|:---:|
 |  Reação 1 |  26/03 | [Link]() |
 |  Reação 2 | 28/03  | [Link]() |
-|  Canvas | 02/04  |  [Link]() |
-| Reação 3  |  26/03 |  [Link]() |
+|  Canvas | 26/03  |  [Link]() |
+| Reação 3  |  02/04 |  [Link]() |
 |  Mapa mental | 02/04  | [Link]() | 
