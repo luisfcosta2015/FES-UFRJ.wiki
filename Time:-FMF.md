@@ -11,10 +11,10 @@ Lucas Rampazzo, Matheus Panno, Lucca Martins Félix e Thiago Henrique Coelho
 Permitir a customização de relatórios (fonte, layout, etc) criados pela plataforma _I-Educar_, além de produzir algumas templates para facilitar a customização segundo algum padrão (boletim, lista de chamada, etc).
 
 
-|  Tarefa | Data de Entrega | Link   |
+|  Tarefa | Data de Entrega | [Link]  |
 |:---:|:---:|:---:|
-|  Reação 1 |  26/03 | Link |
-|  Reação 2 | 28/03  | Link  |
-|  Canvas | 02/04  |  Link  |
-| Reação 3  |  26/03 |  Link  |
-|  Mapa mental | 02/04  | Link  | 
+|  Reação 1 |  26/03 | [Link] |
+|  Reação 2 | 28/03  | [Link]  |
+|  Canvas | 02/04  |  [Link]  |
+| Reação 3  |  26/03 |  [Link]  |
+|  Mapa mental | 02/04  | [Link]  | 
