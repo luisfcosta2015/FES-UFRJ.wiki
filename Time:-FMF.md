@@ -17,4 +17,4 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 |  Reação 2 | 28/03  | [Link]() |
 |  Canvas | 26/03  |  [Link]() |
 | Reação 3  |  02/04 |  [Link]() |
-|  Mapa mental | 02/04  | [Link]() | 
+|  Mapa mental | 02/04  | [Link](https://www.goconqr.com/pt-BR/p/13050526-Relat-rio-Customiz-vel---FMF-mind_maps) | 
