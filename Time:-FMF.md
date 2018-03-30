@@ -2,10 +2,10 @@
 
 A equipe FMF (Fundação Mábio Farinho), popularmente conhecida como Mábio Farinho Foundation, foi fundada em 14 de Março de 2018 por 4 integrantes da UFRJ, com o intuito de desenvolver um software que facilite a manipulação de dados por algumas escolas do Brasil.
 
-# Integrantes do time
+### Integrantes do time
 
 Lucas Rampazzo, Matheus Panno, Lucca Martins Félix e Thiago Henrique Coelho
 
-# Objetivo
+### Objetivo
 
 Permitir a customização de relatórios (fonte, layout, etc) criados pela plataforma _I-Educar_, além de produzir algumas templates para facilitar a customização segundo algum padrão (boletim, lista de chamada, etc).
