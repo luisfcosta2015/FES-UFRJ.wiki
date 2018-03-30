@@ -30,7 +30,7 @@ Relatório 2: Processo de Software e Canvas - [*Link*](https://www.canva.com/des
 
 ### 3. Canvas Online: 
 [*Link*](https://app.projectcanvas.online/#/board/5abd61da65dbf90400334fb3) (Link não disponível ao público :( ) 
-  
+### *Extras:
 Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
 
 ***
