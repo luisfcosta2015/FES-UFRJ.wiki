@@ -13,8 +13,8 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 
 |  Tarefa | Data de Entrega | Link   |
 |:---:|:---:|:---:|
-|  Reação 1 |  26/03 |   |
-|  Reação 2 | 28/03  |   |
-|  Canvas | 02/04  |  
-| Reação 3  |  26/03 |    |
-|  Mapa mental | 02/04  |   | 
+|  Reação 1 |  26/03 | Link |
+|  Reação 2 | 28/03  | Link  |
+|  Canvas | 02/04  |  Link  |
+| Reação 3  |  26/03 |  Link  |
+|  Mapa mental | 02/04  | Link  | 
