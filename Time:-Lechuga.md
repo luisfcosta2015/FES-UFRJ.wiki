@@ -22,10 +22,10 @@
 ### 1. Trello do time: 
 [*Link*](https://trello.com/b/wgoayWYq/canvas)
 
-### 3. Canvas Online: 
+### 2. Canvas Online: 
 [*Link*](https://app.projectcanvas.online/#/board/5abd61da65dbf90400334fb3) (Link não disponível ao público :( ) 
 
-### 2. Relatórios 
+### 3. Relatórios 
 
 Relatório 1: Scrum e o Manifesto Ágil - [*Link*](https://www.canva.com/design/DACzb8riaqo/6u8QSGoGYH_ot6c-G2pPHg/view?utm_content=DACzb8riaqo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
 
