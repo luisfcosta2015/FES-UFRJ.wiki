@@ -1,0 +1,29 @@
+![](https://i.imgur.com/kOOwkhm.jpg)
+
+# Informações
+
+Somos o grupo Celta 80 km/h e nossa missão é absorver todas as lições das aulas de Fundamentos de Engenharia de Software  ministradas em 2018.1 na Universidade Federal do Rio de Janeiro e transformá-las em um plug-in sensacional para a plataforma i-Educar. A plataforma já é implementada em centenas de escolas da rede pública por todo o Brasil e saber que nosso trabalho pode melhorar de certo modo a educação do nosso país nos motiva. 
+
+Vamos expor aqui todo o nosso progresso na elaboração do plug-in, resumindo aulas e gerando subprodutos que irão nos auxiliar na montagem do projeto sempre que requisitado por nosso orientador, Luis Felipe Coimbra Costa. Esta página também servirá como uma central para toda outra informação pertinente a cerca do projeto supracitado. 
+
+***
+
+# Equipe
+* Gabriel Dias da Silva Mattos
+* Joyce de Sant'Anna Brum 
+* Luis Felipe Coimbra Costa
+* Thiago Outeiro Pereira Damasceno
+* Vitor Mattos Milioni
+
+# Objetivo
+Desenvolver uma extensão para formatar relatórios gerados pelo software livre _i-Educar_.
+
+***
+
+# Delivarables
+
+| Produto  | Descrição | Entrega | Disponível em |
+| ------------- | ------------- | ------------- | ------------- |
+| Resumo I  | Resume aulas dos dias 19-21/03. Sobre manifesto ágil e scrum.  | 26/mar | Link |
+| Resumo II  | Resume aulas dos dias 26-28/03. Sobre processo de software e _Canvas_.  | 02/abr | Link |
+| Resumo III  | Resume a aula do dia 04/04. Assunto ainda a ser discutido.  | 09/abr | Link |
