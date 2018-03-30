@@ -1,0 +1,51 @@
+
+<h1 align="center"> XtremeGoHorse </h1>
+<div align="center">
+    <img src="https://static.turbosquid.com/Preview/2014/07/10__08_04_03/1.jpg3b6e072a-24b1-459b-8b6a-ad434e77bdb2Original.jpg" alt="logo">
+</div>
+<h2> Sobre o projeto </h2>
+
+<p align="justify"> O grupo XtremeGoHorse, conhecido pela sua sigla XGH foi formado por 4 alunos da disciplina de Fundamentos da Engenharia de Software, do período de 2018.1.</p>
+<p align="justify"> Seus membros tem como meta aprender as tecnologias de desenvolvimento ágil e as usar para desenvolver as tarefas da matéria. Porém, como segunda opção caso a meta de errado, eles podem sempre recorrer ao método XtremeGoHourse de produção, pois nada é mais veloz.</p>
+<p align="justify"> No momento, usamos nosso<a href="https://trello.com/b/Bs6L98UC/xtremegohorse">Trello</a> como a principalforma de manter o grupo organizado, bem como mantemos o contatopelo Telegram do grupo.</p>
+<p> A filosofia que move o grupo pode ser encontrada em <a href="http://sou.gohorseprocess.com.br/extreme-go-horse-xgh/">Extreme Go Horse.</p>
+
+<h2> Equipe XGH </h2>
+<ul> André Cordeiro Santos - <a href="#"> GitHub </a></ul>
+<ul> Gabriel Silva Pereira - <a href="#"> GitHub </a></ul>
+<ul> Matheus Souza Feitosa - <a href="#"> GitHub </a></ul>
+<ul> Victor Ribeiro Pires - <a href="https://github.com/slowhusky"> GitHub </a></ul>
+
+<h2> Lista de Entregáveis </h2>
+<table style="width:100%">
+  <tr>
+    <th>Atividade</th>
+    <th>Descrição</th>
+    <th>Data de entrega</th>
+    <th> Acesse </th>
+  </tr>
+  <tr>
+    <td>Reação 1</td>
+    <td>Reação ao conteúdo passado na semana de 19/03-21/03. Sendo sobre metodologia ágil e canvas</td>
+    <td>26/03</td>
+    <td> <a href="#">Link</a> </td>
+  </tr>
+  <tr>
+    <td>Canvas</td>
+    <td>Entrega do Project Model Canvas seguindo os conhecimentos e debates em sala</td>
+    <td> 26/03</td>
+    <td><a href="#">Link</a></td>
+  </tr>
+  <tr>
+    <td> Reação 2</td>
+    <td> Parágrafo abordando os temas debatidos na semana do dia 26/03-28/03, sobre a ferramenta trello, o github, Mapa mental e a correção e revisão do Canvas entregue</td>
+    <td> 02/04 </td>
+    <td><a href="#">Link</a></td>
+  </tr>
+  <tr>
+    <td> Mapa Mental </td>
+    <td> Criar um mapa mental afim de gerenciar melhor o projeto tendo em mente suas necessidades e componentes</td>
+    <td> 02/04 </td>
+    <td><a href="#"> Link</a></td>
+  </tr>
+</table>
