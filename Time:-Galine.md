@@ -1,5 +1,5 @@
 <h1 align="center"> Galine </h1>
-(<a href="https://ibb.co/fk2MAS"><img src="https://preview.ibb.co/cZszx7/Galine_TITLE.png" alt="Galine_TITLE" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free ebay picture hosting</a><br />)
+(<a href="https://ibb.co/fk2MAS"><img src="https://preview.ibb.co/cZszx7/Galine_TITLE.png" alt="Galine_TITLE" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />)
 
 <h2> Sobre o projeto </h2>
 
