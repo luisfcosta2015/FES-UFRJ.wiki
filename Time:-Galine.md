@@ -51,7 +51,7 @@
 <br>
 
 <h1> Mapa Mental </h1>
-<a href="https://ibb.co/in7k4n"><img src="https://preview.ibb.co/c0tQ4n/relatorio_customizavel.png" alt="relatorio_customizavel" border="0"></a>"
+<a href="https://ibb.co/in7k4n"><img src="https://preview.ibb.co/c0tQ4n/relatorio_customizavel.png" alt="relatorio_customizavel" border="0"></a>
 
 <h1> Canvas do Projeto </h1>
 <a href="https://ibb.co/ch9yPn"><img src="https://preview.ibb.co/iW61c7/photo5044134769700481004.jpg" alt="photo5044134769700481004" border="0"></a><br />
