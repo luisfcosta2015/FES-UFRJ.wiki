@@ -25,7 +25,7 @@
     <td>Reação 1</td>
     <td>Reação ao conteúdo passado na semana de 19/03-21/03. Sendo sobre metodologia ágil e canvas</td> 
     <td>26/03</td>
-    <td> <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-rea%C3%A7%C3%A3o-da-semana-1903---2103--">Link</a> </td>
+    <td> <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-rea%C3%A7%C3%A3o-da-semana-1903---2103-">Link</a> </td>
   </tr>
   <tr>
     <td>Canvas</td>
