@@ -1,4 +1,5 @@
 <h1 align="center"> Galine </h1>
+![Imagem do Time](https://ibb.co/fk2MAS)
 
 <h2> Sobre o projeto </h2>
 
