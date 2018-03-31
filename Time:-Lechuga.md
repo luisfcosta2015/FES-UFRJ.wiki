@@ -22,8 +22,8 @@
 ### 1. Trello do time: 
 [*Link*](https://trello.com/b/wgoayWYq/canvas)
 
-### 2. Canvas Online: 
-[*Link*](https://www.canva.com/design/DACziormCdM/OHDPkj8JUkShXy8LOo7vIg/view?utm_content=DACziormCdM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton) (Não têm post-its mas pode ser editado :) ) 
+### 2.Nosso Canvas: 
+[*Link*](https://www.canva.com/design/DACziormCdM/OHDPkj8JUkShXy8LOo7vIg/view?utm_content=DACziormCdM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton) 
 
 ### 3. Relatórios 
 
