@@ -25,13 +25,13 @@
     <td>Reação 1</td>
     <td>Reação ao conteúdo passado na semana de 19/03-21/03. Sendo sobre metodologia ágil e canvas</td> 
     <td>26/03</td>
-    <td> <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/_edit#-rea%C3%A7%C3%A3o-da-semana-1903---2103-">Link</a> </td>
+    <td> <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-rea%C3%A7%C3%A3o-da-semana-1903---2103--">Link</a> </td>
   </tr>
   <tr>
     <td>Canvas</td>
     <td>Entrega do Project Model Canvas seguindo os conhecimentos e debates em sala</td>
     <td> 26/03</td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/_edit#-canvas-do-projeto-">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-canvas-do-projeto-">Link</a></td>
   </tr>
   <tr>
     <td> Reação 2</td>
@@ -43,7 +43,7 @@
     <td> Mapa Mental </td>
     <td> Criar um mapa mental afim de gerenciar melhor o projeto tendo em mente suas necessidades e componentes</td>
     <td> 02/04 </td>
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/_edit#-mapa-mental-"> Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-mapa-mental-"> Link</a></td>
   </tr>
 </table> 
 <br>
