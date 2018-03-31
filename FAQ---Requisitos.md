@@ -3,7 +3,7 @@ R:
 # 2.Quais tipos de relatório existem no I-Educar?
 R:
 # 3.Será necessário estudar e alterar alguma função, classe ou algorítmo na linguagem PHP?
-R:
+R: Segundo o gerente de desenvolvimento da i-Educar isso nem sequer pode ocorrer, uma vez que eles estão desenvolvendo uma nova versão da aplicação e alterar o que existe lá atrapalharia muito no processo deles. Além disso um dos requisitos do projeto é que ele seja em JAVA.
 # 4.É possível obter o contato de algum usuário do sistema(prefeitura, colégio...) para detalhar requisitos específicos?
 R:
 # 5.Onde é possível acessar documentos sobre o I-educar?
