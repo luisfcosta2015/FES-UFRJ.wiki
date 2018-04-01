@@ -30,7 +30,7 @@ O objetivo principal da equipe é construir uma aplicação de customização e 
 * Primeira Entrega:
   * Reação: Métodos Ágeis (https://docs.google.com/document/d/1nyxxlD2Dz3eiScpjZbIBgxlq-yibRUQw1o80RUTOITQ/edit)
 * Segunda Entrega:
-  * Canvas do Projeto.
+  * Canvas do Projeto.(https://drive.google.com/file/d/1_2dxdahsAUWJFpLIrdy7zJwnoFGxqhvR/view) - OBS: a linha do tempo não está igual ao original em papel por causa da estrutura do software utilizado.
 * Terceira Entrega:
   * Reação: Canvas GitHub e Trello (https://docs.google.com/document/d/1Lj-eI8C4FoIE50KB2jbTqWBCXpLgwbThzjvsAj77djo/edit)
   * Mapa Mental (https://drive.google.com/file/d/1yeHkN7Qcr-xRo6qQnNi1uZyFhfHPwFiT/view)
