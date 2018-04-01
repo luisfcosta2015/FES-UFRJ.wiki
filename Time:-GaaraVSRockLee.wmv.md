@@ -18,6 +18,7 @@ Os links concedem permissão para comentários, agradecemos quaisquer observaç�
 
 * [*Métodos Ágeis, Scrum e Análise de Requisitos*](goo.gl/Qp6Mvm) 
 * [*Processo de Software e Canvas*](goo.gl/cSvbDn)
+* [*Mapa Mental*](https://i.imgur.com/4OfYltd.png)
 
 ***
 
