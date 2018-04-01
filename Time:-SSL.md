@@ -25,3 +25,12 @@ O objetivo principal da equipe é construir uma aplicação de customização e 
 * Obtenção de boa Nota
 * Aprender na prática as técnicas de Engenharia de Software para que tenhamos a capacidade e segurança de aplicá-las sem receio em nossas carreiras.
 * Entendimento da relação com o cliente e aproveitamento da comunicação com vários especialistas.
+
+## Entregas
+* Primeira Entrega:
+  * Reação: Métodos Ágeis (https://docs.google.com/document/d/1nyxxlD2Dz3eiScpjZbIBgxlq-yibRUQw1o80RUTOITQ/edit)
+* Segunda Entrega:
+  * Canvas do Projeto.
+* Terceira Entrega:
+  * Reação: Canvas GitHub e Trello (https://docs.google.com/document/d/1Lj-eI8C4FoIE50KB2jbTqWBCXpLgwbThzjvsAj77djo/edit)
+  * Mapa Mental (https://drive.google.com/drive/folders/172Sl0Yg-xSM3Y80GEHh3iPpWCUlRV6NS)
