@@ -38,7 +38,7 @@
     <td> Reação 2</td>
     <td> Parágrafo abordando os temas debatidos na semana do dia 26/03-28/03, sobre a ferramenta trello, o github, Mapa mental e a correção e revisão do Canvas entregue</td>
     <td> 02/04 </td>
-    <td><a href="">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-rea%C3%A7%C3%A3o-da-semana-2603---2803-">Link</a></td>
   </tr>
   <tr>
     <td> Mapa Mental </td>
@@ -50,7 +50,7 @@
     <td> Reação 3 </td>
     <td> Parágrafo com relação aos conteúdos dados em sala nos dia 02/04 e 04/04 </td>
     <td> 09/04 </td>
-    <td><a href=""> Link </a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-rea%C3%A7%C3%A3o-da-semana-0204---0404-"> Link </a></td>
 </table> 
 <br>
 <br>
