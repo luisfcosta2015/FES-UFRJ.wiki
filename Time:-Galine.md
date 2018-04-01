@@ -46,18 +46,30 @@
     <td> 02/04 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-mapa-mental-"> Link</a></td>
   </tr>
+  <tr>
+    <td> Reação 3 </td>
+    <td> Parágrafo com relação aos conteúdos dados em sala nos dia 02/04 e 04/04 </td>
+    <td> 09/04 </td>
+    <td><a href=""> Link </a></td>
 </table> 
 <br>
 <br>
 <br>
 
 <h1> Mapa Mental </h1>
-<a href="https://ibb.co/in7k4n"><img src="https://preview.ibb.co/c0tQ4n/relatorio_customizavel.png" alt="relatorio_customizavel" border="0"></a>
+<a href="https://ibb.co/isk4X7"><img src="https://preview.ibb.co/nE6pzn/Relat_rio_Customiz_vel.png" alt="Relat_rio_Customiz_vel" border="0"></a>
 
 <h1> Canvas do Projeto </h1>
 <a href="https://ibb.co/ch9yPn"><img src="https://preview.ibb.co/iW61c7/photo5044134769700481004.jpg" alt="photo5044134769700481004" border="0"></a><br />
 
 <h1> Parágrafos</h1>
+
+<h2> Reação da semana 02/04 - 04/04 </h2>
+<p align="justify"></p>
+
+<h2> Reação da semana 26/03 - 28/03 </h2>
+<p align="justify">Na segunda-feira, 26/03, no inicio da aula fomos apresentados de maneira formal à ferramenta Trello. Uma vez que o Professor Luis Felipe nos mostrou como exemplo um board de um projeto que trabalhou, nos mostrando o conceito de boards, cards, backlog, sprints e também dando dicas de como poderíamos organizar o nosso com cores e os possíveis cards, sendo esses: um para o backlog, outro para sprint atual, um para “fazendo”, testes e “feito”. Em seguido o professor abriu conosco a página do GitHub, nos instruindo a criar uma wiki para cada time e mostrando exemplos de como deveria ser feito, e também mostrando tutoriais para lermos afim da turma se familiarizar mais com o ambiente do git e seus comandos. E de forma a concluir a aula, tivemos um momento de interdisciplinaridade de filosofia e literatura com desenvolvimento de Software, com o Luis nos mostrando conceitos e principais traços dos movimentos literários do Renascimento e Modernismo.
+Já na quarta-feira, 28, a aula começou com uma introdução e um pouco da história a respeito da linguagem Java, explicando sua origem e história. Em seguida passamos para a etapa de correções e arrumações do Canvas a partir das dicas e toques do Professor Luis. Nossa equipe recebeu destaque no campo do SMART Objective e tivemos que dar mais atenção aos campos de Linha do Tempo e Requisitos, por estarem deficientes.</p>
 
 <h2> Reação da semana 19/03 - 21/03 </h2>
 <p align="justify"> O modelo de Desenvolvimento Ágil lida, principalmente, com a problemática do escopo em projetos de desenvolvimentode software. Em modelos clássicos de desenvolvimento em cascata o escopo é fixamente decidido após serem levantados todos os requisitos do cliente de apenas uma só vez. Porém, devido a própria natureza do software como produto, a mudança nas necessidades (tanto de componentes essenciais a serem incluídos, quanto de inúteis a serem removidos) do projeto é um fênomeno quase garantido. Os modelos ágeis resolvem esse impasse através do desenvolvimento iterativo e incremental: iterativo no sentido de acompanhamento cíclico e constante do cliente na forma de entregas periódicas; e incremental uma vez que as partes do produto são desenvolvidas separadamente, integrando mais facilmente com o todo. Para nosso projeto para a plataforma i-educar, optamos por usar o SCRUM como metodologia de desenvolvimento. Para isso, criaremos e manteremos um BACKLOG composto de tarefas pequenas que possam ser completadas em um tempo fixo de tempo por membros diferentes, que também serão modificadas de acordo com os requisitos levantados no encontro com o cliente e as dificuldades que tivermos ao longo do processo. Essas serão então ordenadas por prioridade e passaram a compor uma SPRINT, períodos de uma semana nos quais serão resolvidas e integradas ao projeto como um todo, ajustando o todo sempre que necessário e realizando testes. Esperamos que, com a sequência de Sprints, possamos constantemente entregar um produto funcional que traga à tona novas oportunidades de melhorarmos o produto final. </p>
