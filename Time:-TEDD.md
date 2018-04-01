@@ -15,6 +15,8 @@ Fomos colocados diante de um cenário real que consiste basicamente em um proble
 
 Nosso objetivo principal é a busca pelo conhecimento nos métodos ágeis e sua aplicação para desenvolver um componente externo (um Plugin ou API) que permitirá ao cliente customizar os relatórios de acordo com suas necessidades. Todo o desenvolvimento será feito em Java com o auxílio da ferramenta Trello (personalizado para funcionar como Canvas para a equipe). Todo o processo de desenvolvimento estará documentado nesta Wiki, tais como os códigos e ideias que venham a surgir.
 
+Segue o link do nosso mapa mental: https://www.goconqr.com/pt-BR/p/13074775?utm_campaign=Auto+Gen+emails&utm_medium=Email&utm_source=SendGrid
+
 
 ### Membros do Time
 
