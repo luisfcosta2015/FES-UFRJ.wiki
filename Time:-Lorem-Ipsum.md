@@ -27,7 +27,7 @@ Desenvolver um componente para o software I-Educar para gerar relatórios custom
 ## Entregáveis
 
 | Entregável    | Descrição     | Data de Entrega |
-|:------------- |:------------- | :-----:|
+|:---------------- |:------------- | :-----:|
 | [Reação a aula 1](https://docs.google.com/document/d/1XZHq1jVzM3hhC3EFbT5Ynmz09sAzqRIoOhR8EreGrjM/edit?usp=sharing) | Texto de até 250 palavras sobre as aulas com os temas: métodos ágeis e SCRUM | 26/03/2018 |
 | Plano de projeto | Project Model Canvas do projeto de componente | 26/03/2018 |
 | Reação à aula 2 | Texto de até 250 palavras sobre as aulas com os temas: processos de software e canvas | 02/04/2018 |
