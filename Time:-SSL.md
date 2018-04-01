@@ -33,4 +33,4 @@ O objetivo principal da equipe é construir uma aplicação de customização e 
   * Canvas do Projeto.
 * Terceira Entrega:
   * Reação: Canvas GitHub e Trello (https://docs.google.com/document/d/1Lj-eI8C4FoIE50KB2jbTqWBCXpLgwbThzjvsAj77djo/edit)
-  * Mapa Mental (https://drive.google.com/drive/folders/172Sl0Yg-xSM3Y80GEHh3iPpWCUlRV6NS)
+  * Mapa Mental (https://drive.google.com/file/d/1yeHkN7Qcr-xRo6qQnNi1uZyFhfHPwFiT/view)
