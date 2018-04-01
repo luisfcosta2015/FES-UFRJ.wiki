@@ -12,7 +12,7 @@ Vamos expor aqui todo o nosso progresso na elaboração do plug-in, resumindo au
 * Gabriel Dias da Silva Mattos: _Desenvolvedor e Relações Públicas (Música)_
 * Joyce de Sant'Anna Brum : _Scrum Master (Co-piloto)_
 * Luis Felipe Coimbra Costa : __Product Owner (Carona)__ 
-* Thiago Outeiro Pereira Damasceno: _Designer (GRS)_
+* Thiago Outeiro Pereira Damasceno: _Designer (GPS)_
 * Vitor Mattos Milioni: _Desenvolvedor (Piloto)_
 
 # Objetivo
