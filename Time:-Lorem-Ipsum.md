@@ -1,0 +1,34 @@
+<div align="center">
+   <h1>Lorem Ipsum</h1>
+</div>
+
+![Lorem Ipsum](http://www.quelinka.com/wp-content/uploads/2017/05/Lorem.jpg)
+
+## Sobre
+Página dedicada ao grupo *Lorem Ipsum* da disciplina de Fundamentos de Engenharia de Software da Universidade Federal do Rio de Janeiro para o período de 2018.1.
+
+O time utilizará esta seção para publicar os avanços no projeto, bem como os entregáveis de cada etapa.
+
+## Equipe
+
+* Daniel Lopes
+* João Felipe
+* Hiromi Kame
+* François Boechat
+
+## Objetivo
+
+Desenvolver um componente para o software I-Educar para gerar relatórios customizáveis e, durante o processo, aprender sobre o planejamento e desenvolvimento de software.
+
+## Links
+* [Board de desenvolvimento do projeto](https://trello.com/b/VM3oBICK/relat%C3%B3rio-customizado)
+* [Board com o Canvas](https://trello.com/b/CSF4hwIR/plano-de-projeto)
+
+## Entregáveis
+
+| Entregável    | Descrição     | Data de Entrega |
+|:------------- |:------------- | :-----:|
+| [Reação a aula 1](https://docs.google.com/document/d/1XZHq1jVzM3hhC3EFbT5Ynmz09sAzqRIoOhR8EreGrjM/edit?usp=sharing) | Texto de até 250 palavras sobre as aulas com os temas: métodos ágeis e SCRUM | 26/03/2018 |
+| Plano de projeto | Project Model Canvas do projeto de componente | 26/03/2018 |
+| Reação à aula 2 | Texto de até 250 palavras sobre as aulas com os temas: processos de software e canvas | 02/04/2018 |
+| Mapa mental | Mapa mental do projeto para identificar melhor suas componentes | 02/04/2018 |
