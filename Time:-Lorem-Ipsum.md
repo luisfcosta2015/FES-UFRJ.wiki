@@ -30,4 +30,4 @@ Desenvolver um componente para o software I-Educar para gerar relatórios custom
 | [Reação 1](https://docs.google.com/document/d/1XZHq1jVzM3hhC3EFbT5Ynmz09sAzqRIoOhR8EreGrjM/edit?usp=sharing) | Texto de até 250 palavras sobre as aulas com os temas: métodos ágeis e SCRUM | 26/03/2018 |
 | [Canvas](https://trello.com/b/CSF4hwIR/plano-de-projeto)| Project Model Canvas do projeto de componente | 26/03/2018 |
 | [Reação 2](https://docs.google.com/document/d/1Dscl2eZZ8I7OiVAJqjZ4DKy4nnZNpdnXE22G_eJFnME/edit?usp=sharing) | Texto de até 250 palavras sobre as aulas com os temas: processos de software e canvas | 02/04/2018 |
-| [Mapa mental](https://drive.google.com/file/d/1aUle-RANdqwsVGTaXVhiP4ZyiPYrKTR_/view?usp=sharing) | Mapa mental do projeto para identificar melhor suas componentes | 02/04/2018 |
+| [Mapa mental](https://www.goconqr.com/pt-BR/p/13078539-Relat-rios-Customizados-mind_maps) | Mapa mental do projeto para identificar melhor suas componentes | 02/04/2018 |
