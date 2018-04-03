@@ -12,7 +12,7 @@
 
 <h2> Equipe XGH </h2>
 <ul> André Cordeiro Santos - <a href="#"> GitHub </a></ul>
-<ul> Gabriel Silva Pereira - <a href="#"> GitHub </a></ul>
+<ul> Gabriel Silva Pereira - <a href="https://github.com/W1N3"> GitHub </a></ul>
 <ul> Matheus Souza Feitosa - <a href="#"> GitHub </a></ul>
 <ul> Victor Ribeiro Pires - <a href="https://github.com/slowhusky"> GitHub </a></ul>
 
@@ -46,6 +46,6 @@
     <td> Mapa Mental </td>
     <td> Criar um mapa mental afim de gerenciar melhor o projeto tendo em mente suas necessidades e componentes</td>
     <td> 02/04 </td>
-    <td><a href="#"> Link</a></td>
+    <td><a href="https://www.goconqr.com/pt-BR/p/13090447-Relatorio-Costumizavel-mind_maps"> Link</a></td>
   </tr>
 </table>
