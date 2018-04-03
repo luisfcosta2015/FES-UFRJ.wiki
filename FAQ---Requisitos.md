@@ -11,3 +11,5 @@ R: https://softwarepublico.gov.br/gitlab/i-educar/i-educar/wikis/instalando-iedu
 
 # 6.Há escolas no estado do Rio de Janeiro que utilizam o software?
 R: 
+# 7.Existe um diagrama Entidade-Relacionamento ou algo que facilite a interpretação do B.D. do i-Educar? Onde está?
+R: 
