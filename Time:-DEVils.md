@@ -55,7 +55,7 @@
 
 <tr>
     <td><strong>Mapa Mental</strong></td>
-    <td>-</td> 
+    <td>Mapa mental sobre o projeto da disciplina</td> 
     <td align="center"><strong>02/04/2018</strong></td> 
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#mapa-mental">Link</a></td>
   </tr>
