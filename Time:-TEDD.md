@@ -19,7 +19,7 @@ Nosso objetivo principal é a busca pelo conhecimento nos métodos ágeis e sua 
 
 Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualização e reunião das informações que temos no momento. 
 
-![](https://goo.gl/JL1MvQ)
+![](https://i.imgur.com/5QPbdMn.png)
 
 
 ### Membros do Time
