@@ -108,7 +108,7 @@ Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e ut
    <hr>
    <br>
 
-  <h1>PMCanvas</h1>
+  <h1 align="center">PMCanvas</h1>
   <img src="https://raw.githubusercontent.com/luisfcosta2015/FES-UFRJ/DEVils/Canvas/Canvas.jpeg" alt="Canvas">
   <img src="https://raw.githubusercontent.com/luisfcosta2015/FES-UFRJ/DEVils/Canvas/Canvas1.jpeg" alt="Canvas1">
 
