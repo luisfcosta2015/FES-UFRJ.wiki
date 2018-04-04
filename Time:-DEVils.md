@@ -43,7 +43,7 @@
     <td><strong>PMCanvas</strong></td>
     <td>Preenchimento do modelo Canvas com base no projeto da disciplina</td> 
     <td align="center"><strong>26/03/2018</strong></td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Trabalhos/Canvas.jpeg">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/tree/DEVils/Canvas">Link</a></td>
   </tr>
   
   <tr>
