@@ -77,6 +77,15 @@ Essa metodologia se consolidou nos últimos anos por atender as demandas de clie
 Em métodos tradicionais, todas as etapas do projeto são documentadas detalhadamente do início ao fim. Já no método ágil, é realizada em etapas curtas chamadas de iterações.
 Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e utilizados. 
 </p>
+<br>
+<ul>
+  <li><h2>Scrum e o Scrummaster</h2></li>
+</ul>
+
+<p>Em um projeto realizado utilizando o Scrum, a execução acontece em iterações, chamadas Sprints. Elas são ciclos de desenvolvimento que começam em uma reunião de planejamento (Sprint Planning) e terminam com outros dois eventos: a revisão da Sprint (Sprint Review); e a retrospectiva da Sprint (Sprint Retrospective). Um ponto interessante é que o desenvolvimento é acompanhado por reuniões diárias em pé (Daily Scrum).</p>
+<ul>
+  <li><h4>Scrum e o Scrummaster</h4></li>
+</ul>
 
 
    <br> 
