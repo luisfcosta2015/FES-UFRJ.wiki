@@ -43,7 +43,7 @@
     <td><strong>PMCanvas</strong></td>
     <td>Preenchimento do modelo Canvas com base no projeto da disciplina</td> 
     <td align="center"><strong>26/03/2018</strong></td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/tree/DEVils/Canvas">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#canvas">Link</a></td>
   </tr>
   
   <tr>
@@ -67,8 +67,18 @@
    <hr>
    <br>
 
+  <h1>Canvas</h1>
+  <img src="https://raw.githubusercontent.com/luisfcosta2015/FES-UFRJ/DEVils/Canvas/Canvas.jpeg" alt="Canvas">
+  <img src="https://raw.githubusercontent.com/luisfcosta2015/FES-UFRJ/DEVils/Canvas/Canvas1.jpeg" alt="Canvas1">
+
+   <br> 
+   <hr>
+   <br>
+
   <h1>Mapa Mental</h1>
   <img src="https://scontent-gig2-1.xx.fbcdn.net/v/t35.0-12/29995272_2162896163750997_264586662_o.png?_nc_cat=0&_nc_eui2=v1%3AAeGz1td5dNF6c8doh4saP1VdVPSDdRWLoNnh5on9okWbHRH7yDMiwhSJMre3RC4I-3cbbQR6eC2fUw4yDFmYqy1w2au6uDd2uzRlERfPnj3ncg&oh=35f25e4b1b0a09c6652d4feec77a6e8d&oe=5AC4A9D5" alt="Mapa Mental">
+
+
 
 </body>
 
