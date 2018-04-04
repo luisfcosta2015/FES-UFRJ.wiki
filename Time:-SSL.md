@@ -35,9 +35,8 @@ O crescimento da demanda por tecnologia de ponta e, consequentemente, aperfeiço
 
 * Segunda Entrega:
   * Canvas do Projeto.
-![Project Model Canvas](https://i.imgur.com/NiD7V3T.png)
-
-OBS: a linha do tempo não está igual ao original em papel por causa da estrutura do software utilizado.
+[![Project Model Canvas](https://i.imgur.com/NiD7V3T.png)](https://i.imgur.com/NiD7V3T.png)
+<br>OBS: a linha do tempo não está igual ao original em papel por causa da estrutura do software utilizado.
 * Terceira Entrega:
   * Reação: Canvas GitHub e Trello
 
