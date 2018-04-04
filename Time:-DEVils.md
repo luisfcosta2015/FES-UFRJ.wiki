@@ -50,7 +50,7 @@
     <td><strong>Parágrafo 2</strong></td>
     <td>Parágrafo sobre as aulas do dia 26/03 e 28/03</td> 
     <td align="center"><strong>02/04/2018</strong></td> 
-    <td>Link</td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#parágrafo-2">Link</a></td>
   </tr>
 
 <tr>
@@ -76,6 +76,12 @@
   <h1>PMCanvas</h1>
   <img src="https://raw.githubusercontent.com/luisfcosta2015/FES-UFRJ/DEVils/Canvas/Canvas.jpeg" alt="Canvas">
   <img src="https://raw.githubusercontent.com/luisfcosta2015/FES-UFRJ/DEVils/Canvas/Canvas1.jpeg" alt="Canvas1">
+
+   <br> 
+   <hr>
+   <br>
+
+  <h1>Parágrafo 2</h1>
 
    <br> 
    <hr>
