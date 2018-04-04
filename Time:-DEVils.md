@@ -86,6 +86,13 @@ Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e ut
   <li><strong><u>Scrum Master:</u></strong> O Scrum Master é um dos 3 papéis definidos para a divisão da equipe de projeto, agindo como um servo-líder para o time. Responsável por promover e suportar o Scrum, o SM ajuda a todos a entenderem a teoria, as práticas, regras e valores do Scrum atuando diretamente com todo o time.</li>
 </ul>
 
+ <ul>
+  <li><h2>Requisitos</h2></li>
+</ul>
+
+<p>O sucesso está diretamente ligado ao atendimento de expectativas. O sucesso do gerenciamento é medido por parâmetros de desempenho, tais como escopo, custo, tempo e qualidade.
+É incumbência da área de Gerenciamento de Escopo, os seguintes processos:</p>
+
 
    <br> 
    <hr>
