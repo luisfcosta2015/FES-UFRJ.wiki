@@ -28,7 +28,10 @@ O objetivo principal da equipe é construir uma aplicação de customização e 
 
 ## Entregas
 * Primeira Entrega:
-  * Reação: Métodos Ágeis (https://docs.google.com/document/d/1nyxxlD2Dz3eiScpjZbIBgxlq-yibRUQw1o80RUTOITQ/edit)
+  * Reação: Métodos Ágeis 
+O crescimento da demanda por tecnologia de ponta e, consequentemente, aperfeiçoamento dos softwares sendo vendidos no mercado, ocasionou também no desenvolvimento das técnicas de programação e engenharia de software. As metodologias Ágeis aparentam ser uma maravilhosa ferramenta para integrar diferentes habilidades em um projeto, de forma a construir um software de maneira ágil e objetiva, visando ter respostas rápidas para imprevistos e mudanças, e contato direto e colaborativo do cliente. Além disso, não sendo necessário se preocupar com contratos e documentações extensas, toda a equipe de desenvolvimento se torna mais independente, aumentando a produtividade ao mesmo tempo em que a comunicação encontra melhorias num ritmo mais organizado e direto, onde o trabalho conjunto se dá de forma bem dividida. Como se não fosse suficiente, as metodologias se mostram extremamente simples, destoando das metodologias clássicas cuja efetividade se encontrava de forma muito complexa à todos os envolvidos. E finalmente, é um modelo que visa o senso comum, ao invés do senso de uma única pessoa, algo que parece extremamente positivo para todos os envolvidos e que com certeza é uma das razões do seu sucesso.
+
+
 * Segunda Entrega:
   * Canvas do Projeto.(https://drive.google.com/file/d/1_2dxdahsAUWJFpLIrdy7zJwnoFGxqhvR/view) - OBS: a linha do tempo não está igual ao original em papel por causa da estrutura do software utilizado.
 * Terceira Entrega:
