@@ -16,8 +16,8 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 # Relatórios produzidos _(em ordem de entrega)_
 Os links concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 
-* [*Métodos Ágeis, Scrum e Análise de Requisitos*](goo.gl/Qp6Mvm) 
-* [*Processo de Software e Canvas*](goo.gl/cSvbDn)
+* [*Métodos Ágeis, Scrum e Análise de Requisitos*](http://goo.gl/Qp6Mvm) 
+* [*Processo de Software e Canvas*](http://goo.gl/cSvbDn)
 * [*Mapa Mental*](https://i.imgur.com/4OfYltd.png)
 
 ***
