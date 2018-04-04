@@ -37,13 +37,13 @@
     <td><strong>Parágrafo 1</strong></td>
     <td>Parágrafo sobre Desenvolvimento Ágil, Scrum Master e Requisitos</td>
     <td align="center"><strong>21/03/2018</strong></td> 
-    <td><a href="https://drive.google.com/open?id=165uXumuy6T65srN-3Ez0tEyVxGLmpSbj">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#paragrafo-1">Link</a></td>
   </tr>
   <tr>
     <td><strong>PMCanvas</strong></td>
     <td>Preenchimento do modelo Canvas com base no projeto da disciplina</td> 
     <td align="center"><strong>26/03/2018</strong></td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#canvas">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#pmcanvas">Link</a></td>
   </tr>
   
   <tr>
@@ -67,7 +67,13 @@
    <hr>
    <br>
 
-  <h1>Canvas</h1>
+  <h1>Parágrafo 1</h1>
+
+   <br> 
+   <hr>
+   <br>
+
+  <h1>PMCanvas</h1>
   <img src="https://raw.githubusercontent.com/luisfcosta2015/FES-UFRJ/DEVils/Canvas/Canvas.jpeg" alt="Canvas">
   <img src="https://raw.githubusercontent.com/luisfcosta2015/FES-UFRJ/DEVils/Canvas/Canvas1.jpeg" alt="Canvas1">
 
