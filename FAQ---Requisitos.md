@@ -13,3 +13,5 @@ R: https://softwarepublico.gov.br/gitlab/i-educar/i-educar/wikis/instalando-iedu
 R: Sim, a prefeitura de Caxias utiliza amplamente o sistema.
 # 7.Existe um diagrama Entidade-Relacionamento ou algo que facilite a interpretação do B.D. do i-Educar? Onde está?
 R: 
+# 8.Como exatamente é utilizado o iReport na prefeitura de Caxias?
+R:
