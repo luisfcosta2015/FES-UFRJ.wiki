@@ -69,7 +69,7 @@
 
   <h1 align="center">Parágrafo 1</h1>
  <ul>
-  <li><h1>Metodologia ágil - o que é?</h1></li>
+  <li><h2>Metodologia ágil - o que é?</h2></li>
 </ul>
    <br> 
    <hr>
