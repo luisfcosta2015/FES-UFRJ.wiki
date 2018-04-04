@@ -5,7 +5,7 @@
 
 <p align="justify"> A partir das aulas de Fundamentos da Engenharia de Software da UFRJ, ministradas pelo professor Eber Assis e com auxilio do Luis Felipe Costa, iremos desenvolver um plugin para a plataforma iEducar. </p>
 <p align="justify"> O principal objetivo desse plugin é permitir a customização de relatórios que o iEducar gera e forma automática para as escolas, de forma que o usuário consiga alterar o que deseja sem a necessidade de entrar em contato com a equipe do iEducar. </p>
-<p align="justify"> Com isso estamos utilizando o GitHub, metodologias ágeis e o Telegram para facilitar a comunicação e organização ao longo do desenvolvimento. Quanto a metodologia ágil, estamos estudando e praticando o SCRUM, utilizando o <a href="https://trello.com/b/bZQvi5mq/time-galine-plugin-ieducar">Trello</a> para ter controle de Sprints </p>
+<p align="justify"> Com isso estamos utilizando o GitHub, metodologias ágeis e o Telegram para facilitar a comunicação e organização ao longo do desenvolvimento. Quanto a metodologia ágil, estamos estudando e praticando o SCRUM, utilizando o <a href="https://trello.com/b/bZQvi5mq/plugin-ieducar">Trello</a> para ter controle de Sprints </p>
 <p align="justify"> O desenvolvimento irá ocorrer ao longo dos meses de abril até junho e a linguagem usada será Java </p> 
 
 <h2> Equipe </h2>
