@@ -15,3 +15,15 @@ R: Sim, a prefeitura de Caxias utiliza amplamente o sistema.
 R: 
 # 8.Como exatamente é utilizado o iReport na prefeitura de Caxias?
 R:
+# 9.Teremos acesso a um banco de dados povoado, ou teremos que criar um BD a partir de nossa máquina para realizar os testes?
+R:
+# 10.Quais os principais recursos de customização que são necessários? (Ex : adicionar campo, alterar o título do campo, mudar o posicionamento de um campo, alterar o layout por completo...)
+R:
+# 11.É possível relatar situações reais onde escolas de fato solicitaram uma customização? Qual relatório deveria ser customizado e como?
+R:
+# 12.O que se deseja quanto ao credenciamento na ferramenta? Ex: Todos os usuários tem acesso ao recurso de personalização? Cada usuário tem restrição quanto a qual relatório ele pode gerar/customizar?
+R:
+# 13.Se tivermos um sistema de credenciamento, ele será integrado ao sistema do I-Educar, ou possuirá um Banco de Logins próprio?
+R:
+# 14.Para começarmos o desenvolvimento, será necessário que vocês preparem algum módulo de integração?
+R:
