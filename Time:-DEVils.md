@@ -94,12 +94,12 @@ Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e ut
 É incumbência da área de Gerenciamento de Escopo, os seguintes processos:</p>
 <p>
 <ol>
-  <li>Planejar o gerenciamento do escopo: O processo de criar um plano de gerenciamento do escopo do projeto que documenta como tal escopo definido, validado e controlado.</li>
-  <li>Coletar os requisitos: O processo de determinar, documentar e gerenciar as necessidades e requisitos das partes interessadas a fim de atender aos objetivos do projeto.</li>
-  <li>Definir o escopo: O processo de desenvolvimento de uma descrição detalhada do projeto e do produto.</li>
-  <li>Criar o EAP: O processo de subdivisão das entregas e do trabalho do projeto em componentes menores e mais facilmente</li>
-<li>Validar o escopo: O processo de formalização da aceitação das entregas concluídas do projeto.</li>
-<li>Controlar o escopo: O processo de monitoramento do andamento do escopo do projeto e do produto e gerenciamento das mudanças feitas na linha base do escopo.</li>
+  <li><strong><u>Planejar o gerenciamento do escopo:</strong></u> O processo de criar um plano de gerenciamento do escopo do projeto que documenta como tal escopo definido, validado e controlado.</li>
+  <li><strong><u>Coletar os requisitos:</strong></u> O processo de determinar, documentar e gerenciar as necessidades e requisitos das partes interessadas a fim de atender aos objetivos do projeto.</li>
+  <li><strong><u>Definir o escopo:</strong></u> O processo de desenvolvimento de uma descrição detalhada do projeto e do produto.</li>
+  <li><strong><u>Criar o EAP:</strong></u> O processo de subdivisão das entregas e do trabalho do projeto em componentes menores e mais facilmente</li>
+<li><strong><u>Validar o escopo:</strong></u> O processo de formalização da aceitação das entregas concluídas do projeto.</li>
+<li><strong><u>Controlar o escopo:</strong></u> O processo de monitoramento do andamento do escopo do projeto e do produto e gerenciamento das mudanças feitas na linha base do escopo.</li>
 </ol>
 </p>
 
