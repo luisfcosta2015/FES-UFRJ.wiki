@@ -77,7 +77,6 @@ Essa metodologia se consolidou nos últimos anos por atender as demandas de clie
 Em métodos tradicionais, todas as etapas do projeto são documentadas detalhadamente do início ao fim. Já no método ágil, é realizada em etapas curtas chamadas de iterações.
 Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e utilizados. 
 </p>
-<br>
 <ul>
   <li><h2>Scrum e o Scrum Master</h2></li>
 </ul>
