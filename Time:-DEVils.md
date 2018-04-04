@@ -37,7 +37,7 @@
     <td><strong>Parágrafo 1</strong></td>
     <td>Parágrafo sobre Desenvolvimento Ágil, Scrum Master e Requisitos</td>
     <td align="center"><strong>21/03/2018</strong></td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#paragrafo-1">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#parágrafo-1">Link</a></td>
   </tr>
   <tr>
     <td><strong>PMCanvas</strong></td>
