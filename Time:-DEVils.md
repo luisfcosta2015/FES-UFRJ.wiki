@@ -71,6 +71,14 @@
  <ul>
   <li><h2>Metodologia ágil - o que é?</h2></li>
 </ul>
+
+<p>A metodologia ágil, como o próprio nome já diz, é utilizada para tornar os processos empresariais mais ágeis, tendo uma grande atuação na área de desenvolvimento de sistemas.
+Essa metodologia se consolidou nos últimos anos por atender as demandas de clientes e projetos de forma dinâmica, flexível e com grande aumento de produtividade.
+Em métodos tradicionais, todas as etapas do projeto são documentadas detalhadamente do início ao fim. Já no método ágil, é realizada em etapas curtas chamadas de iterações.
+Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e utilizados. 
+</p>
+
+
    <br> 
    <hr>
    <br>
