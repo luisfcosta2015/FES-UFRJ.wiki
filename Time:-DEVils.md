@@ -79,12 +79,12 @@ Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e ut
 </p>
 <br>
 <ul>
-  <li><h2>Scrum e o Scrummaster</h2></li>
+  <li><h2>Scrum e o Scrum Master</h2></li>
 </ul>
 
 <p>Em um projeto realizado utilizando o Scrum, a execução acontece em iterações, chamadas Sprints. Elas são ciclos de desenvolvimento que começam em uma reunião de planejamento (Sprint Planning) e terminam com outros dois eventos: a revisão da Sprint (Sprint Review); e a retrospectiva da Sprint (Sprint Retrospective). Um ponto interessante é que o desenvolvimento é acompanhado por reuniões diárias em pé (Daily Scrum).</p>
 <ul>
-  <li><h4>Scrum e o Scrummaster:</h4>O Scrum Master é um dos 3 papéis definidos para a divisão da equipe de projeto, agindo como um servo-líder para o time. Responsável por promover e suportar o Scrum, o SM ajuda a todos a entenderem a teoria, as práticas, regras e valores do Scrum atuando diretamente com todo o time.</li>
+  <li><strong>Scrum Master:</strong>O Scrum Master é um dos 3 papéis definidos para a divisão da equipe de projeto, agindo como um servo-líder para o time. Responsável por promover e suportar o Scrum, o SM ajuda a todos a entenderem a teoria, as práticas, regras e valores do Scrum atuando diretamente com todo o time.</li>
 </ul>
 
 
