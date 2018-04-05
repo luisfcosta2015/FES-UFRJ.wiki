@@ -27,4 +27,4 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Canvas  | Canvas Montado Cooperativamente | [26/mar](https://docs.google.com/drawings/d/1qvgJXrkU4aZd8hbEvezFoyQR38S2Jn4giDn9OoOfgJg/edit?usp=sharing) |
 | Resumo I  | Resume aulas dos dias 19-21/03. Sobre manifesto ágil e scrum.  | [26/mar](https://docs.google.com/document/d/1ccoyVBziiVz6kFCUHG2CN7SWsKvNz6EnOCqUPiVniYY/edit?usp=sharing) |
 | Resumo II  | Resume aulas dos dias 26-28/03. Sobre processo de software e _Canvas_.  | [02/abr](https://docs.google.com/document/d/1aDAwgrvf_klD2KofzhHbMBdcUpk8SzTP3J2QVKIpuDc/edit?usp=sharing) |
-|Mapa Mental | --- | [02/abr](https://www.goconqr.com/pt-BR/p/13072709-Relat-rio-customiz-vel-Celta-80Km-h-mind_maps) |
+|Mapa Mental | Mapa mental sobre o projeto da disciplina | [02/abr](https://www.goconqr.com/pt-BR/p/13072709-Relat-rio-customiz-vel-Celta-80Km-h-mind_maps) |
