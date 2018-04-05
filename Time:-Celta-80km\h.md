@@ -9,11 +9,20 @@ Vamos expor aqui todo o nosso progresso na elaboração do plug-in, resumindo au
 ***
 
 # Equipe
-* Gabriel Dias da Silva Mattos: _Desenvolvedor e Relações Públicas (Música)_
-* Joyce de Sant'Anna Brum : _Scrum Master (Co-piloto)_
-* Luis Felipe Coimbra Costa : __Product Owner (Carona)__ 
-* Thiago Outeiro Pereira Damasceno: _Designer (GPS)_
-* Vitor Mattos Milioni: _Desenvolvedor (Piloto)_
+### Gabriel Dias da Silva Mattos
+ _Desenvolvedor e Relações Públicas (Música)_
+![](https://i.imgur.com/RPIYkL3.jpg)
+### Joyce de Sant'Anna Brum 
+_Scrum Master (Co-piloto)_
+![](https://i.imgur.com/VgyKcCw.jpg)
+### Luis Felipe Coimbra Costa 
+_Product Owner (Carona)_
+### Thiago Outeiro Pereira Damasceno
+_Designer (GPS)_
+![](https://i.imgur.com/vzPb8vP.jpg)
+### Vitor Mattos Milioni
+_Desenvolvedor (Piloto)_
+![](https://i.imgur.com/u0g41.jpg)
 
 # Objetivo
 Desenvolver uma extensão para formatar relatórios gerados pelo software livre _i-Educar_.
