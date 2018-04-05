@@ -20,7 +20,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 
 ***
 
-# Delivarables
+# Index de  Delivarables
 
 | Produto  | Descrição | Entrega |
 | ------------- | ------------- | ------------- |
@@ -28,3 +28,22 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Resumo I  | Resume aulas dos dias 19-21/03. Sobre manifesto ágil e scrum.  | [26/mar](https://docs.google.com/document/d/1ccoyVBziiVz6kFCUHG2CN7SWsKvNz6EnOCqUPiVniYY/edit?usp=sharing) |
 | Resumo II  | Resume aulas dos dias 26-28/03. Sobre processo de software e _Canvas_.  | [02/abr](https://docs.google.com/document/d/1aDAwgrvf_klD2KofzhHbMBdcUpk8SzTP3J2QVKIpuDc/edit?usp=sharing) |
 |Mapa Mental | Mapa mental sobre o projeto da disciplina | [02/abr](https://www.goconqr.com/pt-BR/p/13072709-Relat-rio-customiz-vel-Celta-80Km-h-mind_maps) |
+
+##  Resumo I - Manifesto Ágil e Scrum
+
+Metodologia ágil é um modelo de esquematização e execução de projetos de maneira muito mais eficiente e comunicativa do que as clássicas. Uma das maneiras de executar o projeto por esta metodologia é utilizando o scrum, que em reuniões periódicas, normalmente semanais, mas com prazo máximo de um mês (não mais que isso), decide uma sequência de tarefas a serem executadas (sprints) além de estabelecer de maneira mais ampla tudo que deve ser executado pensando em seus prazos de entrega, a fim de cumprir com os requisitos dentro de seus prazos. 
+
+Esta maneira de ver o projeto de uma maneira mais geral, estabelecendo metas a longo prazo, é chamada de BackLog e são nas tarefas definidas neste que é decidida e divida a sprint entre todos os desenvolvedores do grupo. Já os requisitos representam todas as características e funcionalidades que um determinado software possui, tais como, ter uma interface amigável, ter uma opção de modificar todas as palavras selecionadas por um outra específica ou um pedido do usuário, como a solicitação de que haja um botão na cor de rosa no canto inferior esquerdo. 
+
+Um modo amplamente difundido e conhecido de se aplicar a metodologia ágil no processo de idealização do projeto é utilizando o project model canvas, que tenta responder de maneira colaborativa e organizada em pequenos blocos as perguntas fundamentais do mesmo: Por que?, O que?, Quem?, Como? e Quanto?
+
+## Resumo II - Processo de Software e Canvas
+
+        Duas equipes podem ter como resultado final da elaboração dois Canvas completamente diferentes, mesmo que o contexto, as condições base e o projeto seja o mesmo. Isto acontece pois a elaboração bastante subjetiva e depende muito de como cada equipe olha para o projeto como um todo.
+	Entretanto, existem aspectos fundamentais que não podem deixar de estar presente em todos os canvas, o que poderíamos chamar de “pontos chaves”. Um exemplo é o fato de o product owner sempre aparecer presente na equipe, pois pelo modelo de processo SCRUM o product owner é um importante membro da equipe e deve participar ativamente da idealização do projeto.
+	Vale a pena comentar a diferença entre Processo, Processo de Software e Modelo de Processo. Um processo é uma sequência de passos com um propósito, enquanto que um processo de software são atividades, métodos, tecnologias e práticas utilizadas para o desenvolvimento de um software. Um Modelo de Processo é a abstração de um determinado processo, de forma a descrevê-lo de uma maneira geral.
+	Um projeto é uma instância de um processo, pois um determinado processo pode ser aplicado para mais de um projeto, enquanto que um mesmo projeto só pode usar um único processo. Aplicando esta comparação para o projeto atual de desenvolver um plug-in para o e-Educar, o processo utilizado seria o SCRUM.
+	Para desenvolver o projeto será utilizada a linguagem java, por isto, durante uma das aulas foi apresentado sua estrutura principal.
+
+
+
