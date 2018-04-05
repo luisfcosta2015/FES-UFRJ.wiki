@@ -22,7 +22,7 @@ _Designer (GPS)_
 ![](https://i.imgur.com/vzPb8vP.jpg)
 ### Vitor Mattos Milioni
 _Desenvolvedor (Piloto)_
-![](https://i.imgur.com/u0g41.jpg)
+![](https://i.imgur.com/Pw0AlPv.jpg)
 
 # Objetivo
 Desenvolver uma extensão para formatar relatórios gerados pelo software livre _i-Educar_.
