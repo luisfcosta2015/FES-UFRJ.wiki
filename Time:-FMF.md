@@ -1,4 +1,4 @@
-![](https://imgur.com/a/nmPQ9)
+![](https://i.imgur.com/47XSy7s.png)
 
 A equipe FMF (Fundação Mábio Farinho), popularmente conhecida como Mábio Farinho Foundation, foi fundada em 14 de Março de 2018 por 4 integrantes da UFRJ, com o intuito de desenvolver um software que facilite a manipulação de dados por algumas escolas do Brasil.
 
