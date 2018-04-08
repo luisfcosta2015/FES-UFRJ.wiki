@@ -15,7 +15,7 @@
 <ul> Tomaz Cuber - <a href="https://github.com/tomazcuber"> GitHub </a></ul>
 
 <h2> Dficuldades </h2>
-<ul><a href=""> GitHub </a></ul>
+<ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-github-"> GitHub </a></ul>
 
 <h2> Lista de Entregáveis </h2>
 <table style="width:100%">
