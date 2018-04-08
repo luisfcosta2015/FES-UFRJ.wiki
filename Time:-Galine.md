@@ -14,6 +14,9 @@
 <ul> Larissa Galeno - <a href="https://github.com/lagaleno"> GitHub </a></ul>
 <ul> Tomaz Cuber - <a href="https://github.com/tomazcuber"> GitHub </a></ul>
 
+<h2> Dficuldades </h2>
+<ul><a href=""> GitHub </a></ul>
+
 <h2> Lista de Entregáveis </h2>
 <table style="width:100%">
   <tr>
@@ -55,7 +58,7 @@
     <td> Reação 4 </td>
     <td> Parágrafo em relação aos conteúdos dados em sala nos dias 09/04 - 11/04 </td>
     <td> 16/04 </td>
-    <td><a href=""> Link </a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-rea%C3%A7%C3%A3o-da-semana-0904---1104-"> Link </a></td>
   </tr>
 </table> 
 <br>
@@ -68,13 +71,19 @@
 <h1> Canvas do Projeto </h1>
 <a href="https://ibb.co/ch9yPn"><img src="https://preview.ibb.co/iW61c7/photo5044134769700481004.jpg" alt="photo5044134769700481004" border="0"></a><br />
 
+<h1> Dificuldades </h1>
+<h2> GitHub </h2>
+
+<br>
 <h1> Parágrafos</h1>
 
 <h2> Reação da semana 09/04 - 11/04 </h2>
 <p align="justify"></p>
 
 <h2> Reação da semana 02/04 - 04/04 </h2>
-<p align="justify"></p>
+<p align="justify">A aula de segunda-feira foi introduzida com um vídeo explicando a importância sobre testes de usabilidade e como é barato fazer, uma vez que é possível e comum fazer a prototipagem inicial com o papel e checar se a interface realmente está intuitiva e amigável para o usuário. Partindo para o final da aula tivemos a visita da Sandra, representante da prefeitura de Caxias, em que tivemos a possibilidade de fazer um levantamento de requisitos e fazer as devidas anotações. 
+Na aula de quarta, primeira aula no Laboratório, utilizamos para organizar o trello de acordo com a maneira de desenvolvimento do Kanban e fazer uma pequena introdução sobre o funcionamento do Git para os outros membros que não tinham contato. Além disso, ao fim da aula, o professor nos introduziu ao que era <a href="https://www.youtube.com/watch?v=K8cHSZbQ1kg">Sprint #0</a>, que tem a função de nos organizar e colocar o grupo na mesma página para, enfim, começar o desenvolvimento.
+</p>
 
 <h2> Reação da semana 26/03 - 28/03 </h2>
 <p align="justify">Na segunda-feira, 26/03, no inicio da aula fomos apresentados de maneira formal à ferramenta Trello. Uma vez que o Professor Luis Felipe nos mostrou como exemplo um board de um projeto que trabalhou, nos mostrando o conceito de boards, cards, backlog, sprints e também dando dicas de como poderíamos organizar o nosso com cores e os possíveis cards, sendo esses: um para o backlog, outro para sprint atual, um para “fazendo”, testes e “feito”. Em seguido o professor abriu conosco a página do GitHub, nos instruindo a criar uma wiki para cada time e mostrando exemplos de como deveria ser feito, e também mostrando tutoriais para lermos afim da turma se familiarizar mais com o ambiente do git e seus comandos. E de forma a concluir a aula, tivemos um momento de interdisciplinaridade de filosofia e literatura com desenvolvimento de Software, com o Luis nos mostrando conceitos e principais traços dos movimentos literários do Renascimento e Modernismo.
