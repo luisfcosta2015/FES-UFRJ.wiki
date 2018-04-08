@@ -51,6 +51,12 @@
     <td> Parágrafo com relação aos conteúdos dados em sala nos dia 02/04 e 04/04 </td>
     <td> 09/04 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-rea%C3%A7%C3%A3o-da-semana-0204---0404-"> Link </a></td>
+  <tr>
+    <td> Reação 4 </td>
+    <td> Parágrafo em relação aos conteúdos dados em sala nos dias 09/04 - 11/04 </td>
+    <td> 16/04 </td>
+    <td><a href=""> Link </a></td>
+  </tr>
 </table> 
 <br>
 <br>
@@ -63,6 +69,9 @@
 <a href="https://ibb.co/ch9yPn"><img src="https://preview.ibb.co/iW61c7/photo5044134769700481004.jpg" alt="photo5044134769700481004" border="0"></a><br />
 
 <h1> Parágrafos</h1>
+
+<h2> Reação da semana 09/04 - 11/04 </h2>
+<p align="justify"></p>
 
 <h2> Reação da semana 02/04 - 04/04 </h2>
 <p align="justify"></p>
