@@ -43,5 +43,6 @@ Como parte do Processo de Software, uma ferramenta que entrará como parte do pr
 ## Comic de desenvolvimento
 
 ![Tirinha 1](https://i.imgur.com/wBHfkgu.png)
+![Tirinha 2](https://i.imgur.com/0dAuIbz.png)
 ***
 
