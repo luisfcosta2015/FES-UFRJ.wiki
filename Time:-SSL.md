@@ -5,7 +5,7 @@
 ## Membros
 * Filipe Ramalho
 * Caio Rodrigues
-  * ![Persona](https://i.imgur.com/InQLLPH.png)
+  * ![Persona](https://i.imgur.com/OtGSmJ2.png)
 * Henrique Fernandes
   * ![Persona](https://imgur.com/8MRG4xN.jpg)
 * Giovani Oliveira
