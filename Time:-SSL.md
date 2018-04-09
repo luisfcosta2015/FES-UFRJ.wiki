@@ -7,6 +7,7 @@
 * Caio Rodrigues
   * ![Persona](https://i.imgur.com/a6blwzA.jpg)
 * Henrique Fernandes
+  * ![Persona](https://imgur.com/8MRG4xN.jpg)
 * Giovani Oliveira
 * Níkolas Pimentel
   * ![Persona](https://i.imgur.com/fFHA2yh.jpg)
