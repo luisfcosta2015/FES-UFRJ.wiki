@@ -13,8 +13,8 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 # Objetivo
    * Desenvolver um módulo de extensão para o software de código aberto [*i-Educar*](https://github.com/ieducar/ieducar).
 
-# Relatórios produzidos _(em ordem de entrega)_
-Os links concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
+# Entregas produzidas _(em ordem de entrega)_
+Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 
 ## [*Métodos Ágeis, Scrum e Análise de Requisitos*](http://goo.gl/Qp6Mvm) 
 Um dos conceitos fundamentais da Engenharia de Software é o planejamento; um projeto feito sem organização ou estratégia pode virar facilmente um desastre e frustrar tanto o cliente quanto os próprios desenvolvedores. Nesse contexto, dentre as diversas maneiras de se lidar com este problema, destaca-se o uso de Métodos Ágeis, que consistem em técnicas e metodologias para potencializar o ritmo de desenvolvimento de um projeto.
