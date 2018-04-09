@@ -51,7 +51,7 @@ O crescimento da demanda por tecnologia de ponta e, consequentemente, aperfeiço
 ## Documentação Extra
 
 <p float="left">
-  <img src="https://imgur.com/wgUWHU6.jpg" width="350" />
-  <img src="https://imgur.com/LFe6RVT.jpg" width="350" /> 
-  <img src="https://imgur.com/1ZaKoBZ.jpg" width="350" />
+  <img src="https://imgur.com/wgUWHU6.jpg" width="300" />
+  <img src="https://imgur.com/LFe6RVT.jpg" width="300" /> 
+  <img src="https://imgur.com/1ZaKoBZ.jpg" width="300" />
 </p>
