@@ -40,5 +40,8 @@ Como parte do Processo de Software, uma ferramenta que entrará como parte do pr
 
 ## [*Mapa Mental*](https://i.imgur.com/4OfYltd.png)
 
+## Comic de desenvolvimento
+
+![Tirinha 1](https://i.imgur.com/wBHfkgu.png)
 ***
 
