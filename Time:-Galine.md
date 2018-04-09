@@ -73,7 +73,7 @@
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
-
+<p align="justify"> Pequeno Guia em construção </p>
 <br>
 <h1> Parágrafos</h1>
 
