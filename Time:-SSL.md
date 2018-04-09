@@ -9,6 +9,7 @@
 * Henrique Fernandes
 * Giovani Oliveira
 * Níkolas Pimentel
+  * ![Persona](https://i.imgur.com/fFHA2yh.jpg)
 
 ## A Sociedade do Software Livre
 
