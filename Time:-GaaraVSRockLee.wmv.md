@@ -17,9 +17,11 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 * [*Trello*](www.trello.com)
 * [*Github*](www.github.com)
 * [*Java*](http://www.oracle.com/technetwork/java/javase/documentation/index.html)
-* Netbeans
-* [*iText*](https://itextpdf.com/itext-7-community e https://drive.google.com/open?id=1_oPCnDir1vk4bSjrYGhw2WNNPT-Ui2Rz)
-* [*JavaFX*](https://github.com/jfoenixadmin/JFoenix e http://www.jfoenix.com/documentation.html)
+* [*Netbeans*](https://netbeans.org/)
+* [*iText*](https://itextpdf.com/itext-7-community)
+* [*Livro iText*](https://drive.google.com/open?id=1_oPCnDir1vk4bSjrYGhw2WNNPT-Ui2Rz)
+* [*JavaFX*](https://github.com/jfoenixadmin/JFoenix)
+* [*JFoenix*](http://www.jfoenix.com/documentation.html)
 # Entregas produzidas _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 
