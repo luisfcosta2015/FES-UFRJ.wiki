@@ -5,6 +5,10 @@
 ## Membros
 * Filipe Ramalho
 * Caio Rodrigues
+  * ASP.NET/C#
+  * T-SQL e PL/SQL
+  * ITIL
+  * Team Explorer/TFS Microsoft
 * Henrique Fernandes
 * Giovani Oliveira
 * Níkolas Pimentel
