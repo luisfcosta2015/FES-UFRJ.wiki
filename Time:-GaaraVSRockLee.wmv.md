@@ -25,9 +25,9 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 
 # [Trello principal em uso](https://trello.com/b/CSv2qY3L/fes-20181-gvrlwmv)
 
-## [Mapa Mental](https://i.imgur.com/4OfYltd.png)
+# [Mapa Mental](https://i.imgur.com/4OfYltd.png)
 
-## Comic de desenvolvimento
+# Comic de desenvolvimento
 ![Tirinha 1](https://i.imgur.com/wBHfkgu.png)
 ![Tirinha 2](https://i.imgur.com/0dAuIbz.png)
 ***
