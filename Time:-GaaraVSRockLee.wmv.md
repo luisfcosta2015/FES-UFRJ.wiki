@@ -22,6 +22,8 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 * [*Livro iText*](https://drive.google.com/open?id=1_oPCnDir1vk4bSjrYGhw2WNNPT-Ui2Rz)
 * [*JavaFX*](https://github.com/jfoenixadmin/JFoenix)
 * [*JFoenix*](http://www.jfoenix.com/documentation.html)
+
+# [*Trello principal em uso*](https://trello.com/b/CSv2qY3L/fes-20181-gvrlwmv)
 # Entregas produzidas _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 
@@ -50,7 +52,6 @@ Como parte do Processo de Software, uma ferramenta que entrará como parte do pr
 ## [*Mapa Mental*](https://i.imgur.com/4OfYltd.png)
 
 ## Comic de desenvolvimento
-
 ![Tirinha 1](https://i.imgur.com/wBHfkgu.png)
 ![Tirinha 2](https://i.imgur.com/0dAuIbz.png)
 ***
