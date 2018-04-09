@@ -6,13 +6,20 @@ Essa sessão é reservada para o grupo GaaraVSRockLee.wmv, da disciplina Fundame
 Aqui relataremos os conhecimentos obtidos durante as principais etapas do processo de desenvolvimento de software visto ao longo do curso, além das aulas lecionadas pelos professores **Eber Assis Schmidt** e **Luis Felipe Coimbra Costra**.
 
 # Alunos envolvidos 
-   * Gabriel Aureo de Oliveira Campos 
-   * Henrique Vermelho de Toledo 
-   * Matheus Vinicius da Silva de Figueiredo
-   * Pedro Vítor Marques Nascimento
+   * **Gabriel Aureo de Oliveira Campos** - Desenvolvimento, pesquisa
+   * **Henrique Vermelho de Toledo** - Scrum Master, design, e desenvolvimento
+   * **Matheus Vinicius da Silva de Figueiredo** - Desenvolvimento, pesquisa
+   * **Pedro Vítor Marques Nascimento** - Design, arte, desenvolvimento, gestão
 # Objetivo
    * Desenvolver um módulo de extensão para o software de código aberto [*i-Educar*](https://github.com/ieducar/ieducar).
 
+# Ferramentas em utilização
+* [*Trello*](www.trello.com)
+* [*Github*](www.github.com)
+* [*Java*](http://www.oracle.com/technetwork/java/javase/documentation/index.html)
+* Netbeans
+* [*iText*](https://itextpdf.com/itext-7-community e https://drive.google.com/open?id=1_oPCnDir1vk4bSjrYGhw2WNNPT-Ui2Rz)
+* [*JavaFX*](https://github.com/jfoenixadmin/JFoenix e http://www.jfoenix.com/documentation.html)
 # Entregas produzidas _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 
