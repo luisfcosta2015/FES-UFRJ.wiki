@@ -4,7 +4,7 @@
 
 ### 1. Como escrever requisitos através de histórias?
 
-### 2. Projeto Scrum = Projeto sem cronograma
+### 2. Projeto Scrum = Projeto sem cronograma?
 
 ### 2.1. Como posso adotar um cronograma no meu projeto sem infringir os valores do Scrum?
 Você pode ter um cronograma pois o Scrum é um framework de desenvolvimento, ou seja, ele visa estabelecer de que forma se dá o desenvolvimento de um determinado projeto. Tendo em vista que o scrum se dá em sprints, o seu cronograma não seria referente ao projeto inteiro e sim às sprints.
