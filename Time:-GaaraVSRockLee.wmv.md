@@ -27,6 +27,8 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 
 ## [Mapa Mental](https://i.imgur.com/4OfYltd.png)
 
+## [Canvas](https://trello.com/b/VkX1UhGT/fes-canvas)
+
 ## Mockups
 
 ### Primeira iteração, pré-sprint 0
