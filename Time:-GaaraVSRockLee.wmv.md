@@ -24,7 +24,7 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 * [*JFoenix*](http://www.jfoenix.com/documentation.html)
 
 ## [Trello principal em uso](https://trello.com/b/CSv2qY3L/fes-20181-gvrlwmv)
-
+Por motivos de agilização de workflow, este trello contém materiais disponíveis aqui como **mockups, canvas, tirinhas**, assim como ferramentas e links úteis convenientemente organizados na primeira coluna. 
 ## [Mapa Mental](https://i.imgur.com/4OfYltd.png)
 
 ## [Canvas](https://trello.com/b/VkX1UhGT/fes-canvas)
