@@ -26,4 +26,4 @@ e para ODS
 
 * [API oficial Google Docs para Java](https://developers.google.com/sheets/api/quickstart/java) - Um quickstart rápido para começar a mandar requests para a API google docs em Java na linha de comando.
 
-* [fastods] (https://github.com/jferard/fastods) - Library aberta para trabalhar com ODS
+* [fastods](https://github.com/jferard/fastods) - Library aberta para trabalhar com ODS
