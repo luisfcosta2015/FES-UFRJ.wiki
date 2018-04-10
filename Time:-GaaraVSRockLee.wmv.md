@@ -27,12 +27,14 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 
 # [Mapa Mental](https://i.imgur.com/4OfYltd.png)
 
+# Mockups
+
 # Comic de desenvolvimento
 ![Tirinha 1](https://i.imgur.com/wBHfkgu.png)
 ![Tirinha 2](https://i.imgur.com/0dAuIbz.png)
 ***
 
-# Entregas produzidas _(em ordem de entrega)_
+# Relatórios produzidas _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 
 ## [Métodos Ágeis, Scrum e Análise de Requisitos](http://goo.gl/Qp6Mvm) 
