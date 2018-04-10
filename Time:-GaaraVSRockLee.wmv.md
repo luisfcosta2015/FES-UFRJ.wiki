@@ -29,7 +29,7 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 
 ## Mockups
 
-#### Primeira iteração, pré-sprint 0
+### Primeira iteração, pré-sprint 0
 Baseado nas primeiras impressões e expectativas do projeto, foi proposta um programa mais voltado para a customização não só de conteúdos como está previsto para o projeto real, mas também de layout e design de documentos oriundos do planejado plug-in de customização. Acredita-se que não representa o entregável final por esses motivos, mas por motivos de documentação preferiu-se deixar disponível essa trajetória do desenvolvimento.
 
 Essa versão contemplaria um viés modularizado para a elaboração dos documentos escolares - a partir de abas, como no Chrome, seriam extensíveis campos a escolha do usuário. Templates prontos seriam ofertados e haveria a opção de criar novos templates. 
@@ -45,7 +45,7 @@ Essa versão contemplaria um viés modularizado para a elaboração dos document
 ## Relatórios produzidas _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 
-#### [Métodos Ágeis, Scrum e Análise de Requisitos](http://goo.gl/Qp6Mvm) 
+### [Métodos Ágeis, Scrum e Análise de Requisitos](http://goo.gl/Qp6Mvm) 
 Um dos conceitos fundamentais da Engenharia de Software é o planejamento; um projeto feito sem organização ou estratégia pode virar facilmente um desastre e frustrar tanto o cliente quanto os próprios desenvolvedores. Nesse contexto, dentre as diversas maneiras de se lidar com este problema, destaca-se o uso de Métodos Ágeis, que consistem em técnicas e metodologias para potencializar o ritmo de desenvolvimento de um projeto.
 
 Existem diversos Métodos Ágeis: Kanban, DSDM, entre outros, cada um com suas características e tipos recomendados de projeto. O Scrum, um dos mais famosos, é conhecido pela divisão do projeto em ciclos mensais (ou até semanais) chamados de Sprints. Este conceito significa simplesmente uma coleção de tarefas para serem feitas até o término de tal ciclo. Além disso, é designado à equipe um Scrum Master, indivíduo responsável pelo contato com clientes finais/donos de produto e pela designação das tarefas de cada sprint.
@@ -54,7 +54,7 @@ Para um Método Ágil funcionar, em especial o Scrum, é preciso uma lista de fu
 
 A elaboração da lista completa de funcionalidades só é possível a partir da Análise de Requerimento de Software, pois é nela que os profissionais competentes irão moldar o produto, entender sua proposta e, claro, suas funcionalidades chave para então encaminhá-las aos desenvolvedores.
 
-#### [Processo de Software e Canvas](http://goo.gl/cSvbDn)
+### [Processo de Software e Canvas](http://goo.gl/cSvbDn)
 
 
 Fundamentalmente, Processo de Software representa um amontoado de técnicas, modelos, e ações direcionadas para o desenvolvimento e manutenção de software e afins. Nesse contexto, equipes responsáveis pela produção se organizam em torno de diversos modelos em existência na indústria com o fim de gerir e dar sequência ao produto final que é o software funcional e em concordância com o que foi proposto para o mesmo. 
