@@ -73,7 +73,7 @@
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
-<p align="center"> Tutorial de Git rapido: </p>
+<p align="center"> Tutorial de Git rápido: </p>
 <p align="justify"> Esse tutorial tem o intuito de familiarizar os componentes do grupo que não tem intimidade com o git e instrui-los nos comandos básicos para trabalhar com a branch especifica do time, no
 caso a Galine.</p>
 <p align="justify">Para começar é necessário clonar o repositório do projeto com o comando:
