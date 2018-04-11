@@ -73,7 +73,31 @@
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
-<p align="justify"> Pequeno Guia em construção </p>
+<p align="center"> Tutorial de Git rapido: </p>
+<p align="justify"> Esse tutorial tem o intuito de familiarizar os componentes do grupo que não tem intimidade com o git e instrui-los nos comandos básicos para trabalhar com a branch especifica do time, no
+caso a Galine.</p>
+<p align="justify">Para começar é necessário clonar o repositório do projeto com o comando:
+<br><code> git clone https://github.com/luisfcosta2015/FES-UFRJ.git </code></p>
+<p align="justify">Assim, se der o comadno git branch vai perceber que aparece "*master" isso indica que você está trabalhando na branch master, mas você quer trabalhar na branch Galine. Com isso, é necessário criar a branch do nosso time no seu computador:
+<br><code> git branch Galine </code> (Galine significa o nome da branch que estou criando no computador)</p>
+<p align="justify">Agora com a branch criada é preciso mudar para essa branch nova
+<br><code> git checkout Galine </code> (assim você sai da master e vai para a branch Galine)</p>
+<p align="justify">Agora se der o comando <code> git branch </code> irá checar que a Galine está selecionada. Dessa forma é preciso puxar o que está online para o seu computador, fazendo o seguinte comando:
+<br><code> git pull origin Galine </code> (caso apareça alguma mensagem de erro pode só fechar e abrir o terminal ou git bash, o comando terá funcionado)</p>
+<p align="justify">E com esses passos você tem a branch Galine atualizada no seu computador. Futuramente
+será necessário usar somente o <code> git pull origin Galine</code> (desde que já esteja na branch Galine)</p>
+<p align="justify">Agora, imaginando que já tenha trabalhado e deseja colocar suas mudanças online é
+necessário fazer uma sequencia de 3 comandos:
+<br><code> git add . </code> (irá adicionar todos os arquivos modificados)
+<br><code> git commit -m “Comentário sobre as modificações que fez” </code> (Não colocar comentário pode gerar erro)
+<br><code> git push origin Galine </code> (ira colocar na branch Galine as modificações)</p>
+<p align="justify">Considerações finais:<br>
+<p align="justify">Caso seja usuário de Windows recomenndo baixar e utilizar o git bash, ele indica sempre em
+qual branch que esta fazendo modificações de forma a ter pleno controle da onde esta
+realizando modificacoes. Ja usuarios de Linux precisam dar o comando “git branch” para ver a
+branch que está trablhando.</p>
+<br>
+</p>
 <br>
 <h1> Parágrafos</h1>
 
