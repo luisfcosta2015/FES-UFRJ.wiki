@@ -27,3 +27,5 @@ Sim, a prefeitura de Caxias utiliza amplamente o sistema.
 ### 13. Se tivermos um sistema de credenciamento, ele será integrado ao sistema do I-Educar, ou possuirá um Banco de Logins próprio?
 
 ### 14. Para começarmos o desenvolvimento, será necessário que vocês preparem algum módulo de integração?
+
+### 15. Quais são os usuários que utilização a nossa implementação? Apenas a prefeitura de Caxias terá possibilidade de criar relatórios ou os diretores também terão?
