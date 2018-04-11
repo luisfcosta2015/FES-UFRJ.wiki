@@ -92,7 +92,7 @@ necessário fazer uma sequencia de 3 comandos:
 <br><code> git commit -m “Comentário sobre as modificações que fez” </code> (Não colocar comentário pode gerar erro)
 <br><code> git push origin Galine </code> (ira colocar na branch Galine as modificações)</p>
 <p align="justify">Considerações finais:<br>
-<p align="justify">Caso seja usuário de Windows recomenndo baixar e utilizar o git bash, ele indica sempre em
+<p align="justify">Caso seja usuário de Windows recomendo baixar e utilizar o git bash, ele indica sempre em
 qual branch que esta fazendo modificações de forma a ter pleno controle da onde esta
 realizando modificacoes. Ja usuarios de Linux precisam dar o comando “git branch” para ver a
 branch que está trablhando.</p>
