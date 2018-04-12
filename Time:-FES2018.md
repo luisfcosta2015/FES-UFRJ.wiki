@@ -2,3 +2,81 @@
 
 # Exemplo da wiki de cada time: 
 ## Aqui vocês irão colocar todos os artefatos criados pelo time(plano de projeto,fotos do time em reuniões, durante sprint etc... parágrafo aulas - até 250 linhas. Montem um "documento vivo" do time de vocês. No final da disciplina ele ajudará a produzir a documentação. 
+
+# Retrospectiva - 30 dias de convivência
+
+Começamos as aulas no dia 12/03 e hoje completamos um mês. Nesse período, dividimos a turma em times, elaboramos documentos, assitimos vídeos, conversarmos, elaboramos um planejamento de Projeto com Canvas, passamos por assuntos sobre o ciclo de vida do software, projeto, processo, requisitos, software livre, história do software, história do Java, liderança, equipes, métodos ágeis, Scrum, Scrum Master, Product Owner, debatemos ferramentas, criamos um repositório no GitHub, produzimos reações, documentamos o processo de trabalho através da Wiki do repositório, elaboramos mapa mental, tivemos 3 encontros virtuais com especialistas(2 com César Brod e 1 com chefe desenvolvimento Portabillis) e talvez alguma coisa a mais que está ficando de fora.
+
+Criamos uma sala de aula virtual através do telegram, onde inserimos também especialistas e usuários do sistema. Este canal de comunicação tem servido de base para o compartilhamento de conhecimento e também informações importantes sobre a disciplina.
+
+Fizemos amigos, trabalhamos, aprendemos e estudamos juntos. Conhecemos ferramentas pouco exploradas em aulas e estamos aprendendo juntos o uso e utilidade delas. 
+
+Desenhamos um cenário para o projeto contemplando o desenvovimento de um componente externo para relatórios customizados, através da linguagem Java.
+
+Localizamos uma prefeitura, Caxias-RJ, que utiliza o i-educar em mais de 150 colégios, fizemos o contato - eu mesmo fui conhecer o projeto dentro da Secretaria de Educação -. Após as conversas iniciais, buscamos desenvolver um trabalho de apoio mútuo - eles nos ajudavam com os requisitos específicos e nós desenvolvemos alguma melhoria no processo de gestão escolar, do município, com desenvovimento de um software e com a possibilidade de ser usado por outros colégios espalhados pelo Brasil.
+
+***A aula de segunda-feira, dia 09/04, foi introduzida com um vídeo explicando a importância sobre testes de usabilidade e como é barato fazer, uma vez que é possível e comum fazer a prototipagem inicial com o papel e checar se a interface realmente está intuitiva e amigável para o usuário. Partindo para o final da aula tivemos a visita da Sandra, representante da prefeitura de Caxias, em que tivemos a possibilidade de fazer um levantamento de requisitos e fazer as devidas anotações***(texto by Galine).
+
+Durante o momento inicial de contato com o banco de dados do i-educar, tivemos um impacto que assustou muitos times, gerou sentimentos variados de preocupação, desânimo e reflexão acerca do cumprimento do projeto ao final da disciplina.
+
+Após esta confusão mental presente na maioria das pessoas, começamos a buscar alternativas para este primeiro grande desafio, que poderia ser Um iceberg ou mesmo uma âncora. Vale lembrar que isso é bem recorrente(dificuldades/problemas em banco de dados, programação etc... de um caso real). 
+
+Usamos parte do tempo de aula, para uma conversa franca entre todos os times e percebemos que os sentimentos foram parecidos para alguns e bem diferentes para outros. Cada time começou a se reposicionar junto ao projeto.
+
+De imediato, ajustamos as velas, mudamos o curso da navegação e abrimos a possibilidade de escolha entre dois temas: relatório customizados e merenda escolar.
+
+Caraca, fizemos isso tudo em um mês! 
+
+Na parte de relatórios customizados, será possível usar JavaScript(para a nova demanda em função do problema com o Banco de Dados do i-educar,  fazendo sentido para alguns times, que desejem controlar o uso do navegador) ou outras tecnologias integradas com Java. Vamos precisar ter como restrição pelo menos o uso da linguagem Java(Java Web). 
+
+Permitimos o desenvolvimento do software separado do banco de dados original do i-educar para aqueles times que entenderem que esse fato é uma âncora no desenvolvimento do projeto de relatórios customizados.
+
+Na parte de merenda escolar é possível o desenvolvimento do projeto separado do i-educar(vale lembrar que aqueles times que desejarem ainda podem tentar integrar com o banco do i-educar). Precisamos encontrar uma saída que não traga muita complexibilidade. A idéia é flexibilizar o projeto em função da necessidade de vocês, tentando não gerar complicações na avaliação final e junto aos critérios adotados para todos os alunos.
+
+Bem vindo a navegação. Quando colocamos o barco no mar, sempre é difícil saber com todos os detalhes como o mar vai estar. Podemos encontrar aǵuas calmas ou turbulentas. Vai depender principalmente da habilidade de condução dos times e o que eles estão levando na mochila pra a viagem até a ilha do coqueiro, que é o objetivo final.  
+
+De um modo geral os projetos possuem algumas das características como vimos no SailBoat:
+
+Foto
+Vídeo
+
+Através desse tipo de visualização podemos relacionar(depende da visão de cada time):
+
+Wind in Your Sails: Apoio técnico de especialistas(Java, Requisitos, Scrum etc...), força e habilidades do time, presença constante do professor na resolução de conflitos, ferramentas, material didático, conversas, tutoriais, execução de pequenas modificações no projeto original, sala virtual etc...
+
+Anchors: Bando de dados i-Educar, falta de motivação, tempo inadequado ao escopo do projeto.
+
+Project Developement: ferramentas, habilidades individuais, rede de contatos, TIC e TAC.
+
+Iceberg: Analysis Paralysis, dificuldade de programação, atrasos em entregas, má aplicação do Scrum.
+
+Final Goal: Entregar um software bonito, eficiente, testado e funcional que melhore algum processo da Secretaria de educação.
+
+Para a Sprint #0, de segunda-feira dia 16, vamos analisar os tópicos(através de brainstorimg do time - com free flow)
+
+Usuários: entender quem são os usuários do software
+
+Metas/Objetivos: entregar software de acordo com o projeto escolhido
+
+Product Backlog: inserir tudo que passar pela cabeça de cada integrante do time de forma individual e sem críticas as ideias, tarefas cotidianas(reação, wiki, repositório etc...), histórias e tarefas em geral.
+
+Escolher as ferramentas e forma de organização do trabalho:
+Ex: Foto 
+
+Criar o gráfico Burndown chart: http://blog.myscrumhalf.com/2012/01/burndown-chart-medindo-o-progresso-de-sua-sprint-e-trazendo-indicativos-do-processo-de-trabalho-da-equipe/ 
+
+No começo da Sprint #1(aula de quarta), com ajuda do Product Owner vamos "filtrar" as tarefas, priorizar, dimensionar as histórias(usando estimativa de análise como o Planning Poker), separar as funcionalidades, entregas, quebrar "épicos" em histórias menores e estimar o MVP.
+
+Algumas relexõs sobre a aplicação do Scrum:
+
+Maus cheiros: Perda de ritmo(reunião diária não ocorre), Scrum Master delega tarefas, rebuião diária é para o Scrum Master.
+
+Boas práticas: Código deve ser legível, bom uso de variáveis/métodos/funções, padrão de codificação.
+
+Definir conceito de pronto pelo time(testes etc...)
+
+Estabelecer acordo entre integrantes do time sobre o ritmo do projeto.
+
+Trazer evidências do MVP, criar draft de versão, identificar épicos e temas.
+
+Na próxima tarefa, vou detalhar como serão as avaliações da disciplina Já adianto que a maioria dos times estão computando bons pontos através das páginas dos times na wiki do projeto(onde acompanho diariamente).
