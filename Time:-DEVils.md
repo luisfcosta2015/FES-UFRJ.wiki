@@ -34,10 +34,10 @@
     <th><u>Link</u></th>
   </tr>
   <tr>
-    <td><strong>Parágrafo 1</strong></td>
-    <td>Parágrafo sobre Desenvolvimento Ágil, Scrum Master e Requisitos</td>
+    <td><strong>Reação 1</strong></td>
+    <td>Texto sobre Desenvolvimento Ágil, Scrum Master e Requisitos</td>
     <td align="center"><strong>21/03/2018</strong></td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#parágrafo-1">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#reação-1">Link</a></td>
   </tr>
   <tr>
     <td><strong>PMCanvas</strong></td>
@@ -47,10 +47,10 @@
   </tr>
   
   <tr>
-    <td><strong>Parágrafo 2</strong></td>
-    <td>Parágrafo sobre as aulas do dia 26/03 e 28/03</td> 
+    <td><strong>Reação 2</strong></td>
+    <td>Texto sobre as aulas do dia 26/03 e 28/03</td> 
     <td align="center"><strong>02/04/2018</strong></td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#parágrafo-2">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#reação-2">Link</a></td>
   </tr>
 
 <tr>
@@ -67,7 +67,7 @@
    <hr>
    <br>
 
-  <h1 align="center">Parágrafo 1</h1>
+  <h1 align="center">Reação 1</h1>
  <ul>
   <li><h2>Metodologia ágil - o que é?</h2></li>
 </ul>
@@ -116,7 +116,7 @@ Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e ut
    <hr>
    <br>
 
-  <h1>Parágrafo 2</h1>
+  <h1>Reação 2</h1>
 
    <br> 
    <hr>
