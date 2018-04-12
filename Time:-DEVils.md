@@ -124,8 +124,9 @@ Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e ut
 
 <p>O professor mostrou sua área de trabalho na ferramenta, dando dicas de utilização. Como por exemplo, montagem de cards, listas, cores para identificar prioridades e inclusão de membros nas tarefas. A partir da análise do Trello que o professor, o time modificou algumas ideias que tinham sobre organização de requisitos e sprints no board.
 </p>
-<li><strong>A Ferramenta</li></strong>
-<p>O programa dispõe de um quadro (board), onde possui as listas (lists). Geralmente, cada lista define os passos de uma ação específica, facilitando a distribuição e o monitoramento das tarefas. Nós, do time DEVils, criamos listas como “Informações úteis”, “To Do”, “Priorizado”, “Doing”, "Problemas Encontrados" e "Done".
+
+<p><strong>A Ferramenta:</strong>
+O programa dispõe de um quadro (board), onde possui as listas (lists). Geralmente, cada lista define os passos de uma ação específica, facilitando a distribuição e o monitoramento das tarefas. Nós, do time DEVils, criamos listas como “Informações úteis”, “To Do”, “Priorizado”, “Doing”, "Problemas Encontrados" e "Done".
 Em cada lista ficam agrupados os cartões (cards). Cada cartão representa uma tarefa específica, como “Desenvolver parágrafo 2”.
 Nestes podemos colocar os responsáveis por uma tarefa, o prazo e uma nota para estes. Após a conclusão, o cartão correspondente pode ser movido entre listas e futuramente arquivado.
 </p>
@@ -137,7 +138,8 @@ Nestes podemos colocar os responsáveis por uma tarefa, o prazo e uma nota para 
 <li><strong>Mapa Mental</li></strong>
 <p>Foi passado um trabalho onde teríamos que fazer um mapa mental relacionado ao projeto a ser desenvolvido para a disciplina. O professor apresentou a ferramenta GoConqr e tirou dúvidas sobre o ponta pé inicial para elaborar um bom mapa mental.
 </p>
-<p>O que é?
+
+<p><strong>O que é?</strong>
 O Mapa Mental é um guia para aumentar a produtividade do time e ajudar a organizar os pensamentos e informações, utilizando palavras-chave, a partir de um tema central.
 Não é apenas um esboço de pensamentos, mas algo que auxilia na comunicação em diversos ângulos.
 </p>
@@ -145,8 +147,9 @@ Não é apenas um esboço de pensamentos, mas algo que auxilia na comunicação 
 <li><strong>Canvas</li></strong>
 <p>Tivemos um debate sobre a elaboração do Canvas pelo grupo. Apontamos nossos principais desafios e como lidamos com eles. Além disso, o professor corrigiu o Canvas entregue e nos deu seu feedback sobre pontos a melhorar e como poderíamos desenvolver melhor nossas ideias. Um ponto extremamente importante foi explorar um tempo de aula para buscar em outros grupos, baseado nas dificuldades e pontos fortes deles, como poderíamos melhorar o que foi apontado pelo professor, gerando um ambiente colaborativo e muito enriquecedor.
 </p>
-A ideia principal
-<p>A ideia é aplicar um plano de projeto de maneira mais amigável e rápida. Para fazer um projeto utilizando o Canvas é preciso ter apenas post-its e uma folha no formato A1. Os post-its nos dão uma limitação para escrevermos e, com isso, informamos apenas o essencial, assim economizando tempo e algumas informações que talvez não fossem tão relevantes para o andamento do projeto. A folha A1 é dividida em blocos. 
+
+<p><strong>A ideia principal:</strong>
+A ideia é aplicar um plano de projeto de maneira mais amigável e rápida. Para fazer um projeto utilizando o Canvas é preciso ter apenas post-its e uma folha no formato A1. Os post-its nos dão uma limitação para escrevermos e, com isso, informamos apenas o essencial, assim economizando tempo e algumas informações que talvez não fossem tão relevantes para o andamento do projeto. A folha A1 é dividida em blocos. 
 O Canvas representa somente o que for essencial para o projeto, podendo ser utilizado como documento único do mesmo ou como ferramenta que servirá para auxiliar sua lógica.
 </p>
 
