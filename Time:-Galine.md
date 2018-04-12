@@ -78,7 +78,7 @@
 caso a Galine.</p>
 <p align="justify">Para começar é necessário clonar o repositório do projeto com o comando:
 <br><code> git clone https://github.com/luisfcosta2015/FES-UFRJ.git </code></p>
-<p align="justify">Assim, se der o comadno git branch vai perceber que aparece "*master" isso indica que você está trabalhando na branch master, mas você quer trabalhar na branch Galine. Com isso, é necessário criar a branch do nosso time no seu computador:
+<p align="justify">Assim, se der o comadno <code>git branch</code> vai perceber que aparece "*master" isso indica que você está trabalhando na branch master, mas você quer trabalhar na branch Galine. Com isso, é necessário criar a branch do nosso time no seu computador:
 <br><code> git branch Galine </code> (Galine significa o nome da branch que estou criando no computador)</p>
 <p align="justify">Agora com a branch criada é preciso mudar para essa branch nova
 <br><code> git checkout Galine </code> (assim você sai da master e vai para a branch Galine)</p>
