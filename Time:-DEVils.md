@@ -35,7 +35,7 @@
   </tr>
   <tr>
     <td><strong>Reação 1</strong></td>
-    <td>Texto sobre Desenvolvimento Ágil, Scrum Master e Requisitos</td>
+    <td>Resumo sobre Desenvolvimento Ágil, Scrum Master e Requisitos. Aulas dos dias 19/03 e 21/03</td>
     <td align="center"><strong>21/03/2018</strong></td> 
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#reação-1">Link</a></td>
   </tr>
@@ -48,7 +48,7 @@
   
   <tr>
     <td><strong>Reação 2</strong></td>
-    <td>Texto sobre as aulas do dia 26/03 e 28/03</td> 
+    <td>Resumo sobre as aulas do dia 26/03 e 28/03</td> 
     <td align="center"><strong>02/04/2018</strong></td> 
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#reação-2">Link</a></td>
   </tr>
@@ -58,6 +58,20 @@
     <td>Mapa mental sobre o projeto da disciplina</td> 
     <td align="center"><strong>02/04/2018</strong></td> 
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#mapa-mental">Link</a></td>
+  </tr>
+
+<tr>
+    <td><strong>Reação 3</strong></td>
+    <td>Resumo sobre as aulas do dia 02/04 e 04/04</td> 
+    <td align="center"><strong>09/04/2018</strong></td> 
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#reação-3">Link</a></td>
+  </tr>
+
+<tr>
+    <td><strong>Reação 4</strong></td>
+    <td>Resumo sobre as aulas do dia 09/04 e 11/04</td> 
+    <td align="center"><strong>16/04/2018</strong></td> 
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#reação-4">Link</a></td>
   </tr>
 
 </table>
@@ -166,6 +180,17 @@ O Canvas representa somente o que for essencial para o projeto, podendo ser util
   <h1>Mapa Mental</h1>
   <img src="https://scontent-gig2-1.xx.fbcdn.net/v/t35.0-12/29995272_2162896163750997_264586662_o.png?_nc_cat=0&_nc_eui2=v1%3AAeGz1td5dNF6c8doh4saP1VdVPSDdRWLoNnh5on9okWbHRH7yDMiwhSJMre3RC4I-3cbbQR6eC2fUw4yDFmYqy1w2au6uDd2uzRlERfPnj3ncg&oh=35f25e4b1b0a09c6652d4feec77a6e8d&oe=5AC4A9D5" alt="Mapa Mental">
 
+   <br> 
+   <hr>
+   <br>
+
+  <h1>Reação 3</h1>
+
+   <br> 
+   <hr>
+   <br>
+
+  <h1>Reação 4</h1>
 
 
 </body>
