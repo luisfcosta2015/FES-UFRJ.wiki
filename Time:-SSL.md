@@ -56,3 +56,19 @@ O crescimento da demanda por tecnologia de ponta e, consequentemente, aperfeiço
   <img src="https://imgur.com/LFe6RVT.jpg" width="300" /> 
   <img src="https://imgur.com/1ZaKoBZ.jpg" width="300" />
 </p>
+
+## Git Hub
+* GitK - Mostra os comits dados.
+* GitAware - Mostra path + branch.
+* GitDiff - Vê a diferença entre arquivos no terminal.
+* GitBranch - Vizualiza branchs.
+  * GitBranch <<ñome da nova branch>> - Cria uma nova branch.
+* Git Merge dev - Mergeia a branch dada no argumento com a branch ativa.
+* Git remote -v - Vizualiza repositório remoto.
+* Checkout <<código do comit>> - Vai para o comit informado.
+
+**Conflito**
+
+* Tentar trabalhar em funcionalidades mais diferentes.
+  * Não colocar muitas funcionalidades parecidas na sprint.
+* Padronizar escrita do código.
