@@ -137,7 +137,7 @@ Nestes podemos colocar os responsáveis por uma tarefa, o prazo e uma nota para 
 <p>O professor incentivou toda a turma a criar uma Wiki no GitHub da matéria, no intuito de detalhar e documentar as tarefas desenvolvidas pelo grupo. Com isso, possibilitar um repositório rico para estudos e análises futuras. A Wiki ilumina uma ideia colaborativa, criando um produto coletivo onde quem quiser agregar poderá escrever e essa página irá enriquecendo com a contribuição de cada um do time, que condensaria tudo o que já foi escrito.
 <p>
 
-</ul>
+<ul>
 <li><strong><h2>Mapa Mental</h2></li></strong>
 </ul>
 <p>Foi passado um trabalho onde teríamos que fazer um mapa mental relacionado ao projeto a ser desenvolvido para a disciplina. O professor apresentou a ferramenta GoConqr e tirou dúvidas sobre o ponta pé inicial para elaborar um bom mapa mental.
@@ -148,7 +148,7 @@ O Mapa Mental é um guia para aumentar a produtividade do time e ajudar a organi
 Não é apenas um esboço de pensamentos, mas algo que auxilia na comunicação em diversos ângulos.
 </p>
 
-</ul>
+<ul>
 <li><strong><h2>Canvas</h2></li></strong>
 </ul>
 <p>Tivemos um debate sobre a elaboração do Canvas pelo grupo. Apontamos nossos principais desafios e como lidamos com eles. Além disso, o professor corrigiu o Canvas entregue e nos deu seu feedback sobre pontos a melhorar e como poderíamos desenvolver melhor nossas ideias. Um ponto extremamente importante foi explorar um tempo de aula para buscar em outros grupos, baseado nas dificuldades e pontos fortes deles, como poderíamos melhorar o que foi apontado pelo professor, gerando um ambiente colaborativo e muito enriquecedor.
