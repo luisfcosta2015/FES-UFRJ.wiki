@@ -18,9 +18,9 @@ Nosso objetivo principal é a busca pelo conhecimento nos métodos ágeis e sua 
 ### Membros do Time
 
 * Daniel La Rubia - [GitHub](https://github.com/dlarubia)
-* Dennison Monteiro 
-* Elvis Nóbrega
-* Lucas Telles
+* Dennison Monteiro - [GitHub](https://github.com/Ohbit97)
+* Elvis Nóbrega - [GitHub](https://github.com/elvismdnin)
+* Lucas Telles - [GitHub](https://github.com/ltellesfl)
 
 ### Acompanhadores 
 
