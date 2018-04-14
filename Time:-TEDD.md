@@ -7,7 +7,7 @@
 
 ***
 
-### Sobre o Projeto
+### Sobre o Projeto inicial:
 
 Formado por alunos da turma de Fundamentos de Engenharia de Software da Universidade Federal do Rio de Janeiro (UFRJ), o TEDD é um time estruturado para prática e desenvolvimento das capacidades individuais e coletivas em torno dos métodos ágeis. No período de 2018-1, realizaremos um trabalho com o software i-Educar, que é uma ferramenta livre e com código disponibilizado online com fins de tornar mais prática e fácil a gestão de processos das escolas, reunindo dados dos alunos e dando suporte aos profissionais que trabalham com as redes de ensino. Você pode saber mais do projeto i-Educar clicando neste [link](https://github.com/ieducar/ieducar) :link:.
 
@@ -15,17 +15,10 @@ Fomos colocados diante de um cenário real que consiste basicamente em um proble
 
 Nosso objetivo principal é a busca pelo conhecimento nos métodos ágeis e sua aplicação para desenvolver um componente externo (um Plugin ou API) que permitirá ao cliente customizar os relatórios de acordo com suas necessidades. Todo o desenvolvimento será feito em Java com o auxílio da ferramenta Trello (personalizado para funcionar como Canvas para a equipe). Todo o processo de desenvolvimento estará documentado nesta Wiki, tais como os códigos e ideias que venham a surgir.
 
-### Mapa Mental
-
-Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualização e reunião das informações que temos no momento. 
-
-![](https://i.imgur.com/5QPbdMn.png)
-
-
 ### Membros do Time
 
-* Daniel La Rubia 
-* Dennison Monteiro
+* Daniel La Rubia
+* Dennison Monteiro 
 * Elvis Nóbrega
 * Lucas Telles
 
@@ -34,16 +27,69 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualizaç�
 * Professor Eber Assis Schmitz
 * Professor Luis Felipe Coimbra Costa
 
-
 ### Lista de Tarefas
 - [x] :busts_in_silhouette: Formação dos Times  
 - [x] :memo: Resenha - Semana 1: Os métodos ágeis e o Scrum 
 - [x] :rocket: Project Model Canvas: Primeira demarcação de objetivos e ideias por parte da equipe 
 - [x] :question: Criação de uma Wiki própria para o Time  
-- [ ] :memo: Resenha - Semana 2  
+- [x] :memo: Resenha - Semana 2  
 - [ ] :vertical_traffic_light: Etapas de Desenvolvimento
-- [x] :thought_balloon: Mapa mental
+- [x] :thought_balloon: [Mapa Mental](#Mapa-Mental)
 - [ ] :zap: Preparação da Sprint #0
+- [ ] :memo: Resenha - Semana 3
 - [ ] :zap: Sprint #1 e apresentação das histórias
+- [ ] :rocket: Kanban
+- [ ] :memo: Resenha - Semana 4
 
+***
+
+### Mapa Mental
+
+Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualização e reunião das informações que temos no momento. 
+
+![](https://i.imgur.com/5QPbdMn.png)
+
+### Project Model Canvas - Primeiro modelo [desatualizado]
+
+![](https://goo.gl/aBhNWy)
+
+***
+
+## Reações 
+
+
+### Resenha - Semana 1
+
+Como foi visto na última aula e debatido com o estimado Cesar Brod, o Scrum é uma metodologia derivada dos Métodos Ágeis que consiste numa série de passos que tem como objetivo tornar o processo de desenvolvimento de software mais eficiente, diminuindo o tempo necessário para entrega do produto final e acrescentando um maior valor de negócio.
+O nome de método ágil é uma expressão referente a um conjunto de métodos e boas práticas para o desenvolvimento de software. Ela surgiu para resolver os paradigmas que o desenvolvimento tradicional traziam, que eram: consumo de tempo superando o cronograma previsto, funcionalidades que não resolviam os problemas dos usuários, cancelamento do projeto por inviabilidade, dentre outros.
+
+O desenvolvimento tradicional é trabalhado no conceito de Desenvolvimento em Cascata, onde somente poderia passar para a próxima parte do projeto quando a anterior fosse terminada, o que causa um “trânsito” e fazia com que o projeto ficasse parado enquanto não solucionado algum problema, se existente.
+Com o estudo do método tradicional com o intuito de diminuir riscos e maximizar o sucesso da produção do software, adotou-se princípios do manifesto ágil que são:
+
+* Mais indivíduos e interação entre eles do que processos e ferramentas
+* Software em funcionamento mais que documentação abrangente
+* Colaboração com o cliente mais que negociação de contratos
+* Responder a mudanças mais que seguir um plano
+
+Com o método ágil, novas ideias são sempre discutidas para um melhor desempenho. Os trabalhadores estão sempre aprendendo com as necessidades do cliente, possibilitando alterações antes da entrega final.
+
+Basicamente o processo consiste em dois backlogs, o primeiro são as funcionalidades pedidas pelo Product Owner e, o segundo, as funcionalidades que as equipes são capazes de implementar. É feito um planejamento da Sprint (que é realizada num período curto de tempo, entre uma semana a um mês) e, diariamente, além das “dailys” é feita uma inspeção pelo Scrum Master para garantir o bom andamento do projeto. Ao fim do Sprint, analisam-se as funcionalidades que até o momento estão prontas e verifica se precisam passar por mais um ciclo. Nessa metodologia o Scrum Master é responsável por fazer a ponte entre o Product Owner e a equipe de desenvolvimento e garantir que o andamento do projeto vai funcionar perfeitamente, sem interferências externas e removendo possíveis obstáculos que possam surgir. O Product Owner é aquele que cria o Backlog de funcionalidades que se deseja no produto, verifica se aceita ou rejeita o que foi desenvolvido e também cuida da parte de rentabilidade.
+
+Concluindo, enxergamos o Scrum como mais uma forma de aprimorar o processo de desenvolvimento de software, tornando os factíveis problemas grandes em problemas menores, o que além de facilitar o trabalho melhora as relações entre desenvolvedores, times e clientes. 
+
+***
+
+### Resenha - Semana 2
+
+Nesta segunda semana (26/03 - 28/03), tivemos um conhecimento maior sobre a ferramenta Trello que foi apresentada pelo professor Luis Felipe. Além de tirar dúvidas sobre como utilizar e suas funcionalidades, foi apresentado a estrutura na ferramenta Trello de um projeto real que o professor trabalhou. Com esta conexão feita, o aprendizado e a aplicação sobre tal ferramenta elevou-se completamente, motivando a todos do meu time a utilizar a mesma. Na apresentação do projeto foi mostrado o conceito de boards, cards, backlog, sprints e a organização que segue o conceito de Kanban(“Backlog”, “Fazendo”, “Feito”).
+
+Além disso, foi feita uma motivação para atualizarmos constantemente a página Wiki do nosso repositório. Foi explicado como fazer essas atualizações junto com todos da turma.
+Por fim, tivemos a entrega do nosso Canvas. Nosso time teve destaque em Justification e tivemos a tarefa de com base no que foi explicado nas aulas, fazer alterações em campos onde o professor julgou que poderia melhorar, podendo consultar o canvas dos outros times, visto que o proposto não era uma competição, mas sim uma troca de conhecimentos para que todos possam aprimorar seus trabalhos.
+
+
+***
+
+### Resenha - Semana 3
+
+***
 _Continua_
