@@ -30,16 +30,16 @@ Nosso objetivo principal é a busca pelo conhecimento nos métodos ágeis e sua 
 ### Lista de Tarefas
 - [x] :busts_in_silhouette: Formação dos Times  
 - [x] :memo: [Resenha - Semana 1](#resenha---semana-1): Os métodos ágeis e o Scrum 
-- [x] :rocket: Project Model Canvas: Primeira demarcação de objetivos e ideias por parte da equipe 
+- [x] :rocket: [Project Model Canvas](#project-model-canvas---primeiro-modelo-desatualizado): Primeira demarcação de objetivos e ideias por parte da equipe 
 - [x] :question: Criação de uma Wiki própria para o Time  
 - [x] :memo: [Resenha - Semana 2](#resenha---semana-2): A ferramenta Trello e a entrega do Canvas   
 - [ ] :vertical_traffic_light: Etapas de Desenvolvimento
 - [x] :thought_balloon: [Mapa Mental](#mapa-mental)
 - [ ] :zap: Preparação da Sprint #0
-- [ ] :memo: Resenha - Semana 3
+- [ ] :memo: [Resenha - Semana 3](#resenha---semana-3): 
 - [ ] :zap: Sprint #1 e apresentação das histórias
 - [ ] :rocket: Kanban
-- [ ] :memo: Resenha - Semana 4
+- [ ] :memo: [Resenha - Semana 4](#resenha---semana-4):
 
 ***
 
