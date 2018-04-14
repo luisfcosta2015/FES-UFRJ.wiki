@@ -34,7 +34,7 @@ Nosso objetivo principal é a busca pelo conhecimento nos métodos ágeis e sua 
 - [x] :question: Criação de uma Wiki própria para o Time  
 - [x] :memo: Resenha - Semana 2  
 - [ ] :vertical_traffic_light: Etapas de Desenvolvimento
-- [x] :thought_balloon: [Mapa Mental](#Mapa-Mental)
+- [x] :thought_balloon: [Mapa Mental](https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-TEDD#mapa-mental)
 - [ ] :zap: Preparação da Sprint #0
 - [ ] :memo: Resenha - Semana 3
 - [ ] :zap: Sprint #1 e apresentação das histórias
