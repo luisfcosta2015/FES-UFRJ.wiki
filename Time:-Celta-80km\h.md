@@ -33,7 +33,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 
 | Produto  | Descrição | Entrega |
 | ------------- | ------------- | ------------- |
-| Canvas  | Canvas Montado Cooperativamente | [26/mar](https://docs.google.com/drawings/d/1qvgJXrkU4aZd8hbEvezFoyQR38S2Jn4giDn9OoOfgJg/edit?usp=sharing) |
+| Canvas  | Canvas Montado Cooperativamente | [26/mar](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/CANVAS%20CELTA%2080KM%252FH.pdf) |
 | Resumo I  | Resume aulas dos dias 19-21/03. Sobre manifesto ágil e scrum.  | [26/mar](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Rea%C3%A7%C3%B5es/Aula%2019-21%20mar.pdf) |
 | Resumo II  | Resume aulas dos dias 26-28/03. Sobre processo de software e _Canvas_.  | [02/abr](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Rea%C3%A7%C3%B5es/Aula%2026-28%20mar.pdf) |
 |Mapa Mental | Mapa mental sobre o projeto da disciplina | [02/abr](https://www.goconqr.com/pt-BR/p/13072709-Relat-rio-customiz-vel-Celta-80Km-h-mind_maps) |
