@@ -56,7 +56,7 @@ Para um Método Ágil funcionar, em especial o Scrum, é preciso uma lista de fu
 
 A elaboração da lista completa de funcionalidades só é possível a partir da Análise de Requerimento de Software, pois é nela que os profissionais competentes irão moldar o produto, entender sua proposta e, claro, suas funcionalidades chave para então encaminhá-las aos desenvolvedores.
 
-### [Relatório 2 Processo de Software e Canvas](http://goo.gl/cSvbDn)
+### [Relatório 2 - Processo de Software e Canvas](http://goo.gl/cSvbDn)
 
 Fundamentalmente, Processo de Software representa um amontoado de técnicas, modelos, e ações direcionadas para o desenvolvimento e manutenção de software e afins. Nesse contexto, equipes responsáveis pela produção se organizam em torno de diversos modelos em existência na indústria com o fim de gerir e dar sequência ao produto final que é o software funcional e em concordância com o que foi proposto para o mesmo. 
 
@@ -68,7 +68,7 @@ Entretanto, é amplamente criticado na indústria por suas características que 
 
 Como parte do Processo de Software, uma ferramenta que entrará como parte do projeto é o Project Model Canvas, que se dá por um quadro, impresso ou digital, aonde há regiões separadas (da esquerda para a direita numa progressão linear) para um amontoado considerável de necessidades e características que um processo desse tipo abrange. É de considerável ajuda às equipes, organizando desde de stakeholders, equipes, custos até restrições que inicialmente podem passar despercebidos. 
 
-### Relatório 3 Testes de Usabilidade e Sprint \#0
+### Relatório 3 - Testes de Usabilidade e Sprint \#0
 
 O conceito de Testes de Usabilidade foi apresentado como uma proposta interessante na parte de interação com o cliente - através de protótipos produzidos no papel, é possível dar ao cliente uma ideia do que se pode desenvolver e como ele irá interagir com o produto final. 
 
@@ -77,7 +77,7 @@ Acredita-se que estes testes de funcionalidade, juntamente com as tirinhas de de
 
 A equipe GaaraVSRocklee.wmv espera entregar a Sprint \#0 na forma do Trello, plataforma aonde serão organizadas as entregas/backlog do Scrum e cada sprint será formalizada dentro do Trello do grupo. Além disso, uma visita rápida de uma responsável da Prefeitura de Caxias, Sandra, foi realizada para dar um pouco de luz ao projeto.
 
-### Relatório 4 Visita Prefeitura Caxias e debate Merendas x Relatório.
+### Relatório 4 - Visita Prefeitura Caxias e debate Merendas x Relatório.
 
 Foi realizada outra visita da equipe da prefeitura da Caxias, com duas responsáveis pela gestão do Sistema i-Educar, Sandra e Poliana. Houve um sentimento de definição maior do projeto em questão, posto que a turma foi apresentada o sistema i-Educar em funcionamento e problemas existentes da plataforma. Ficou claro também ao grupo que o software desejado pela prefeitura era uma distinta da inicialmente proposta de customização estética de relatórios - atualmente procura-se mais a resolução erros específicos da plataforma i-Educar com o sistema i-Report.
 
