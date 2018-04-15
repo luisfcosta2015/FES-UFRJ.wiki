@@ -49,7 +49,7 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualiza√ß√
 
 ![](https://i.imgur.com/5QPbdMn.png)
 
-### Project Model Canvas - Primeiro modelo v0.1
+### Project Model Canvas - Primeiro modelo [v0.1]
 
 ![](https://goo.gl/aBhNWy)
 
