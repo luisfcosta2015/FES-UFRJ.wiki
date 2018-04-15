@@ -1,8 +1,8 @@
 # TEDD 
- Desenvolvendo sempre bit a bit   (Logo oficial em produção)
+ Desenvolvendo sempre bito a bito
 
-<a href="https://i.imgur.com/yIylEAl.png">
-  <img src="https://imgur.com/yIylEAll.png" />
+<a href="https://i.imgur.com/88AiXKF.jpg">
+  <img src="https://i.imgur.com/88AiXKF.jpg" />
 </a>
 
 ***
