@@ -64,8 +64,13 @@
     <td> Caminho </td>
     <td> Pequeno texto explicando o caminho e o objetivo que o time decidiu trilhar quando decidiu que iria continuar com relatório Customizável </td>
     <td> 16/04 </td>
-    <td><a href=""> Link </a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-caminho-e-objetivo-"> Link </a></td>
   </tr>
+  <tr>
+    <td> Protótipo de tela </td>
+    <td> Protótipo de tela afim de realizar teste de usuários </td>
+    <td> 18/04 </td>
+    <a href=""> Link </a>
   <tr>
     <td> Reação 5 </td>
     <td> Parágrafo em relação aos conteúdos dados em sala nos dias 16/06 - 18/04 </td>
@@ -82,6 +87,11 @@
 
 <h1> Mapa Mental </h1>
 <a href="https://ibb.co/isk4X7"><img src="https://preview.ibb.co/nE6pzn/Relat_rio_Customiz_vel.png" alt="Relat_rio_Customiz_vel" border="0"></a>
+
+<h1> Caminho e objetivo </h1>
+<p align="justify">Dado que a equipe optou por continuar com o trabalho de Relatório Customizável traçamos como o nosso caminho, nossos objetivos, o seguinte: um software com uma interface amigável que possibilite diferentes templates de relatório para o usuário, e com essa escolha feita a  aplicação fará diferentes perguntas ao usuário para customizá-lo, ao final queremos que o relatório seja gerado em extensão de odt para então, se o usuário desejar, exportar para a pdf. As perguntas mencionadas acima seriam, por exemplo, “deseja a foto de qual lado?”, ou “nome para assinatura”, “qual a turma”, “nome do aluno” e assim por diante. </p>
+<p align="justify">O foco do grupo, por conta do pouco tempo, será produzir um MVP, sem a preocupação de conexão com o banco, que terá pelo menos um relatório completamente funcional e operando. Tal relatório iremos escolher a partir das necessidades da Prefeitura de Caxias. </p>
+<p align="justify">Com isso, ao final, pretendemos ter um produto que gere mais ou menos dois relatórios  que não dependerá do o iEducar ou do iReports. E assim, se tivermos tempo hábil, nós tentaremos fazer a conexão com banco a fim de refinar o projeto.Com isso, ao final, pretendemos ter um produto que gere mais ou menos dois relatórios  que não dependerá do o iEducar ou do iReports. E assim, se tivermos tempo hábil, nós tentaremos fazer a conexão com banco a fim de refinar o projeto.</p>
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
@@ -117,7 +127,7 @@ branch que está trablhando.</p>
 <p align="justify"></p>
 
 <h2> Reação da semana 09/04 - 11/04 </h2>
-<p align="justify">No dia 09/04 ocorreu um segundo momento de levantamento de requisitos com  Prefeitura de Caxias com a presença, novamente, da Sandra e da Poliana, membro equipe de desenvolvimento da prefeitura. A intenção era nos familiarizar com o funcionamento do iEducar e como as escolas o utilizavam, em meio a essa apresentação vimos que o iEducar não era usado de forma independente, o software iReports era usado para auxiliar na geração de relatórios. As principais problemas que elas apontaram  que nós do time focamos foram:  a questão de “title” e “page header” não estarem bem definidos dependendo de qual relatório está trabalhando, o mesmo para “page footer” e “last page footer”; o fato do relatório não ser responsivo; e a ausência de um arquivo que apresentasse os dados em forma de gráfico. Ao final dessa aula a Poliana mostrou, rapidamente, como funciona a questão do banco de dados e o problema de se trabalharem com mais de 178 tabelas. Já na quarta-feira, 11/04, a primeira hora da aula foi dedicada para reparar confusões e mal entendidos da última aula quanto ao projeto, de forma que uma segunda proposta de trabalho fora apresentada (software para controle de merendas). Porém, o time Galine continuará com a proposta do Relatório Customizável e traçamos o nosso caminho de projeto. Com isso, ao fim da aula, o professor Luis nos apresentou a imagem do “Velejador” explicando seu significado, como a ancora e riscos e o vento sendo incentivo.</p>
+<p align="justify">No dia 09/04 ocorreu um segundo momento de levantamento de requisitos com  Prefeitura de Caxias com a presença, novamente, da Sandra e da Poliana, membro equipe de desenvolvimento da prefeitura. A intenção era nos familiarizar com o funcionamento do iEducar e como as escolas o utilizavam, em meio a essa apresentação vimos que o iEducar não era usado de forma independente, o software iReports era usado para auxiliar na geração de relatórios. As principais problemas que elas apontaram  que nós do time focamos foram:  a questão de “title” e “page header” não estarem bem definidos dependendo de qual relatório está trabalhando, o mesmo para “page footer” e “last page footer”; o fato do relatório não ser responsivo; e a ausência de um arquivo que apresentasse os dados em forma de gráfico. Ao final dessa aula a Poliana mostrou, rapidamente, como funciona a questão do banco de dados e o problema de se trabalharem com mais de 178 tabelas. Já na quarta-feira, 11/04, a primeira hora da aula foi dedicada para reparar confusões e mal entendidos da última aula quanto ao projeto, de forma que uma segunda proposta de trabalho fora apresentada (software para controle de merendas). Porém, o time Galine continuará com a proposta do Relatório Customizável e traçamos o nosso <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-caminho-e-objetivo-"> caminho</a> de projeto. Com isso, ao fim da aula, o professor Luis nos apresentou a imagem do “Velejador” explicando seu significado, como a ancora e riscos e o vento sendo incentivo.</p>
 
 <h2> Reação da semana 02/04 - 04/04 </h2>
 <p align="justify">A aula de segunda-feira foi introduzida com um vídeo explicando a importância sobre testes de usabilidade e como é barato fazer, uma vez que é possível e comum fazer a prototipagem inicial com o papel e checar se a interface realmente está intuitiva e amigável para o usuário. Partindo para o final da aula tivemos a visita da Sandra, representante da prefeitura de Caxias, em que tivemos a possibilidade de fazer um levantamento de requisitos e fazer as devidas anotações. 
