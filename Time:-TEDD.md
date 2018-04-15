@@ -53,12 +53,16 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualizaç�
 
 ![](https://goo.gl/aBhNWy)
 
-***
+
+<br>
 
 ## Reações 
 
+<br>
 
 ### Resenha - Semana 1
+
+***
 
 Como foi visto na última aula e debatido com o estimado Cesar Brod, o Scrum é uma metodologia derivada dos Métodos Ágeis que consiste numa série de passos que tem como objetivo tornar o processo de desenvolvimento de software mais eficiente, diminuindo o tempo necessário para entrega do produto final e acrescentando um maior valor de negócio.
 O nome de método ágil é uma expressão referente a um conjunto de métodos e boas práticas para o desenvolvimento de software. Ela surgiu para resolver os paradigmas que o desenvolvimento tradicional traziam, que eram: consumo de tempo superando o cronograma previsto, funcionalidades que não resolviam os problemas dos usuários, cancelamento do projeto por inviabilidade, dentre outros.
@@ -77,21 +81,23 @@ Basicamente o processo consiste em dois backlogs, o primeiro são as funcionalid
 
 Concluindo, enxergamos o Scrum como mais uma forma de aprimorar o processo de desenvolvimento de software, tornando os factíveis problemas grandes em problemas menores, o que além de facilitar o trabalho melhora as relações entre desenvolvedores, times e clientes. 
 
-***
+<br>
 
 ### Resenha - Semana 2
+
+***
 
 Nesta segunda semana (26/03 - 28/03), tivemos um conhecimento maior sobre a ferramenta Trello que foi apresentada pelo professor Luis Felipe. Além de tirar dúvidas sobre como utilizar e suas funcionalidades, foi apresentado a estrutura na ferramenta Trello de um projeto real que o professor trabalhou. Com esta conexão feita, o aprendizado e a aplicação sobre tal ferramenta elevou-se completamente, motivando a todos do meu time a utilizar a mesma. Na apresentação do projeto foi mostrado o conceito de boards, cards, backlog, sprints e a organização que segue o conceito de Kanban(“Backlog”, “Fazendo”, “Feito”).
 
 Além disso, foi feita uma motivação para atualizarmos constantemente a página Wiki do nosso repositório. Foi explicado como fazer essas atualizações junto com todos da turma.
 Por fim, tivemos a entrega do nosso Canvas. Nosso time teve destaque em Justification e tivemos a tarefa de com base no que foi explicado nas aulas, fazer alterações em campos onde o professor julgou que poderia melhorar, podendo consultar o canvas dos outros times, visto que o proposto não era uma competição, mas sim uma troca de conhecimentos para que todos possam aprimorar seus trabalhos.
 
-
-***
+<br>
 
 ### Resenha - Semana 3
 
 ***
+
 Nesta semana tivemos o primeiro contato com a nossa "cliente", a Sandra, que é a principal pessoa na aplicação do iEducar nas escolas de Caxias. <br>
 Ela expôs algumas das dificuldades das escolas de Caxias em usar o sistema em tudo, dentre esses problemas existe a dificuldade de algumas escolas terem computadores conectados à rede, para que acessem e possam inserir os dados no banco centralizado.<br>
 A Sandra também explicou como funciona a aderência dos usuários (escolas) ao sistema. Antes do iEducar todos os formulários eram feitos em um trabalho extensivo, a fim de coletar todos os dados e colocá-los de uma forma organizada, e a maior proposta do sistema vem nesse ponto, simplificar os cálculos e exposição de relatórios. Ela falou também sobre os principais documentos que as escolas usam, o Livro de Matrículas e a Ata de Resultados.<br>
