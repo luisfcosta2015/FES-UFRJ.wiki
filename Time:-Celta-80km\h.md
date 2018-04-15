@@ -37,8 +37,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Resumo I  | Resume aulas dos dias 19-21/03. Sobre manifesto ágil e scrum.  | [26/mar](https://docs.google.com/document/d/1ccoyVBziiVz6kFCUHG2CN7SWsKvNz6EnOCqUPiVniYY/edit?usp=sharing) |
 | Resumo II  | Resume aulas dos dias 26-28/03. Sobre processo de software e _Canvas_.  | [02/abr](https://docs.google.com/document/d/1aDAwgrvf_klD2KofzhHbMBdcUpk8SzTP3J2QVKIpuDc/edit?usp=sharing) |
 |Mapa Mental | Mapa mental sobre o projeto da disciplina | [02/abr](https://www.goconqr.com/pt-BR/p/13072709-Relat-rio-customiz-vel-Celta-80Km-h-mind_maps) |
-|Resumo III | Resume aulas dos dias 02-04/04. Sobre o levantamento de requisitos levando em conta a prefeitura de Caxias | [09/abr] |
-|Resumo IV | Resume aulas dos dias 09-11/04. Discussão sobre o rumo do projeto tendo em vista os problemas apresentados por Caxias | [16/abr] |
+|Resumo III | Resume aulas dos dias 09-11/04. Discussão sobre o rumo do projeto tendo em vista os problemas apresentados por Caxias | [16/abr] |
 
 ##  Resumo I - Manifesto Ágil e Scrum
 
