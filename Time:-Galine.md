@@ -77,11 +77,11 @@
 <br>
 <br>
 
-<h1> Mapa Mental </h1>
-<a href="https://ibb.co/isk4X7"><img src="https://preview.ibb.co/nE6pzn/Relat_rio_Customiz_vel.png" alt="Relat_rio_Customiz_vel" border="0"></a>
-
 <h1> Canvas do Projeto </h1>
 <a href="https://ibb.co/ch9yPn"><img src="https://preview.ibb.co/iW61c7/photo5044134769700481004.jpg" alt="photo5044134769700481004" border="0"></a><br />
+
+<h1> Mapa Mental </h1>
+<a href="https://ibb.co/isk4X7"><img src="https://preview.ibb.co/nE6pzn/Relat_rio_Customiz_vel.png" alt="Relat_rio_Customiz_vel" border="0"></a>
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
