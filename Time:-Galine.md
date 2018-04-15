@@ -60,6 +60,18 @@
     <td> 16/04 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-rea%C3%A7%C3%A3o-da-semana-0904---1104-"> Link </a></td>
   </tr>
+  <tr>
+    <td> Caminho </td>
+    <td> Pequeno texto explicando o caminho e o objetivo que o time decidiu trilhar quando decidiu que iria continuar com relatório Customizável </td>
+    <td> 16/04 </td>
+    <td><a href=""> Link </a></td>
+  </tr>
+  <tr>
+    <td> Reação 5 </td>
+    <td> Parágrafo em relação aos conteúdos dados em sala nos dias 16/06 - 18/04 </td>
+    <td> 22/04 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-reação-da-semana-1604---1804-">Link</a></td>
+  </tr>
 </table> 
 <br>
 <br>
@@ -101,8 +113,11 @@ branch que está trablhando.</p>
 <br>
 <h1> Parágrafos</h1>
 
-<h2> Reação da semana 09/04 - 11/04 </h2>
+<h2> Reação da semana 16/04 - 18/04 </h2>
 <p align="justify"></p>
+
+<h2> Reação da semana 09/04 - 11/04 </h2>
+<p align="justify">No dia 09/04 ocorreu um segundo momento de levantamento de requisitos com  Prefeitura de Caxias com a presença, novamente, da Sandra e da Poliana, membro equipe de desenvolvimento da prefeitura. A intenção era nos familiarizar com o funcionamento do iEducar e como as escolas o utilizavam, em meio a essa apresentação vimos que o iEducar não era usado de forma independente, o software iReports era usado para auxiliar na geração de relatórios. As principais problemas que elas apontaram  que nós do time focamos foram:  a questão de “title” e “page header” não estarem bem definidos dependendo de qual relatório está trabalhando, o mesmo para “page footer” e “last page footer”; o fato do relatório não ser responsivo; e a ausência de um arquivo que apresentasse os dados em forma de gráfico. Ao final dessa aula a Poliana mostrou, rapidamente, como funciona a questão do banco de dados e o problema de se trabalharem com mais de 178 tabelas. Já na quarta-feira, 11/04, a primeira hora da aula foi dedicada para reparar confusões e mal entendidos da última aula quanto ao projeto, de forma que uma segunda proposta de trabalho fora apresentada (software para controle de merendas). Porém, o time Galine continuará com a proposta do Relatório Customizável e traçamos o nosso caminho de projeto. Com isso, ao fim da aula, o professor Luis nos apresentou a imagem do “Velejador” explicando seu significado, como a ancora e riscos e o vento sendo incentivo.</p>
 
 <h2> Reação da semana 02/04 - 04/04 </h2>
 <p align="justify">A aula de segunda-feira foi introduzida com um vídeo explicando a importância sobre testes de usabilidade e como é barato fazer, uma vez que é possível e comum fazer a prototipagem inicial com o papel e checar se a interface realmente está intuitiva e amigável para o usuário. Partindo para o final da aula tivemos a visita da Sandra, representante da prefeitura de Caxias, em que tivemos a possibilidade de fazer um levantamento de requisitos e fazer as devidas anotações. 
