@@ -101,7 +101,7 @@
 
 <h1> Sail Boat Galine </h1>
 <a href="https://ibb.co/fuYBP7"><img src="https://preview.ibb.co/dNyd47/Sailboat.png" alt="Sailboat" border="0"></a><br />
-<h3> Riscos </h3>
+<h3> Rochas</h3>
 <ul><p align="justify">Negligenciar o projeto em prol de outras matérias</p></ul>
 <ul><p align="justify">Conhecimento de Banco de dados</p></ul>
 <ul><p align="justify">O que fazermos ser inutilizável </p></ul>
