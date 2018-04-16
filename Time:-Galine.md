@@ -67,6 +67,12 @@
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-caminho-e-objetivo-"> Link </a></td>
   </tr>
   <tr>
+    <td>Sail Boat Galine</td>
+    <td> Identificar na imagem "Sail boat" quais são os elementos na realidade da equipe Gaine </td>
+    <td> 16/04 - Em sala </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-sail-boat-galine-">Link</a></td>
+  </tr>
+  <tr>
     <td> Protótipo de tela </td>
     <td> Protótipo de tela afim de realizar teste de usuários </td>
     <td> 18/04 </td>
@@ -92,6 +98,27 @@
 <p align="justify">Dado que a equipe optou por continuar com o trabalho de Relatório Customizável traçamos como o nosso caminho, nossos objetivos, o seguinte: um software com uma interface amigável que possibilite diferentes templates de relatório para o usuário, e com essa escolha feita a  aplicação fará diferentes perguntas ao usuário para customizá-lo, ao final queremos que o relatório seja gerado em extensão de odt para então, se o usuário desejar, exportar para a pdf. As perguntas mencionadas acima seriam, por exemplo, “deseja a foto de qual lado?”, ou “nome para assinatura”, “qual a turma”, “nome do aluno” e assim por diante. </p>
 <p align="justify">O foco do grupo, por conta do pouco tempo, será produzir um MVP, sem a preocupação de conexão com o banco, que terá pelo menos um relatório completamente funcional e operando. Tal relatório iremos escolher a partir das necessidades da Prefeitura de Caxias. </p>
 <p align="justify">Com isso, ao final, pretendemos ter um produto que gere mais ou menos dois relatórios  que não dependerá do o iEducar ou do iReports. E assim, se tivermos tempo hábil, nós tentaremos fazer a conexão com banco a fim de refinar o projeto.Com isso, ao final, pretendemos ter um produto que gere mais ou menos dois relatórios  que não dependerá do o iEducar ou do iReports. E assim, se tivermos tempo hábil, nós tentaremos fazer a conexão com banco a fim de refinar o projeto.</p>
+
+<h1> Sail Boat Galine </h1>
+<a href="https://ibb.co/fuYBP7"><img src="https://preview.ibb.co/dNyd47/Sailboat.png" alt="Sailboat" border="0"></a><br />
+<h3> Riscos </h3>
+<ul><p align="justify">Negligenciar o projeto em prol de outras matérias</p></ul>
+<ul><p align="justify">Conhecimento de Banco de dados</p></ul>
+<ul><p align="justify">O que fazermos ser inutilizável </p></ul>
+
+<h3> Âncora </h3>
+<ul><p align="justify">Java (falta prática com bibliotecas de teste, gráficas e outras necessárias para o projeto)</p></ul>
+<ul><p align="justify">Não conseguirmos conciliar os horários dos membros</p></ul>
+
+<h3> Vento </h3>
+<ul><p align="justify">As ferramentas GitHub e trello para organização e Telegram e Discord para auxiliar e ajudar nessa falta de conciliação</p></ul>
+<ul><p align="justify">Apoio de especialistas na sala virtual</p></ul>
+<ul><p align="justify">Compreensão e auxilio do professor e das outras equipes</p></ul>
+
+<h3> Objetivo </h3>
+<ul><p align="justify">Entregar uma fatia vertical da nossa visão constante com o escopo e tempo da disciplina</p></ul>
+<ul><p align="justify">Ter a wiki e uma documentação formal relevante</p></ul>
+<ul><p align="justify">Produção de conhecimento, tal como, tutoriais que mostram como o Software funciona</p></ul>
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
