@@ -116,9 +116,9 @@
 <ul><p align="justify">Compreensão e auxilio do professor e das outras equipes</p></ul>
 
 <h3> Objetivo </h3>
-<ul><p align="justify">Entregar uma fatia vertical da nossa visão constante com o escopo e tempo da disciplina</p></ul>
+<ul><p align="justify">Entregar uma fatia vertical da nossa visão consistente com o escopo e tempo da disciplina</p></ul>
 <ul><p align="justify">Ter a wiki e uma documentação formal relevante</p></ul>
-<ul><p align="justify">Produção de conhecimento, tal como, tutoriais que mostram como o Software funciona</p></ul>
+<ul><p align="justify">Produção de conhecimento, tal como, um tutorial que mostra como o Software funciona</p></ul>
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
