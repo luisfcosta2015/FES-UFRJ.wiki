@@ -19,7 +19,7 @@ O time utilizará esta seção para publicar os avanços no projeto, bem como os
 |Hiromi Kame| Desenvolvedor | :star: | :heavy_check_mark: | :neutral_face: | :neutral_face: |
 |François Boéchat| Desenvolvedor | :star: | :heavy_check_mark: | :neutral_face: | :neutral_face: |
 
-**Legenda:**
+*Legenda:*
 * :neutral_face: : Iniciante
 * :heavy_check_mark: : Intermediário
 * :star: : Avançado
