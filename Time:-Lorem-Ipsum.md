@@ -12,7 +12,7 @@ O time utilizará esta seção para publicar os avanços no projeto, bem como os
 ## Equipe
 
 | Entregável | Papel | Lógica | Java | Mét. Ágeis | Git/Github | 
-|:---------------- |:-------------:|:-----:|:-----:|:-----:|:-----:|
+|:-------------------- |:-------------:|:-----:|:-----:|:-----:|:-----:|
 |Luis Felipe Costa| Product Owner | - | - | - | - |
 |Daniel Lopes| Scrum Master | :star: | :heavy_check_mark: | :star: | :heavy_check_mark: |
 |João Felipes| Desenvolvedor | :star: | :heavy_check_mark: | :neutral_face: | :heavy_check_mark: |
