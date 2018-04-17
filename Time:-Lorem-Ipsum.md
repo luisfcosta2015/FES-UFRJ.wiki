@@ -34,3 +34,8 @@ Desenvolver um componente para o software I-Educar para gerar relatórios custom
 | [Mapa mental](https://coggle.it/diagram/WtT5Ild3uLg8HU54/t/merenda/0e116bac6fd2485536772461bfc0217279400f4a309cd5c84152236f6d93528f) | Mapa mental do projeto para identificar melhor suas componentes | 02/04/2018 |
 | [Reação 3](https://docs.google.com/document/d/1qf4YKeuqYh6GkNHRfdPXNQnzFSe4XhbD23bTgMzUtlk/edit?usp=sharing) | Texto de até 250 palavras sobre as aulas com os temas: Testes de usabilidade e iEducar em Caxias | 09/04/2018 |
 | [Reação 4](https://docs.google.com/document/d/1wn-pPThqFhVwJgnqtJjeJKglzUHa9NmTrzRRVD1DeWg/edit?usp=sharing) | Texto de até 250 palavras sobre as aulas com os temas:  | 16/04/2018 |
+
+## Reações às aulas
+
+### Reação 1
+
