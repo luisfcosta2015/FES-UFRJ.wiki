@@ -178,7 +178,7 @@ O Canvas representa somente o que for essencial para o projeto, podendo ser util
    <br>
 
   <h1>Mapa Mental</h1>
-  <img src="https://imgur.com/0pmrVqn" alt="Mapa Mental">
+  <img src="https://i.imgur.com/0pmrVqn.png" alt="Mapa Mental">
 
    <br> 
    <hr>
