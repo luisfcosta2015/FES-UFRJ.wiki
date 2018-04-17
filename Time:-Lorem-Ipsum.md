@@ -4,27 +4,27 @@
 
 ![Lorem Ipsum](http://www.quelinka.com/wp-content/uploads/2017/05/Lorem.jpg)
 
-## Sobre
+# Sobre
 Página dedicada ao grupo *Lorem Ipsum* da disciplina de Fundamentos de Engenharia de Software da Universidade Federal do Rio de Janeiro para o período de 2018.1.
 
 O time utilizará esta seção para publicar os avanços no projeto, bem como os entregáveis de cada etapa.
 
-## Equipe
+# Equipe
 
 * Daniel Lopes
 * João Felipe
 * Hiromi Kame
 * François Boechat
 
-## Objetivo
+# Objetivo
 
 Desenvolver um componente para o software I-Educar para gerar relatórios customizáveis e, durante o processo, aprender sobre o planejamento e desenvolvimento de software.
 
-## Links
+# Links
 * [Board de desenvolvimento](https://trello.com/b/VM3oBICK/relat%C3%B3rio-customizado)
 * [Pasta de documentos](https://drive.google.com/drive/folders/1xNSNyGCALVXi_mk4rizh7atAC7t9eBNm?usp=sharing)
 
-## Entregáveis
+# Entregáveis
 
 | Entregável    | Descrição     | Data de Entrega |
 |:---------------- |:------------- | :-----:|
@@ -35,9 +35,9 @@ Desenvolver um componente para o software I-Educar para gerar relatórios custom
 | [Reação 3](https://docs.google.com/document/d/1qf4YKeuqYh6GkNHRfdPXNQnzFSe4XhbD23bTgMzUtlk/edit?usp=sharing) | Texto de até 250 palavras sobre as aulas com os temas: Testes de usabilidade e iEducar em Caxias | 09/04/2018 |
 | [Reação 4](https://docs.google.com/document/d/1wn-pPThqFhVwJgnqtJjeJKglzUHa9NmTrzRRVD1DeWg/edit?usp=sharing) | Texto de até 250 palavras sobre as aulas com os temas:  | 16/04/2018 |
 
-## Reações às aulas
+# Reações às aulas
 
-### Reação 1
+# Reação 1
 
 Os métodos ágeis surgiram como alternativa aos antes utilizados modelos de desenvolvimento em cascata ou iterativo. Esses últimos eram muito focados na documentação do software e na sua regulamentação, este devendo ter uma série de documentos e diagramas muito bem feitos e analisados antes que o desenvolvimento em si pudesse começar. Isso tornava o processo lento e, com a chegada de novas tecnologias e aumento de demanda de software, esses modelos não mais satisfaziam a demanda do mercado.
 
