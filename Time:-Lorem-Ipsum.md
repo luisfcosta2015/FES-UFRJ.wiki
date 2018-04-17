@@ -44,12 +44,15 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 ## Canvas
 
-![Canvas](https://docs.google.com/uc?id=1mA7WPrkNofs8QyWFlRmb9R2VUJQtfSOj "Project Model Canvas")
+[![Canvas](https://docs.google.com/uc?id=1mA7WPrkNofs8QyWFlRmb9R2VUJQtfSOj "Project Model Canvas")][canvas-link]
+
+[canvas-link]: https://docs.google.com/drawings/d/1n22CHA8VIGmfYxp6Fam6K75_FNXwbpOpz7ziZEr3OgU/edit?usp=sharing
 
 ## Mapa Mental
 
-![Mapa Mental](https://docs.google.com/uc?id=1zru4NVCMzklgEK_kdBnsSM71medtTTaH "Mapa Mental")
+[![Mapa Mental](https://docs.google.com/uc?id=1zru4NVCMzklgEK_kdBnsSM71medtTTaH "Mapa Mental")][mapa-link]
 
+[mapa-link]: https://coggle.it/diagram/WtT5Ild3uLg8HU54/t/merenda/0e116bac6fd2485536772461bfc0217279400f4a309cd5c84152236f6d93528f
 
 ## Reações às aulas
 
@@ -93,3 +96,4 @@ Na última aula, foi falado sobre a Sprint #0 e como ela funciona e durante a au
 Foi feita uma nova entrevista para melhor levantamento de requisitos do projeto da componente para o sistema iEducar, com duas representantes da prefeitura de Caxias, Sandra e Poliana. Mais alguns problemas em relação ao iEducar foram apresentados. Entre eles, a falta de uma visualização dos dados dos relatórios em gráficos. Além disso, foram reiterados os problemas com titulos, header e footer que aparecem em mais páginas do que deveriam ou não aparecem onde deveriam (no caso do footer). Foi também discutido o problema com o banco de dados do sistema, que consiste de um total de 178 tabelas, tornando o trabalho de manipulação desses dados muito extenso e cansativo.
 
 Mais tarde, devido a todos os problemas apresentados na entrevista citada, somados a realização de que o projeto que a Prefeitura de Caxias esperava de nós era na verdade diferente da proposta que nos foi passada, o professor propôs um novo projeto. Esse projeto seria um sistema de gerenciamento das merendas para a Prefeitura de Caxias, com o objetivo de substituir o trabalho manual que é realizado atualmente com planilhas. Com um projeto bem mais definido e uma ideia mais clara do que precisa ser feito e de como fazê-lo, nosso grupo decidiu seguir nessa direção. Assim, esperamos ter os entregáveis anteriores (como plano de projeto e mapa mental) alterados para satisfazer essa mudança de direção para o projeto.
+	
