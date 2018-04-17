@@ -57,6 +57,12 @@ O crescimento da demanda por tecnologia de ponta e, consequentemente, aperfeiço
   <img src="https://imgur.com/1ZaKoBZ.jpg" width="300" />
 </p>
 
+
+<p float="left">
+   <img src="https://imgur.com/V8mbjy2.jpg" width="500" height="500" />
+   <img src="https://imgur.com/JnP23ZJ.jpg" width="700" height="400" />
+</p>
+
 ## Git Hub
 * GitK - Mostra os comits dados.
 * GitAware - Mostra path + branch.
