@@ -28,7 +28,7 @@ Desenvolver um componente para o software I-Educar para gerar relatórios custom
 
 | Entregável    | Descrição     | Data de Entrega |
 |:---------------- |:------------- | :-----:|
-| [Reação 1](#Reação-1) | Texto de até 250 palavras sobre as aulas com os temas: métodos ágeis e SCRUM | 26/03/2018 |
+| [Reação 1](###Reação-1) | Texto de até 250 palavras sobre as aulas com os temas: métodos ágeis e SCRUM | 26/03/2018 |
 | Canvas ([Trello](https://trello.com/b/CSF4hwIR/plano-de-projeto), [Imagem](https://docs.google.com/drawings/d/1n22CHA8VIGmfYxp6Fam6K75_FNXwbpOpz7ziZEr3OgU/edit?usp=sharing))| Project Model Canvas do projeto de componente | 26/03/2018 |
 | [Reação 2](https://docs.google.com/document/d/1Dscl2eZZ8I7OiVAJqjZ4DKy4nnZNpdnXE22G_eJFnME/edit?usp=sharing) | Texto de até 250 palavras sobre as aulas com os temas: processos de software e canvas | 02/04/2018 |
 | [Mapa mental](https://coggle.it/diagram/WtT5Ild3uLg8HU54/t/merenda/0e116bac6fd2485536772461bfc0217279400f4a309cd5c84152236f6d93528f) | Mapa mental do projeto para identificar melhor suas componentes | 02/04/2018 |
