@@ -1,6 +1,4 @@
-<div align="center">
-   <h1><b>Lorem Ipsum</b></h1>
-</div>
+# **Lorem Ipsum**
 
 ![Lorem Ipsum](http://www.quelinka.com/wp-content/uploads/2017/05/Lorem.jpg)
 
@@ -11,13 +9,13 @@ O time utilizará esta seção para publicar os avanços no projeto, bem como os
 
 ## Equipe
 
-| Entregável | Papel | Lógica | Java | Mét. Ágeis | Git/Github | 
-|:-------------------- |:-------------:|:-----:|:-----:|:-----:|:-----:|
-|Luis Felipe Costa| Product Owner | - | - | - | - |
-|Daniel Lopes| Scrum Master | :star: | :heavy_check_mark: | :star: | :heavy_check_mark: |
-|João Felipes| Desenvolvedor | :star: | :heavy_check_mark: | :neutral_face: | :heavy_check_mark: |
-|Hiromi Kame| Desenvolvedor | :star: | :heavy_check_mark: | :neutral_face: | :neutral_face: |
-|François Boéchat| Desenvolvedor | :star: | :heavy_check_mark: | :neutral_face: | :neutral_face: |
+| Entregável           | Papel         | Lógica | Java               | Mét. Ágeis     | Git/Github         |
+|:---------------------|:-------------:|:------:|:------------------:|:--------------:|:------------------:|
+|Luis Felipe Costa     | Product Owner | -      | -                  | -              | -                  |
+|Daniel Lopes          | Scrum Master  | :star: | :heavy_check_mark: | :star:         | :heavy_check_mark: |
+|João Felipes          | Desenvolvedor | :star: | :heavy_check_mark: | :neutral_face: | :heavy_check_mark: |
+|Hiromi Kame           | Desenvolvedor | :star: | :heavy_check_mark: | :neutral_face: | :neutral_face:     |
+|François Boéchat      | Desenvolvedor | :star: | :heavy_check_mark: | :neutral_face: | :neutral_face:     |
 
 *Legenda:*
 * :neutral_face: : Iniciante
@@ -30,18 +28,28 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 ## Links
 * [Board de desenvolvimento](https://trello.com/b/VM3oBICK/relat%C3%B3rio-customizado)
-* [Pasta de documentos](https://drive.google.com/drive/folders/1xNSNyGCALVXi_mk4rizh7atAC7t9eBNm?usp=sharing)
+* [Pasta de arquivos](https://drive.google.com/drive/folders/1xNSNyGCALVXi_mk4rizh7atAC7t9eBNm?usp=sharing)
 
 ## Entregáveis
 
-| Entregável    | Descrição     | Data de Entrega |
-|:---------------- |:------------- | :-----:|
-| [Reação 1](#reação-1) | Texto de até 250 palavras sobre as aulas com os temas: métodos ágeis e SCRUM | 26/03/2018 |
-| Canvas ([Trello](https://trello.com/b/CSF4hwIR/plano-de-projeto), [Imagem](https://docs.google.com/drawings/d/1n22CHA8VIGmfYxp6Fam6K75_FNXwbpOpz7ziZEr3OgU/edit?usp=sharing))| Project Model Canvas do projeto de componente | 26/03/2018 |
-| [Reação 2](#reação-2) | Texto de até 250 palavras sobre as aulas com os temas: processos de software e canvas | 02/04/2018 |
-| [Mapa mental](https://coggle.it/diagram/WtT5Ild3uLg8HU54/t/merenda/0e116bac6fd2485536772461bfc0217279400f4a309cd5c84152236f6d93528f) | Mapa mental do projeto para identificar melhor suas componentes | 02/04/2018 |
-| [Reação 3](#reação-3) | Texto de até 250 palavras sobre as aulas com os temas: Testes de usabilidade e iEducar em Caxias | 09/04/2018 |
-| [Reação 4](#reação-4) | Texto de até 250 palavras sobre as aulas com os temas: Novo levantamento iEducar e nova proposta de projeto | 16/04/2018 |
+| Entregável            	  | Descrição                                                                                                   | Data de Entrega |
+|:----------------------------|:------------------------------------------------------------------------------------------------------------|:---------------:|
+| [Reação 1](#reação-1)       | Texto de até 250 palavras sobre as aulas com os temas: métodos ágeis e SCRUM                                | 26/03/2018      |
+| [Canvas](#canvas)           | Project Model Canvas do projeto de componente                                                               | 26/03/2018      |
+| [Reação 2](#reação-2)       | Texto de até 250 palavras sobre as aulas com os temas: processos de software e canvas                       | 02/04/2018      |
+| [Mapa mental](#mapa-mental) | Mapa mental do projeto para identificar melhor suas componentes                                             | 02/04/2018      |
+| [Reação 3](#reação-3)       | Texto de até 250 palavras sobre as aulas com os temas: Testes de usabilidade e iEducar em Caxias            | 09/04/2018      |
+| [Reação 4](#reação-4)       | Texto de até 250 palavras sobre as aulas com os temas: Novo levantamento iEducar e nova proposta de projeto | 16/04/2018      |
+
+
+## Canvas
+
+![Canvas](https://docs.google.com/uc?id=1mA7WPrkNofs8QyWFlRmb9R2VUJQtfSOj "Project Model Canvas")
+
+## Mapa Mental
+
+![Mapa Mental](https://docs.google.com/uc?id=1zru4NVCMzklgEK_kdBnsSM71medtTTaH "Mapa Mental")
+
 
 ## Reações às aulas
 
@@ -76,8 +84,9 @@ Tivemos também uma curta entrevista com uma representante da prefeitura de Caxi
 
 Na última aula, foi falado sobre a Sprint #0 e como ela funciona e durante a aula pudemos começar a preparação dessa sprint para o projeto do nosso sistema.
 
-![Entrevista 1](https://drive.google.com/drive/folders/1xNSNyGCALVXi_mk4rizh7atAC7t9eBNm)
-![Entrevista 2](https://drive.google.com/file/d/1Vzllem26CldZ2qO8_xqVdWpX_w4VmZVI/view?usp=sharing)
+![Entrevista 1](https://docs.google.com/uc?id=1Vzllem26CldZ2qO8_xqVdWpX_w4VmZVI "Entrevista 1")
+
+![Entrevista 1](https://docs.google.com/uc?id=1AbH4qLyEpJYi7BZmSPSStpqWAHn3Owjk "Entrevista 1")
 
 ### Reação 4
 
