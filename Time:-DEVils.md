@@ -7,7 +7,7 @@
    <br>
 
    <div align="center">
-        <img src="https://scontent.fsdu5-1.fna.fbcdn.net/v/t34.0-12/29549967_2154191981288082_1093814728_n.png?_nc_cat=0&oh=1f2895e8dad3d7916add57e3204e4c1c&oe=5ABCD109" alt="timeDEVils">
+        <img src="https://i.imgur.com/3ZBTJhx.png" alt="timeDEVils">
    </div>
    <br> 
    <br>
