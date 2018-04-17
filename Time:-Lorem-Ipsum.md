@@ -37,7 +37,7 @@ Desenvolver um componente para o software I-Educar para gerar relatórios custom
 
 ## Reações às aulas
 
-### Reação 1
+###Reação 1
 
 Os métodos ágeis surgiram como alternativa aos antes utilizados modelos de desenvolvimento em cascata ou iterativo. Esses últimos eram muito focados na documentação do software e na sua regulamentação, este devendo ter uma série de documentos e diagramas muito bem feitos e analisados antes que o desenvolvimento em si pudesse começar. Isso tornava o processo lento e, com a chegada de novas tecnologias e aumento de demanda de software, esses modelos não mais satisfaziam a demanda do mercado.
 
