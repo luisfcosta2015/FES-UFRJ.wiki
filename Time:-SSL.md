@@ -78,3 +78,20 @@ O crescimento da demanda por tecnologia de ponta e, consequentemente, aperfeiço
 * Tentar trabalhar em funcionalidades mais diferentes.
   * Não colocar muitas funcionalidades parecidas na sprint.
 * Padronizar escrita do código.
+
+## Backlog
+* Categorizado por Planning poker
+<table>
+<tr><td>Summary</td>	<td>Story Points</td></tr>
+<tr><td>Criar página no i-educar para emitir parametros</td>	<td>xl</td></tr>
+<tr><td>Produzir saida em HTML e formatos alternativos</td>	<td>l</td></tr>
+<tr><td>Integras módulos de RS, SQL e DOM</td>	<td>xxl</td></tr>
+<tr><td>Criar exemplo de consultas SQL</td>	<td>m</td></tr>
+<tr><td>Criar exemplo de modelo HTML</td>	<td>m</td></tr>
+<tr><td>Criar exemplo de replacement specifier</td>	<td>m</td></tr>
+<tr><td>Definir módulo de leitura e alteração da arvore DOM</td>	<td>xxl</td></tr>
+<tr><td>Definir módulo de leitura e execução das consultas SQL</td>	<td>xl</td></tr>
+<tr><td>Definir módulo de leitura e interpretação para o replacement specifier</td>	<td>xl</td></tr>
+<tr><td>Configurar conexão com o BD do I-educar</td>	<td>xl</td></tr>
+<tr><td>Criar aplicação Java rodando no tomcat</td>	<td>l</td></tr>
+
