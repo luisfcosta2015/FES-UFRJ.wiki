@@ -30,6 +30,7 @@ O objetivo principal da equipe é construir uma aplicação de customização e 
 * Aprender na prática as técnicas de Engenharia de Software para que tenhamos a capacidade e segurança de aplicá-las sem receio em nossas carreiras.
 * Entendimento da relação com o cliente e aproveitamento da comunicação com vários especialistas.
 
+
 ## Entregas
 * Primeira Entrega:
   * Reação: Métodos Ágeis 
@@ -79,18 +80,18 @@ Então, também preocupados com o prazo, refizemos o planejamento de forma que c
 </p>
 
 ## Git Hub
-* GitK - Mostra os comits dados.
+* GitK - Mostra os commits dados.
 * GitAware - Mostra path + branch.
 * GitDiff - Vê a diferença entre arquivos no terminal.
-* GitBranch - Vizualiza branchs.
-  * GitBranch <<ñome da nova branch>> - Cria uma nova branch.
-* Git Merge dev - Mergeia a branch dada no argumento com a branch ativa.
-* Git remote -v - Vizualiza repositório remoto.
-* Checkout <<código do comit>> - Vai para o comit informado.
+* GitBranch - Visualiza branchs.
+  * GitBranch <<nome da nova branch>> - Cria uma nova branch.
+* Git Merge dev - faz "merge" da branch dada no argumento com a branch ativa.
+* Git remote -v - Visualiza repositório remoto.
+* Checkout <<código do commit>> - Vai para o commit informado.
 
-**Conflito**
+** Como evitar conflito**
 
-* Tentar trabalhar em funcionalidades mais diferentes.
+* Tentar trabalhar em funcionalidades o mais diferentes possíveis.
   * Não colocar muitas funcionalidades parecidas na sprint.
 * Padronizar escrita do código.
 
