@@ -31,13 +31,6 @@ Por motivos de agilização de workflow, este trello contém materiais disponív
 
 ## Mockups
 
-### Segunda iteração, sprint 0
-
-Sample Text
-
-#### [Álbum com todas as telas do Mockup](https://imgur.com/a/ULpWw)
-![Mockup 1](https://i.imgur.com/sEfaF2Z.png)
-
 ### Primeira iteração, pré-sprint 0
 Baseado nas primeiras impressões e expectativas do projeto, foi proposta um programa mais voltado para a customização não só de conteúdos como está previsto para o projeto real, mas também de layout e design de documentos oriundos do planejado plug-in de customização. Acredita-se que não representa o entregável final por esses motivos, mas por motivos de documentação preferiu-se deixar disponível essa trajetória do desenvolvimento.
 
@@ -52,7 +45,7 @@ Essa versão contemplaria um viés modularizado para a elaboração dos document
 ***
 
 ## [Documento do Projeto](https://goo.gl/PxG4iW)
-
+Este é o documento principal do projeto, nomeado openReport, que descreve seus requisitos e suas funcionalidades previstas à altura da Sprint #0 do desenvolvimento. 
 ## Relatórios produzidos _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 <br>
