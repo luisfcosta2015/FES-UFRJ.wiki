@@ -76,7 +76,7 @@
     <td> Protótipo de tela </td>
     <td> Protótipo de tela afim de realizar teste de usuários </td>
     <td> 18/04 </td>
-    <a href=""> Link </a>
+    <td><a href=""> Link </a></td>
   <tr>
     <td> Reação 5 </td>
     <td> Parágrafo em relação aos conteúdos dados em sala nos dias 16/06 - 18/04 </td>
