@@ -46,8 +46,21 @@ O crescimento da demanda por tecnologia de ponta e, consequentemente, aperfeiço
 
 <p>As ferramentas apresentadas em sala(trello e github) se mostraram imediatamente recursos maravilhosos para o projeto a ser entregue ao fim do período. O trello oferece a possibilidade de organizar um projeto com o grupo de forma fácil e rápida, criando listas que são apresentadas lado a lado, sendo tudo muito bem visível, e com o conteúdo que se desejar, permitindo assim que cada grupo crie sua própria "linguagem" de maneira customizada, além de permitir a criação de um quadro estilo Kanban para estruturação do fluxo de desenvolvimento com tudo disponível online de forma que todo o grupo pode visualizar e editar contribuindo. De maneira complementar, o GitHub se mostra como ferramenta imprescindível para o desenvolvimento, possibilitando que cada desenvolvedor tenha sua própria cópia do código fonte e possa subir isso ao projeto ao fim da tarefa, adicionando àquela parte e "fechando o pacote". No git, também, a ideia de fazer um tipo de wiki para cada grupo acendeu uma lâmpada na luz de todos, já que além de ter uma parte personalizada para evoluir junto ao projeto, serve de apoio à todos durante tarefas mal entendidas ou difíceis, tornando o cooperativismo uma prioridade, e o aprendizado uma consequência natural. E finalmente, as correções feitas ao Canvas clarearam todas as dúvidas restantes da semana anterior, e o projeto parece cada vez mais palpável. </p>
   * Mapa Mental 
-
 [![Mapa Mental](https://i.imgur.com/aIV7mWd.png)](https://i.imgur.com/aIV7mWd.png)
+* Quarta Entrega:
+  * Reação: Sociedade dos Programadores Mortos
+
+<p>Nós, como grupo estávamos bastante entrosados e animados com o projeto, tínhamos todo um plano a seguir com a aplicação I-educar, já tínhamos feito o canvas, mapa mental… na nossa mente  estava tudo certo para iniciar o projeto. Até que tivemos a última reunião com a Polyana e a Sandra. Nosso entendimento sobre qual era a necessidade do nosso cliente foi rapidamente ficando clara naquela reunião, mas de maneira igualmente rápida foi criando um sentimento de desânimo, justamente por entendermos quais tecnologias teríamos que utilizar e quais problemas surgir.
+</p><p>
+Naquela reunião tomamos conhecimento que a prefeitura de caxias não necessitava de uma aplicação local, pois como a Polyana bem disse, eles não poderiam em hipótese alguma fazer com que as escolas fossem obrigadas a colocar programas adicionais nos seus computadores. Portanto, nesse caso, entendemos que ela precisava de uma aplicação web.
+</p><p>
+Sabendo da necessidade de construir uma aplicação em java (Exigência do Professor Eber) e que fosse Web (Exigência da prefeitura de caixas) ficamos com a única opção de trabalhar com Java Web (Java EE), o que deixou a equipe apreensiva, pois, além de java web não ter boa fama em termos de complexidade e também o fato de não conhecermos tão bem esta tecnologia, não temos um prazo de cumprimento de projeto tão grande.
+</p><p>
+Com todos esses percalços resolvemos conversar com o professor para mudar o projeto, porém tivemos uma falha de comunicação e acabamos por seguir uma linha diferente da definida pelo professor, e isto ficou claro durante a apresentação das ideias feita no laboratório.
+</p><p>
+Então, também preocupados com o prazo, refizemos o planejamento de forma que contemplasse as restrições impostas e apesar de nos ser apresentado outra opção de projeto (O projeto das merendas), resolvemos continuar no projeto de relatórios para o I-educar.
+</p>
+
 
 ## Documentação Extra
 
@@ -61,10 +74,6 @@ O crescimento da demanda por tecnologia de ponta e, consequentemente, aperfeiço
 <p float="left">
    <img src="https://imgur.com/V8mbjy2.jpg" width="500" height="500" />
    <img src="https://imgur.com/JnP23ZJ.jpg" width="700" height="400" />
-</p>
-
-<p float="left">
-    <img src="https://drive.google.com/a/dcc.ufrj.br/file/d/14UpaiEspvZuNE2qk7tm_xI0vvqfNQUpb/view?usp=drivesdk.jpg" width="400" height="700" />
 </p>
 
 ## Git Hub
