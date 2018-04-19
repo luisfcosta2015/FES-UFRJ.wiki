@@ -56,7 +56,7 @@ Este é o documento principal do projeto, nomeado openReport, que descreve seus 
 ## Sprints
 ### Sprint 1 (em desenvolvimento)
 #### Primeiro Esboço de Modelo Entidade-Relacionamento para Back-end
-[E.R](https://i.imgur.com/brqgGz3.png)
+![E.R](https://i.imgur.com/brqgGz3.png)
 ## Relatórios produzidos _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 <br>
