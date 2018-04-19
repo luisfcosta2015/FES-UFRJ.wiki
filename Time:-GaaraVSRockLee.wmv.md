@@ -30,7 +30,7 @@ Por motivos de agilização de workflow, este trello contém materiais disponív
 ![Mapa Mental](https://i.imgur.com/4OfYltd.png)
 
 ## [Canvas](https://trello.com/b/VkX1UhGT/fes-canvas)
-
+![Canvas](https://i.imgur.com/9d89ZNQ.png)
 ## Mockups
 
 ### Segunda iteração, sprint 0
