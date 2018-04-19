@@ -25,19 +25,22 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 
 ## [Trello principal em uso](https://trello.com/b/CSv2qY3L/fes-20181-gvrlwmv)
 Por motivos de agilização de workflow, este trello contém materiais disponíveis aqui como **mockups, canvas, tirinhas**, assim como ferramentas e links úteis convenientemente organizados na primeira coluna. 
-## [Mapa Mental](https://i.imgur.com/4OfYltd.png)
+## ![Mapa Mental](https://i.imgur.com/4OfYltd.png)
 
 ## [Canvas](https://trello.com/b/VkX1UhGT/fes-canvas)
 
 ## Mockups
 
+### Segunda iteração, sprint 0
+#### [Álbum completo com os primeiros mockups](https://imgur.com/a/NRdGxYF), prévia disponível abaixo:
+![Mockup 1](https://i.imgur.com/Vlwx7Oo.png)
 ### Primeira iteração, pré-sprint 0
 Baseado nas primeiras impressões e expectativas do projeto, foi proposta um programa mais voltado para a customização não só de conteúdos como está previsto para o projeto real, mas também de layout e design de documentos oriundos do planejado plug-in de customização. Acredita-se que não representa o entregável final por esses motivos, mas por motivos de documentação preferiu-se deixar disponível essa trajetória do desenvolvimento.
 
 Essa versão contemplaria um viés modularizado para a elaboração dos documentos escolares - a partir de abas, como no Chrome, seriam extensíveis campos a escolha do usuário. Templates prontos seriam ofertados e haveria a opção de criar novos templates. 
 
-#### [Álbum com uma tela de tooltip do Mockup 0](https://imgur.com/a/NHOtZ)
-![Mockup 1](https://i.imgur.com/POFlDNW.png)
+#### [Álbum com uma tela de tooltip do Mockup 0](https://imgur.com/a/NHOtZ), prévia disponível abaixo
+![Mockup 0](https://i.imgur.com/POFlDNW.png)
 
 ## Comic de desenvolvimento
 ![Tirinha 1](https://i.imgur.com/wBHfkgu.png)
