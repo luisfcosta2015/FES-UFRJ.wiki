@@ -11,7 +11,7 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
    * **Matheus Vinicius da Silva de Figueiredo** - Desenvolvimento, pesquisa
    * **Pedro Vítor Marques Nascimento** - Design, arte, desenvolvimento, gestão
 ## Objetivo
-   * Desenvolver um módulo de extensão para o software de código aberto [*i-Educar*](https://github.com/ieducar/ieducar).
+   * Desenvolver um gerador modular de relatórios escolares a partir de templates criados pelo usuário, com uma estrutura de banco de dados que permita alcançar os dados necessários para documentos típicos como planilhas de notas, histórico escolar, etc. Código aberto.
 
 ## Ferramentas em utilização
 * [*Trello*](www.trello.com)
