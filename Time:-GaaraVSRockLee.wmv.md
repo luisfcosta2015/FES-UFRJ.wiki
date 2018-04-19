@@ -31,6 +31,8 @@ Por motivos de agilização de workflow, este trello contém materiais disponív
 
 ## [Canvas](https://trello.com/b/VkX1UhGT/fes-canvas)
 ![Canvas](https://i.imgur.com/9d89ZNQ.png)
+
+
 ## Mockups
 
 ### Segunda iteração, sprint 0
@@ -51,6 +53,10 @@ Essa versão contemplaria um viés modularizado para a elaboração dos document
 
 ## [Documento do Projeto](https://goo.gl/PxG4iW)
 Este é o documento principal do projeto, nomeado openReport, que descreve seus requisitos e suas funcionalidades previstas à altura da Sprint #0 do desenvolvimento. 
+## Sprints
+### Sprint 1 (em desenvolvimento)
+#### Primeiro Esboço de Modelo Entidade-Relacionamento para Back-end
+[E.R](https://i.imgur.com/brqgGz3.png)
 ## Relatórios produzidos _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 <br>
