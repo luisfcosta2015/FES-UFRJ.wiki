@@ -54,6 +54,14 @@ Essa versão contemplaria um viés modularizado para a elaboração dos document
 ## [Documento do Projeto](https://goo.gl/PxG4iW)
 Este é o documento principal do projeto, nomeado openReport, que descreve seus requisitos e suas funcionalidades previstas à altura da Sprint #0 do desenvolvimento. 
 ## Sprints
+### Sprint 0 
+#### Destaques
+* Backlog iniciado - Trello
+* Reunião decisiva da equipe para planejamento do backlog, objetivo e funções de cada membro da equipe.
+* Rumo de projeto decidido, objetivo na Wiki atualizado
+* Primeiros planejamentos de back-end, interface (mockups)
+
+Esta sprint serviu como um preparo geral para o trabalho principal que o grupo terá de codificação das ideias discutidas, nas quais as ferramentas preparadas até agora - o *PM-Canvas*, *Trello*, *Mapa Mental* dentre outros servirão de apoio para um projeto flexível-iterativo, organizado e agilmente desenvolvido.
 ### Sprint 1 (em desenvolvimento)
 #### Primeiro Esboço de Modelo Entidade-Relacionamento para Back-end
 ![E.R](https://i.imgur.com/brqgGz3.png)
