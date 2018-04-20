@@ -22,12 +22,21 @@
 
    </div>
    <h2>Equipe</h2>
-   <strong><i><h3>- Gabriel Ribas</h3></i></strong>
+   <strong><i><h3>- Gabriel Ribas (Ranger Azul)</h3></i></strong>
    <br>
-   <img src="https://scontent-gig2-1.xx.fbcdn.net/v/t1.15752-9/31052381_2090460297635561_1464397467830190080_n.png?_nc_cat=0&oh=bca9a13404f0d2274a93c124cba88777&oe=5B5F1118" alt="timeDEVils">
-<strong><i><h3>- Igor Trotte</h3></i></strong>
+   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/gabriel1.png" alt="timeDEVils">
+<br>
+<strong><i><h3>- Igor Trotte (Ranger Preto)</h3></i></strong>
    <br>
-   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/igor.png" alt="timeDEVils">
+   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/igor1.png" alt="timeDEVils">
+<br>
+<strong><i><h3>- Matheus Martins (Ranger Amarelo)</h3></i></strong>
+   <br>
+   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/matheus1.png" alt="timeDEVils">
+<br>
+<strong><i><h3>- Ricardo Soares (Ranger Rosa)</h3></i></strong>
+   <br>
+   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/ricardo1.png" alt="timeDEVils">
    <br> 
    <hr>
    <br>
