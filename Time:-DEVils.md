@@ -18,7 +18,8 @@
             <li><strong>Objetivo: </strong>Desenvolver um software de customização de relatórios para o Software público <i>i-Educar</i> passando pela fase de análise de requisitos, codificação, documentação e testes.</li>
             <li><strong>Professores: </strong>Eber Assis Schmitz e Luis Felipe Coimbra Costa</li>
            <li><strong>Integrantes: </strong>Gabriel Ribas, Igor Trotte, Matheus Martins e Ricardo Soares</li>
-          </ul>
+         
+</ul>
 
    </div>
    <h2>Equipe</h2>
