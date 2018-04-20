@@ -73,15 +73,22 @@
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-sail-boat-galine-">Link</a></td>
   </tr>
   <tr>
-    <td> Protótipo de tela </td>
-    <td> Protótipo de tela afim de realizar teste de usuários </td>
+    <td> Histórias </td>
+    <td> As histórias de usuários que montamos a partir de requisitos </td>
     <td> 18/04 </td>
     <td><a href=""> Link </a></td>
+  </tr>
   <tr>
     <td> Reação 5 </td>
     <td> Parágrafo em relação aos conteúdos dados em sala nos dias 16/06 - 18/04 </td>
     <td> 22/04 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-reação-da-semana-1604---1804-">Link</a></td>
+  </tr>
+  <tr>
+    <td> Protótipo de tela </td>
+    <td> Protótipo de tela afim de realizar teste de usuários </td>
+    <td> 25/04 </td>
+    <td><a href=""> Link </a></td>
   </tr>
 </table> 
 <br>
@@ -119,6 +126,8 @@
 <ul><p align="justify">Entregar uma fatia vertical da nossa visão consistente com o escopo e tempo da disciplina</p></ul>
 <ul><p align="justify">Ter a wiki e uma documentação formal relevante</p></ul>
 <ul><p align="justify">Produção de conhecimento, tal como, um tutorial que mostra como o Software funciona</p></ul>
+
+<h1> Histórias </h1>
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
