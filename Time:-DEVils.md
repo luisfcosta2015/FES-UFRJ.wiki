@@ -7,7 +7,7 @@
    <br>
 
    <div align="center">
-        <img src="https://i.imgur.com/3ZBTJhx.png" alt="timeDEVils">
+        <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/logo.png" alt="timeDEVils">
    </div>
    <br> 
    <br>
