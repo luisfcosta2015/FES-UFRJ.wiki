@@ -22,8 +22,8 @@
 
    </div>
    <h2>Equipe</h2>
-   - Gabriel Ribas:
-   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/logo.png" alt="timeDEVils">
+   <strong><i>- Gabriel Ribas</i></strong>
+   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/gabriel.png" alt="timeDEVils">
    <br> 
    <hr>
    <br>
