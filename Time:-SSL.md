@@ -10,6 +10,22 @@
 * Henrique Fernandes
   * ![Persona](https://imgur.com/8MRG4xN.jpg)
 * Giovani Oliveira
+Atributos	 |Baixo|Médio|Alto
+Programação	 [   ] [   ] [ x ]
+Equipamento	 [   ] [ x ] [   ]
+Perseverança     [   ] [ x ] [   ]
+Tempo		 [   ] [ x ] [   ]
+Experiência	 [   ] [ x ] [   ]
+Criatividade     [   ] [ x ] [   ]
+Scrum		 [   ] [ x ] [   ]
+Java		 [   ] [   ] [ x ]
+SQL 		 [   ] [   ] [ x ]
+Github		 [   ] [   ] [ x ]
+
+Habilidades extras:
+- Android
+- Python
+- Latex
 * Níkolas Pimentel
   * ![Persona](https://i.imgur.com/fFHA2yh.jpg)
 
