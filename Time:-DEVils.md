@@ -25,6 +25,9 @@
    <strong><i><h3>- Gabriel Ribas</h3></i></strong>
    <br>
    <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/gabriel.png" alt="timeDEVils">
+<strong><i><h3>- Igor Trotte</h3></i></strong>
+   <br>
+   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/igor.png" alt="timeDEVils">
    <br> 
    <hr>
    <br>
