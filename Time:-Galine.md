@@ -134,6 +134,21 @@
 <ul><p align="justify">Produção de conhecimento, tal como, um tutorial que mostra como o Software funciona</p></ul>
 
 <h1> Histórias </h1>
+<p align="justify"> Como um funcionário da secretária de educação prefeitura de Caxias eu quero gerar um gráfico para que seja possível visualizar quantos alunos de toda minha rede estão na série correta.</p>
+
+<p align="justify">Como secretário da escola quero gerar um gráfico para que seja possível visualizar quantos alunos da minha escola estão na série correta. </p>
+
+<p align="justify">Como Secretário/Funcionário da secretaria de educação quero mudar a cor ou fonte do relatório para que seja possível manter o padrão da instituição em que trabalho.</p>
+
+<p align="justify">Como Secretário/Funcionário da secretaria de educação quero escolher a logo que irá aparecer para que seja possível ficar de acordo com a instituição que trabalho</p>
+
+<p align="justify">Como Secretário/Funcionário da secretaria de educação quero editar a imagem do relatório para que seja possível manter o padrão da instituição em que trabalho. </p>
+
+<p align="justify">Como Secretário/Funcionário da secretaria de educação quero visualizar o relatório em .odt para que seja possível eu abrir no libreOffice, tendo mais opções de edição. </p>
+
+<p align="justify">Como Secretário/Funcionário da secretaria de educação quero editar (remover ou incluir) campos e componentes a partir de opções da própria aplicação para que seja possível especializar o relatório para o contexto da minha instituição.
+</p>
+
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
