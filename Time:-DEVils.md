@@ -24,7 +24,7 @@
    <h2>Equipe</h2>
    <strong><i><h3>- Gabriel Ribas</h3></i></strong>
    <br>
-   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/gabriel.png" alt="timeDEVils">
+   <img src="https://scontent-gig2-1.xx.fbcdn.net/v/t1.15752-9/31052381_2090460297635561_1464397467830190080_n.png?_nc_cat=0&oh=bca9a13404f0d2274a93c124cba88777&oe=5B5F1118" alt="timeDEVils">
 <strong><i><h3>- Igor Trotte</h3></i></strong>
    <br>
    <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Wiki/igor.png" alt="timeDEVils">
