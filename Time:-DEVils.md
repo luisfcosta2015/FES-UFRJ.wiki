@@ -15,7 +15,7 @@
         <h1 align="center">Sobre</h1>
           <ul>
             <li><strong>Integrantes: </strong>Gabriel Ribas, Igor Trotte, Matheus Martins e Ricardo Soares</li>
-            <li><strong>Objetivo: </strong>Desenvolver um software de controle de insumos para a prefeitura de Caxias passando pela fase de análise de requisitos, codificação, documentação e testes.</li>
+            <li><strong>Objetivo: </strong>Desenvolver um software de controle dos insumos distribuídos para as merendas das escolas do município de Caxias passando pela fase de análise de requisitos, codificação, documentação e testes.</li>
             <li><strong>Professores: </strong>Eber Assis Schmitz e Luis Felipe Coimbra Costa</li>
          
 </ul>
