@@ -1,5 +1,7 @@
 <h1 align="center"> Galine </h1>
-<a href="https://ibb.co/fk2MAS"><img src="https://preview.ibb.co/cZszx7/Galine_TITLE.png" alt="Galine_TITLE" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
+<div align="center">
+    <a href="https://ibb.co/fk2MAS"><img src="https://preview.ibb.co/cZszx7/Galine_TITLE.png" alt="Galine_TITLE" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
+</div>
 
 <h2> Sobre o projeto </h2>
 
@@ -102,10 +104,14 @@
 <br>
 
 <h1> Canvas do Projeto </h1>
-<a href="https://ibb.co/ch9yPn"><img src="https://preview.ibb.co/iW61c7/photo5044134769700481004.jpg" alt="photo5044134769700481004" border="0"></a><br />
+<div align="center">
+    <a href="https://ibb.co/ch9yPn"><img src="https://preview.ibb.co/iW61c7/photo5044134769700481004.jpg" alt="photo5044134769700481004" border="0"></a><br />
+</div>
 
 <h1> Mapa Mental </h1>
-<a href="https://ibb.co/isk4X7"><img src="https://preview.ibb.co/nE6pzn/Relat_rio_Customiz_vel.png" alt="Relat_rio_Customiz_vel" border="0"></a>
+<div align="center">
+    <a href="https://ibb.co/isk4X7"><img src="https://preview.ibb.co/nE6pzn/Relat_rio_Customiz_vel.png" alt="Relat_rio_Customiz_vel" border="0"></a>
+</div>
 
 <h1> Caminho e objetivo </h1>
 <p align="justify">Dado que a equipe optou por continuar com o trabalho de Relatório Customizável traçamos como o nosso caminho, nossos objetivos, o seguinte: um software com uma interface amigável que possibilite diferentes templates de relatório para o usuário, e com essa escolha feita a  aplicação fará diferentes perguntas ao usuário para customizá-lo, ao final queremos que o relatório seja gerado em extensão de odt para então, se o usuário desejar, exportar para a pdf. As perguntas mencionadas acima seriam, por exemplo, “deseja a foto de qual lado?”, ou “nome para assinatura”, “qual a turma”, “nome do aluno” e assim por diante. </p>
@@ -113,7 +119,9 @@
 <p align="justify">Com isso, ao final, pretendemos ter um produto que gere mais ou menos dois relatórios  que não dependerá do o iEducar ou do iReports. E assim, se tivermos tempo hábil, nós tentaremos fazer a conexão com banco a fim de refinar o projeto.</p>
 
 <h1> Sail Boat Galine </h1>
-<a href="https://ibb.co/fuYBP7"><img src="https://preview.ibb.co/dNyd47/Sailboat.png" alt="Sailboat" border="0"></a><br />
+<div align="center">
+    <a href="https://ibb.co/fuYBP7"><img src="https://preview.ibb.co/dNyd47/Sailboat.png" alt="Sailboat" border="0"></a><br />
+</div>
 <h3> Rochas</h3>
 <ul><p align="justify">Negligenciar o projeto em prol de outras matérias</p></ul>
 <ul><p align="justify">Conhecimento de Banco de dados</p></ul>
@@ -134,21 +142,14 @@
 <ul><p align="justify">Produção de conhecimento, tal como, um tutorial que mostra como o Software funciona</p></ul>
 
 <h1> Histórias </h1>
-<p align="justify"> Como um funcionário da secretária de educação prefeitura de Caxias eu quero gerar um gráfico para que seja possível visualizar quantos alunos de toda minha rede estão na série correta.</p>
-
-<p align="justify">Como secretário da escola quero gerar um gráfico para que seja possível visualizar quantos alunos da minha escola estão na série correta. </p>
-
-<p align="justify">Como Secretário/Funcionário da secretaria de educação quero mudar a cor ou fonte do relatório para que seja possível manter o padrão da instituição em que trabalho.</p>
-
-<p align="justify">Como Secretário/Funcionário da secretaria de educação quero escolher a logo que irá aparecer para que seja possível ficar de acordo com a instituição que trabalho</p>
-
-<p align="justify">Como Secretário/Funcionário da secretaria de educação quero editar a imagem do relatório para que seja possível manter o padrão da instituição em que trabalho. </p>
-
-<p align="justify">Como Secretário/Funcionário da secretaria de educação quero visualizar o relatório em .odt para que seja possível eu abrir no libreOffice, tendo mais opções de edição. </p>
-
-<p align="justify">Como Secretário/Funcionário da secretaria de educação quero editar (remover ou incluir) campos e componentes a partir de opções da própria aplicação para que seja possível especializar o relatório para o contexto da minha instituição.
-</p>
-
+<div align="center">
+    <a href="https://ibb.co/m7w8zH"><img src="https://preview.ibb.co/jSdctc/historias1.png" alt="historias1" border="0"></a><br><br>
+    <a href="https://ibb.co/m5OXRx"><img src="https://preview.ibb.co/eP9TzH/historias2.png" alt="historias2" border="0"></a>
+   <br><br>
+    <a href="https://ibb.co/h9HsRx"><img src="https://preview.ibb.co/mt3ozH/historias3.png" alt="historias3" border="0"></a>
+    <br><br>
+    <a href="https://ibb.co/frETzH"><img src="https://preview.ibb.co/df46mx/historias4.png" alt="historias4" border="0"></a>
+</div>
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
