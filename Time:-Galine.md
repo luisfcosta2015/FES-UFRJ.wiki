@@ -151,6 +151,12 @@
     <a href="https://ibb.co/frETzH"><img src="https://preview.ibb.co/df46mx/historias4.png" alt="historias4" border="0"></a>
 </div>
 
+<h1> Protótipo de tela </h1>
+<p align="justify"> O protótipo de tela está em construção, porém parte já pode ser visto na plataforma Figma pelo <a href="https://www.figma.com/file/JNcALqsEpAbqAMsdvT435d4H/Relat%C3%B3rio-Customiz%C3%A1vel">link</a></p>
+<div align="center">
+    <a href="https://ibb.co/bAJr3c"><img src="https://preview.ibb.co/mxi29H/Relat_rio_Customiz_vel_1.png" alt="Relat_rio_Customiz_vel_1" border="0"></a>
+</div>
+
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
 <p align="center"> Tutorial de Git rápido: </p>
