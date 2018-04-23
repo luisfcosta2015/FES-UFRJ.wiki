@@ -1,4 +1,6 @@
 # SSL - Sociedade do Software Livre
+* Repositório com todos os documentos essenciais para a realização do trabalho: 
+  * https://drive.google.com/open?id=172Sl0Yg-xSM3Y80GEHh3iPpWCUlRV6NS
 
 ![Sociedade do Software Livre](https://i.imgur.com/zr6YiYz.jpg)
 
