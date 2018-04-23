@@ -90,7 +90,7 @@
     <td> Protótipo de tela </td>
     <td> Protótipo de tela afim de realizar teste de usuários </td>
     <td> 25/04 </td>
-    <td><a href=""> Link </a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-prot%C3%B3tipo-de-tela-"> Link </a></td>
   </tr>
   <tr>
     <td> Reação 6 </td>
