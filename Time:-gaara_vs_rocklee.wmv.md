@@ -5,7 +5,8 @@ Essa sessão é reservada para o grupo GaaraVSRockLee.wmv, da disciplina Fundame
 
 Aqui relataremos os conhecimentos obtidos durante as principais etapas do processo de desenvolvimento de software visto ao longo do curso, além das aulas lecionadas pelos professores **Eber Assis Schmidt** e **Luis Felipe Coimbra Costra**.
 
-## Alunos envolvidos 
+## Alunos envolvidos
+![](https://i.imgur.com/u5xvRsc.png)
    * **Gabriel Aureo de Oliveira Campos** - Desenvolvimento, pesquisa
    * **Henrique Vermelho de Toledo** - Scrum Master, design, e desenvolvimento
    * **Matheus Vinicius da Silva de Figueiredo** - Desenvolvimento, pesquisa
@@ -32,7 +33,6 @@ Por motivos de agilização de workflow, este trello contém materiais disponív
 ## [Canvas](https://trello.com/b/VkX1UhGT/fes-canvas)
 ![Canvas](https://i.imgur.com/9d89ZNQ.png)
 
-
 ## Mockups
 
 ### Segunda iteração, sprint 0
@@ -52,7 +52,77 @@ Essa versão contemplaria um viés modularizado para a elaboração dos document
 ***
 
 ## [Documento do Projeto](https://goo.gl/PxG4iW)
-Este é o documento principal do projeto, nomeado openReport, que descreve seus requisitos e suas funcionalidades previstas à altura da Sprint #0 do desenvolvimento. 
+Este é o documento principal do projeto, nomeado openReport, que descreve seus requisitos e suas funcionalidades previstas à altura da Sprint #0 do desenvolvimento.
+
+## Sail Boat do time
+![](https://i.imgur.com/5065xGr.png)
+
+### Rocks (Risks)
+* Não balancear bem tempo de estudo com projeto (por conta de provas)
+* Integrar mySQL com Java
+* Escopo ser grande
+### Anchor (Delaying team)
+* Equipe com horários muito diferentes que dificultam reuniões
+* Desconhecimento de bibliotecas Java - ou mesmo as particularidades da própria linguagem.
+### Wind (Helping team)
+* Equipe já teve experiência com projetos de escopo médio.
+* Equipe se conhece e se dá bem.
+* Cada um tem uma especialização diferente, torna fácil separar tarefas.
+* Auxílio do professor em casos de dificuldade.
+### Goal
+* Finalizar o projeto de maneira satisfatória.
+* Criar uma documentação clara que possibilite outras pessoas contribuir posteriormente.
+* Organizar tudo na Wiki do projeto.
+
+## Backlog
+Nome|Tipo|Horas
+----|----|-----
+Telas isoladas ocas|Interface|2h
+Adição de Dados em cada Campo|Interface BD|3h
+Edição de Dados em cada Campo|Interface BD|2h
+Remoção de Dados em cada Campo|Interface BD|1h
+Conexão Direta com BD para acesso e edição|Interface BD|4h
+Interface dos componentes isoladamente|Interface Componentes|1h
+Adição de Componentes|Interface Componentes|3h
+Remoção de Componentes|Interface Componentes|1h
+Edição de Componentes|Interface Componentes|3h
+Salvar Modificações em Classe Template|Interface Componentes|2h
+Chamada de Exportar PDF a partir de Classe|Interface Componentes|2h
+Serialização e Deserialização de Classe Template em XML|Exportar PDF|2h
+Salvar XML em arquivo|Exportar PDF|1h
+Imprimir Cabeçalho|Exportar PDF|3h
+Imprimir Texto|Exportar PDF|1h
+Imprimir Título|Exportar PDF|1h
+Imprimir Assinatura|Exportar PDF|2h
+Imprimir Tabela Simples|Exportar PDF|4h
+Tabela: Pegar dados do BD|Exportar PDF|3h
+Imprimir componentes de acordo com Layout|Exportar PDF|5h
+Finalização Diagrama ER|Banco de Dados|1h
+Implementação do Diagrama e das tabelas em mySQL|Banco de Dados|2h
+Popular Banco de Dados|Banco de Dados|1h
+Enumeração dos Queries de acordo com o componente Tabela Simples|Banco de Dados|2h
+Implementação dos Queries enumerados|Banco de Dados|6h
+Integração com Java|Banco de Dados|5h
+
+Bônus|Tipo|Horas
+----|----|-----
+Escolher entre pagina vertical e horizontal|Exportar PDF|3h
+Visual do Componente Tabela para histórico Escolar|Interface Componentes|1h
+Visual do Componente Imagem |Interface Componentes|1h
+Componente Tabela para histórico Escolar|Exportar PDF|4h
+Componente Imagem |Exportar PDF|1h
+
+## Entregas
+Número|Data|Funcionalidades
+----|----|-----
+1|18/05|Adicionar e remover Componentes, Acessar banco de dados
+2|?|Edição de componentes, salvar como template XML, Edição do banco de dados através do programa e anteriores.
+3|?|Exportar para PDF, abrir template e anteriores.
+Final|?|Finalização - polimento - e correção de bugs.
+
+## Definição de Pronto
+O time considera pronto um software que possibilite ao usuário adicionar, editar e remover dados do banco de dados da escola. Além disso a possibilidade de, em cima deles, emitir relatórios com estrutura dividida em Title, Page Header, Body, Page Footer e Footer. Estes relatórios podem acessar os dados do banco de dados de maneira que seja possível listar alunos em uma turma específica e coisas do gênero. Outra funcionalidade é a possibilidade de salvar o template do relatório em um arquivo XML que pode ser lido posteriormente pelo sistema.
+
 ## Sprints
 ### Sprint 0 
 #### Destaques
