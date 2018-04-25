@@ -259,6 +259,13 @@ O Canvas representa somente o que for essencial para o projeto, podendo ser util
    <br>
 
   <h1>Reação 5</h1>
+ <p> Nesta semana tivemos uma abordagem mais prática do desenvolvimento ágil. Como teríamos SPRINT#0  usamos as aulas 
+  dessa semana para prepará-la e dar continuidade a uma série de documentações na Wiki. aproveitamos para preparar o nosso 
+  BurnDown Chart e definir o novo Backlog do produto após a mudança do projeto a ser realizado. Essas aulas foram 
+  essenciais para que o grupo pudesse pesquisar as melhores ferramentas e tecnologias a serem utilizados ao longo da 
+  disciplina. Os detalhes sobre a SPRINT#0 e toda sua documentação está no tópico: <a 
+  href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">SPRINT#0</a>.
+  </p>
   <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
    <br> 
    <hr>
