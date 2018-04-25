@@ -151,7 +151,7 @@ Product Backlog
 
 
 WIKI:
-	Reações das semanas 3, 4, 5.
+	Reações das semanas 3, 4, 5
 	Product Backlog
 	Sprint #0 Backlog
 	Sprint #0 Review
