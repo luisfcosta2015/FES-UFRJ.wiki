@@ -209,7 +209,7 @@ O Canvas representa somente o que for essencial para o projeto, podendo ser util
    <br>
 
   <h1>Mapa Mental</h1>
-  <img src="https://i.imgur.com/0pmrVqn.png" alt="Mapa Mental">
+  <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/MapaMental/mapa.png" alt="Mapa Mental">
   <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
    <br> 
    <hr>
