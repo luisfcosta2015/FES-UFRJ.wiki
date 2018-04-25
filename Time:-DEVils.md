@@ -121,7 +121,7 @@
     <th>#0</th>
     <td>Resumo sobre SPRINT#0 do Time DEvils e Documentação</td>
     <th>18/04/2018</th> 
-    <th>Link</th>
+    <th><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#sprint0">Link</a></td></th>
   </tr>
 
 <tr>
@@ -271,7 +271,7 @@ O Canvas representa somente o que for essencial para o projeto, podendo ser util
   BurnDown Chart e definir o novo Backlog do produto após a mudança do projeto a ser realizado. Essas aulas foram 
   essenciais para que o grupo pudesse pesquisar as melhores ferramentas e tecnologias a serem utilizados ao longo da 
   disciplina. Os detalhes sobre a SPRINT#0 e toda sua documentação está no tópico: <a 
-  href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">SPRINT#0</a>.
+  href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#sprint0">SPRINT#0</a>.
   </p>
   <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
    <br> 
