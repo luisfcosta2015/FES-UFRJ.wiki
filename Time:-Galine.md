@@ -11,10 +11,24 @@
 <p align="justify"> O desenvolvimento irá ocorrer ao longo dos meses de abril até junho e a linguagem usada será Java </p> 
 
 <h2> Equipe </h2>
-<ul> Aline Freire - <a href="https://github.com/siliconemonster"> GitHub </a></ul>
-<ul> Gilberto Lopes - <a href="https://github.com/myfavouriteaxe"> GitHub </a></ul>
-<ul> Larissa Galeno - <a href="https://github.com/lagaleno"> GitHub </a></ul>
-<ul> Tomaz Cuber - <a href="https://github.com/tomazcuber"> GitHub </a></ul>
+<ul> Aline Rezende <a href="https://github.com/siliconemonster"> Github </a></ul>
+<ul> Gilberto Lopes <a href="https://github.com/myfavouriteaxe"> Github </a></ul>
+<ul> Larissa Galeno <a href="https://github.com/lagaleno"> Github </a></ul>
+<ul> Tomaz Cuber <a href="https://github.com/tomazcuber"> Github </a></ul>
+
+# 
+
+| Habilidades   | Aline Rezende | Gilberto Lopes | Larissa Galeno | Tomaz Cuber |
+|:--------------|:-------------:|:--------------:|:--------------:|:-----------:|
+|Organização    |  :stars:      | :star:         | :stars:        | :star:      |
+|Comprometimento| :star2:       | :star2:        | :stars:        | :star2:     |
+|Tempo          | :star:        | :star2:        | :star:         | :star:      |
+|Criatividade   | :stars:       | :star:         | :star2:        | :stars:     |
+|Perseverança   | :stars:       | :stars:        | :stars:        | :star:      |
+|Java           | :star:        | :stars:        | :star2:        | :star2:     |
+|Banco de dados | :star:        | :star:         | :star:         | :star2:     |
+|Git/Github     | :star:        | :stars:        | :star2:        | :star2:     |
+|Métodos ágeis  | :star2:       | :star2:        | :stars:        | :stars:     |
 
 <h2> Dficuldades </h2>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-github-"> GitHub </a></ul>
