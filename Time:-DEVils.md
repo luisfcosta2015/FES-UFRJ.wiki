@@ -258,6 +258,13 @@ O Canvas representa somente o que for essencial para o projeto, podendo ser util
    <hr>
    <br>
 
+<h1>SPRINT#0</h1>
+
+   <br> 
+   <hr>
+   <br>
+
+
   <h1>Reação 5</h1>
  <p> Nesta semana tivemos uma abordagem mais prática do desenvolvimento ágil. Como teríamos SPRINT#0  usamos as aulas 
   dessa semana para prepará-la e dar continuidade a uma série de documentações na Wiki. aproveitamos para preparar o nosso 
