@@ -115,3 +115,6 @@ Então, também preocupados com o prazo, refizemos o planejamento de forma que c
 <tr><td>Configurar conexão com o BD do I-educar</td>	<td>xl</td></tr>
 <tr><td>Criar aplicação Java rodando no tomcat</td>	<td>l</td></tr>
 
+## Diagrama de funcionamento
+[Acesse o diagrama interativo](https://realtimeboard.com/app/board/o9J_kz18Bac=/)
+
