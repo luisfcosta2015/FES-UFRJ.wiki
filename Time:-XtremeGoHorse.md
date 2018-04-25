@@ -77,10 +77,10 @@
   </tr>
   <tr>
     <td>Canvas</td>
+    <td>Entrega do Project Model Canvas seguindo os conhecimentos e debates em sala</td>
     <td> 26/03</td>
     <td><a href="#">Link</a></td>
   </tr>
-  <td>Entrega do Project Model Canvas seguindo os conhecimentos e debates em sala</td>
   <tr>
     <td> Reação 2</td>
     <td> Parágrafo abordando os temas debatidos na semana do dia 26/03-28/03, sobre a ferramenta trello, o github, Mapa mental e a correção e revisão do Canvas entregue</td>
