@@ -133,8 +133,10 @@ O time considera pronto um software que possibilite ao usuário adicionar, edita
 
 Esta sprint serviu como um preparo geral para o trabalho principal que o grupo terá de codificação das ideias discutidas, nas quais as ferramentas preparadas até agora - o *PM-Canvas*, *Trello*, *Mapa Mental* dentre outros servirão de apoio para um projeto flexível-iterativo, organizado e agilmente desenvolvido.
 ### Sprint 1 (em desenvolvimento)
-#### Primeiro Esboço de Modelo Entidade-Relacionamento para Back-end
-![E.R](https://i.imgur.com/brqgGz3.png)
+#### Modelo Entidade-Relacionamento para Back-end
+![E.R](https://i.imgur.com/rW7SyFj.png)
+#### Modelo Lógico
+![Lógico](https://i.imgur.com/ArXUp52.png)
 ## Relatórios produzidos _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 <br>
