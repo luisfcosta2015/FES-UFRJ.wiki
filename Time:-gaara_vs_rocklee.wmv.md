@@ -83,23 +83,23 @@ Nome|Tipo|Horas|Concluído
 |Remoção de Dados em cada Campo|Interface BD|1h|
 |Conexão Direta com BD para acesso e edição|Interface BD|4h|
 |Interface dos componentes isoladamente|Interface Componentes|1h|X
-|Adição de Componentes|Interface Componentes|3h|
-|Remoção de Componentes|Interface Componentes|1h|
+|Adição de Componentes|Interface Componentes|3h|O
+|Remoção de Componentes|Interface Componentes|1h|O
 |Edição de Componentes|Interface Componentes|3h|
 |Salvar Modificações em Classe Template|Interface Componentes|2h|
 |Chamada de Exportar PDF a partir de Classe|Interface Componentes|2h|
 |Serialização e Deserialização de Classe Template em XML|Exportar PDF|2h|X
 |Salvar XML em arquivo|Exportar PDF|1h|
-|Imprimir Cabeçalho|Exportar PDF|3h|
-|Imprimir Texto|Exportar PDF|1h|
-|Imprimir Título|Exportar PDF|1h|
+|Imprimir Cabeçalho|Exportar PDF|3h|O
+|Imprimir Texto|Exportar PDF|1h|O
+|Imprimir Título|Exportar PDF|1h|O
 |Imprimir Assinatura|Exportar PDF|2h|
 |Imprimir Tabela Simples|Exportar PDF|4h|
 |Tabela: Pegar dados do BD|Exportar PDF|3h|
 |Imprimir componentes de acordo com Layout|Exportar PDF|5h|
 |Finalização Diagrama ER|Banco de Dados|1h|X
-|Implementação do Diagrama e das tabelas em mySQL|Banco de Dados|2h|
-|Popular Banco de Dados|Banco de Dados|1h|
+|Implementação do Diagrama e das tabelas em mySQL|Banco de Dados|2h|O
+|Popular Banco de Dados|Banco de Dados|1h|O
 |Enumeração dos Queries de acordo com o componente Tabela Simples|Banco de Dados|2h|
 |Implementação dos Queries enumerados|Banco de Dados|6h|
 |Integração com Java|Banco de Dados|5h|
