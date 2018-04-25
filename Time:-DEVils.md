@@ -81,7 +81,7 @@
     <td><strong>Reação 3</strong></td>
     <td>Resumo sobre as aulas do dia 02/04 e 04/04</td> 
     <td align="center"><strong>09/04/2018</strong></td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#reação-3">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#rea%C3%A7%C3%A3o-3">Link</a></td>
   </tr>
 
 <tr>
