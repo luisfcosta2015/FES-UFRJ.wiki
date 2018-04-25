@@ -87,9 +87,6 @@
 
 	</div>
 
-### *Extras:
-Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
-
 
 
 ### Product BackLog:
@@ -196,5 +193,22 @@ Gerar relatório em PDF
 	Inserir PNG
 Gerar relatorio em ODT, DOC, XLS
 
+
+***
+
+### Sprint #0
+***
+
+### Sprint #1
+***
+
+### Sprint #2
+***
+
+### Sprint #3
+***
+
+### *Extras:
+Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
 
 ***
