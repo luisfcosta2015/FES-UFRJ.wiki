@@ -91,6 +91,20 @@
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#reação-4">Link</a></td>
   </tr>
 
+<tr>
+    <td><strong>Reação 5</strong></td>
+    <td>Resumo sobre as aulas do dia 16/04 e 18/04</td> 
+    <td align="center"><strong>23/04/2018</strong></td> 
+    <td><a href="">Link</a></td>
+  </tr>
+
+<tr>
+    <td><strong>Reunião Sprint #1 --> #2</strong></td>
+    <td>Fotos da reunião sobre revisão e retrospectivas da SPRINT#1 e planejamento da SPRINT#2</td> 
+    <td align="center"><strong>25/04/2018</strong></td> 
+    <td><a href="">Link</a></td>
+  </tr>
+
 </table>
    </div>
  <div>
@@ -101,6 +115,20 @@
     <th><u>Descrição</u></th>
     <th><u>Data de Entrega</u></th> 
     <th><u>Link</u></th>
+  </tr>
+
+<tr>
+    <th>#0</th>
+    <th>Resumo sobre SPRINT#0 do Time DEvils e Documentação</th>
+    <th>18/04/2018</th> 
+    <th>Link</th>
+  </tr>
+
+<tr>
+    <th>#1</th>
+    <th>Resumo sobre SPRINT#1 do Time DEvils e Documentação</th>
+    <th>25/04/2018</th> 
+    <th>Link</th>
   </tr>
  
 
