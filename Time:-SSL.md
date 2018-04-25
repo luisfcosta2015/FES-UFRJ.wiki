@@ -96,6 +96,8 @@ Então, também preocupados com o prazo, refizemos o planejamento de forma que c
 * Tentar trabalhar em funcionalidades o mais diferentes possíveis.
   * Não colocar muitas funcionalidades parecidas na sprint.
 * Padronizar escrita do código.
+## Trello
+[https://trello.com/b/ALrCvTKp/i-educar](https://trello.com/b/ALrCvTKp/i-educar)
 
 ## Backlog
 * Categorizado por Planning poker
