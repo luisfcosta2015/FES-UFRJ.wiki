@@ -28,7 +28,7 @@
   </tr>
   <tr>
     <td>André</td>
-    <td>X</td>
+    <td align="center">X</td>
     <td>9</td>
     <td>9</td>
     <td>8</td>
