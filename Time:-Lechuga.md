@@ -147,7 +147,7 @@ Product Backlog
 		}
 
 
-WIKI:
+Adicionar na WIKI:
 	Reações das semanas 3, 4, 5
 	Product Backlog
 	Sprint #0 Backlog
@@ -175,7 +175,7 @@ WIKI:
 
 		
 		
-TIME LINE 
+TIME LINE:
 Criar um banco de dados com os campos( Matricula, Nome, Idade, Data de Nascimento, Escola, Serie, Notas_de_cada_materia)
 	Popular o banco
 Gerar relatório em PDF
@@ -203,6 +203,34 @@ Gerar relatorio em ODT, DOC, XLS
 ***
 
 ### Sprint #2
+Sprint #2 - BackLog
+Preparar ambiente.
+	Instalar banco e IDE.
+Criar tutorial de instalãção do ambiente.
+
+
+Criar um banco de dados com as tabelas:
+	alunos(matrícula, Nome, data de nascimento, escola, serie).
+	notas(aluno_matricula, portugues, matematica, fisica, quimica,filosofia, historia, geografia, ingles, educacao_fisica)
+Popular o banco com alunos e suas notas.
+
+Criar BurnDown Chart
+
+Atualizar wiki:
+	Reações das semanas 3, 4, 5.
+	Product Backlog
+	Sprint #0 Backlog
+	Sprint #0 Review
+	Sprint #1 Backlog
+	Sprint #1 Review
+	Sprint #2 Backlog
+	Protótipo da tela.
+	Modelo relaional do banco.
+	BurnDown chart
+	Sail Boat
+
+Escolher Biblioteca Gráfica Java.
+
 ***
 
 ### Sprint #3
