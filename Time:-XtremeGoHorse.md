@@ -24,7 +24,7 @@
     <th>Programação</th>
     <th>Métodos Ágeis</th>
     <th>Git</th>
-    <th>Função</th>
+    <th>Scrum Master</th>
   </tr>
   <tr>
     <td>André</td>
@@ -32,7 +32,7 @@
     <td>9</td>
     <td>9</td>
     <td>8</td>
-    <td>Scrum Master!</td>
+    <td>X</td>
   </tr>
   <tr>
     <td>Gabriel</td>
@@ -40,7 +40,7 @@
     <td>9</td>
     <td>9</td>
     <td>8</td>
-    <td>Product Owner</td>
+    <td> </td>
   </tr>
   <tr>
     <td>Matheus</td>
@@ -48,7 +48,7 @@
     <td>9</td>
     <td>9</td>
     <td>8</td>
-    <td>Desenvolvedor</td>
+    <td> </td>
   </tr>
   <tr>
     <td>Victor</td>
@@ -56,7 +56,7 @@
     <td>9</td>
     <td>9</td>
     <td>9</td>
-    <td>Desenvolvedor</td>
+    <td> </td>
   </tr>
 </table>
 
