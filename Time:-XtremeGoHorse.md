@@ -16,6 +16,51 @@
 <ul> Matheus Souza Feitosa - <a href="#"> GitHub </a></ul>
 <ul> Victor Ribeiro Pires - <a href="https://github.com/slowhusky"> GitHub </a></ul>
 
+<h2>About Riders</h2>
+<table style="width:100%">
+  <tr>
+    <th>Nome</th>
+    <th>Tempo</th>
+    <th>Programação</th>
+    <th>Métodos Ágeis</th>
+    <th>Git</th>
+    <th>Função</th>
+  </tr>
+  <tr>
+    <td>André</td>
+    <td>X</td>
+    <td>9</td>
+    <td>9</td>
+    <td>8</td>
+    <td>Scrum Master!</td>
+  </tr>
+  <tr>
+    <td>Gabriel</td>
+    <td>X</td>
+    <td>9</td>
+    <td>9</td>
+    <td>8</td>
+    <td>Product Owner</td>
+  </tr>
+  <tr>
+    <td>Matheus</td>
+    <td>X</td>
+    <td>9</td>
+    <td>9</td>
+    <td>8</td>
+    <td>Desenvolvedor</td>
+  </tr>
+  <tr>
+    <td>Victor</td>
+    <td>5</td>
+    <td>9</td>
+    <td>9</td>
+    <td>9</td>
+    <td>Desenvolvedor</td>
+  </tr>
+</table>
+
+
 <h2> Lista de Entregáveis </h2>
 <table style="width:100%">
   <tr>
@@ -32,10 +77,10 @@
   </tr>
   <tr>
     <td>Canvas</td>
-    <td>Entrega do Project Model Canvas seguindo os conhecimentos e debates em sala</td>
     <td> 26/03</td>
     <td><a href="#">Link</a></td>
   </tr>
+  <td>Entrega do Project Model Canvas seguindo os conhecimentos e debates em sala</td>
   <tr>
     <td> Reação 2</td>
     <td> Parágrafo abordando os temas debatidos na semana do dia 26/03-28/03, sobre a ferramenta trello, o github, Mapa mental e a correção e revisão do Canvas entregue</td>
@@ -47,5 +92,28 @@
     <td> Criar um mapa mental afim de gerenciar melhor o projeto tendo em mente suas necessidades e componentes</td>
     <td> 02/04 </td>
     <td><a href="https://www.goconqr.com/pt-BR/p/13090447-Relatorio-Costumizavel-mind_maps"> Link</a></td>
+  </tr>
+</table>
+
+
+<h2> Lista de Power Ups! </h2>
+<table style="width:100%">
+  <tr>
+    <th>Nome</th>
+    <th>Descrição</th>
+    <th>Item</th>
+    <th>Link(Se tiver)</th>
+  <tr>
+  <tr>
+    <td>Canvas no Trello</td>
+    <td>Canvas feito para entender nosso problema</td>
+    <td>-</td>
+    <td><a href="https://trello.com/b/Bs6L98UC/project-model-canvas">Link</a></td>
+  </tr>
+  <tr>
+    <td>Scrum do grupo</td>
+    <td>Feito para dividir as tarefas</td>
+    <td>-</td>
+    <td><a href="https://trello.com/b/fjbU1GZT/scrum-board">Link</a></td>
   </tr>
 </table>
