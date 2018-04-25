@@ -32,7 +32,7 @@
     <td>9</td>
     <td>9</td>
     <td>8</td>
-    <td>X<!-- .element: style="text-align:center;" --></td>
+    <td>X</td>
   </tr>
   <tr>
     <td>Gabriel</td>
