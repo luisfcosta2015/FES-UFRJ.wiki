@@ -240,10 +240,10 @@ O Canvas representa somente o que for essencial para o projeto, podendo ser util
 
   <div class="row">
   <div class="column">
-    <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril1.JPG" alt="25abril1" style="width:100%">
+    <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril1.JPG" alt="25abril1">
   </div>
   <div class="column">
-    <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril2.JPG" alt="25abril2" style="width:100%">
+    <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril2.JPG" alt="25abril2">
   </div>
 </div>
 
