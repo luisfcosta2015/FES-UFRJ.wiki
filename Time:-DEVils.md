@@ -146,6 +146,7 @@ Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e ut
 <li><strong><u>Controlar o escopo:</strong></u> O processo de monitoramento do andamento do escopo do projeto e do produto e gerenciamento das mudanças feitas na linha base do escopo.</li>
 </ol>
 </p>
+<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">back</a>
 
 
    <br> 
