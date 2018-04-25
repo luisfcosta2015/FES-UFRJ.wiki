@@ -146,7 +146,7 @@ Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e ut
 <li><strong><u>Controlar o escopo:</strong></u> O processo de monitoramento do andamento do escopo do projeto e do produto e gerenciamento das mudanças feitas na linha base do escopo.</li>
 </ol>
 </p>
-<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">back</a>
+<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
 
 
    <br> 
@@ -156,7 +156,7 @@ Dentro das metodologias ágeis, o framework Scrum é um dos mais difundidos e ut
   <h1 align="center">PMCanvas</h1>
   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Canvas/Canvas.jpeg" alt="Canvas">
   <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Canvas/Canvas1.jpeg" alt="Canvas1">
-
+  <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
    <br> 
    <hr>
    <br>
@@ -203,27 +203,34 @@ Não é apenas um esboço de pensamentos, mas algo que auxilia na comunicação 
 A ideia é aplicar um plano de projeto de maneira mais amigável e rápida. Para fazer um projeto utilizando o Canvas é preciso ter apenas post-its e uma folha no formato A1. Os post-its nos dão uma limitação para escrevermos e, com isso, informamos apenas o essencial, assim economizando tempo e algumas informações que talvez não fossem tão relevantes para o andamento do projeto. A folha A1 é dividida em blocos. 
 O Canvas representa somente o que for essencial para o projeto, podendo ser utilizado como documento único do mesmo ou como ferramenta que servirá para auxiliar sua lógica.
 </p>
-
+<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
    <br> 
    <hr>
    <br>
 
   <h1>Mapa Mental</h1>
   <img src="https://i.imgur.com/0pmrVqn.png" alt="Mapa Mental">
-
+  <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
    <br> 
    <hr>
    <br>
 
   <h1>Reação 3</h1>
    <p>Tivemos uma introdução sobre testes de usabilidade e suas vantagens. Ele permite que as interfaces sejam esboçadas e apresentadas ao usuário para que um feedback seja gerado e eventuais mudanças possam ser feitas sem alterar o planejamento e sem nenhum tipo de custo adicional. Isso permite que os desenvolvedores da equipe se adequem para a próxima sprint. Em um modelo de desenvolvimento diferente, ao final do projeto, caso a interface não agradasse o cliente o projeto todo precisaria ser alterado, gerando novas demandas e custos. Tivemos nossa primeira aula no laboratório, onde aproveitamos para falar de organização do Trello e sobre o Git. Para a aula da próxima semana, teríamos que preparar a Sprint #0. Alguns times de desenvolvimento que trabalham juntos há mais tempo não usam a Sprint#0, mas o professor Luís achou que seria uma ótima para o melhor entendimento da metodologia e para uma melhor organização das tarefas e do grupo.</p>
-
+<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
    <br> 
    <hr>
    <br>
 
   <h1>Reação 4</h1>
   <p>Tivemos uma nova reunião com a Prefeitura de Caxias, contamos com a presença da Poliana e da Sandra. Elas nos explicaram melhor o funcionamento do software i-Educar, como ele utiliza o i-Reports para a geração dinâmica de relatórios e quais os principais problemas vivenciados por elas durante a utilização do software. Além dos problemas de cabeçalho e rodapé, há também uma indisponibilidade na geração do relatório de histórico escolar e ainda, apesar do i-Reports gerar gráficos e integrar eles com os relatórios, o software do i-Educar não estava tornando essa integração possível. Na aula de quarta-feira tivemos uma conversa aberta onde nos posicionamos quanto ao projeto nas questões de viabilidade e possibilidade de entrega de algo útil e funcional. Com isso, surgiu uma nova oportunidade de projeto ainda pela Prefeitura de Caxias que consiste em desenvolver um software de controle dos insumos distribuídos para as merendas das escolas. Após uma longa reunião, o time DEVils decidiu mudar o projeto para o de controle das merenda.</p>
+<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
+
+   <br> 
+   <hr>
+   <br>
+
+  <h1>Reação 5</h1>
 
 
 </body>
