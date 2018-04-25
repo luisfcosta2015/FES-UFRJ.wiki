@@ -237,18 +237,10 @@ O Canvas representa somente o que for essencial para o projeto, podendo ser util
    <br>
 
   <h1>Sprint Review, Retrospective e Planejamento da Sprint #2</h1>
-
-  <div class="row">
-  <div class="column">
-    <span>
-    <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril1.JPG" alt="25abril1">
-   </span>  
-</div>
-  <div class="column">
+    <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril1.JPG" alt="25abril1">    
+<span>
     <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril2.JPG" alt="25abril2">
-  </div>
-</div>
-
+</span>
 
 </body>
 
