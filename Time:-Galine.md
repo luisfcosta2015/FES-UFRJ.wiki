@@ -32,7 +32,7 @@
 
 <h2> Dficuldades </h2>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-github-"> GitHub </a></ul>
-
+<ul><a href=""> JavaFX </a></ul>
 <h2> Lista de Entregáveis </h2>
 <table style="width:100%">
   <tr>
@@ -198,6 +198,17 @@ realizando modificacoes. Ja usuarios de Linux precisam dar o comando “git bran
 branch que está trablhando.</p>
 <br>
 </p>
+
+<h2> JavaFX </h2>
+<p align="justify">O grupo usará como interface gráfica a biblioteca de JavaFx.
+JavaFX, e comparado ao Swing possui uma sintaxe simplificada por se tratar de uma linguagem de script declarativa orientada a objeto. A IDE escolhida pelo grupo, IntelliJ, já vem com a opção de criar um projeto do estilo JavaFx de forma que já vem um código introdutório de um “Hello World”, uma pequena tela que mostra essas palavras.</p>
+<p align="justify">Alguns sites/tutoriais bons:
+Importante para o primeiro contato e para aprender a estilizar, mostra como funciona a integração de css com o JavaFX e sobre as vantagens que seriam usar o FXML</p>
+<p align="justify">https://docs.oracle.com/javase/8/javafx/get-started-tutorial/get_start_apps.htm</p>
+<p align="justify"> Complementar para quem costuma usar eclipse:</p>
+<p align="justify"> http://code.makery.ch/library/javafx-8-tutorial/pt/part1/</p>
+
+<p align
 <br>
 <h1> Parágrafos</h1>
 
