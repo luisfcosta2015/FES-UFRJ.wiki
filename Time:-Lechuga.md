@@ -83,9 +83,118 @@
 			<td width="100" height="100"><a href="https://www.canva.com/design/DACzcN0ZxjM/i7InNKxf3R_CPqLFCJ7kVw/view?utm_content=DACzcN0ZxjM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7odiyh-T7Sjq8-wBECqdWFVddHuNzNodefruMPyBqHk1MQfrO2Q" width="auto" height="auto"/></a></td>
 		</tr>
 	</table>
+
+
 	</div>
 
 ### *Extras:
 Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
+
+
+
+### Product BackLog:
+Product Backlog
+	Product Backlog
+	Reações
+	Ir na Aula
+	Instalar Ferramentas
+	Atualizar Wiki/Github semanalmente
+	Sprint Backlog
+	Sprint Review
+	Reuniões diárias
+	Pesquisa
+
+
+	Funcionalidades/Funções
+
+
+		Banco
+			- Definir Banco
+				- 
+			- Criar Banco
+			- Popular o Banco
+
+		Interface();
+			- Lembrar de Java
+			- Escolher framework
+			- difinir interface
+			- codificar
+
+		Relatório(){
+			Integra com nosso banco simplificado();						[I-relatorios 1.0]
+				- funcão que conversa com o nosso banco
+
+			Integra ao I-educar(); 										[I-relatorios 2.0] 
+				- função que conversa com o I-educar
+			Conecta ao banco(){
+				Autentica usuário();									[I-relatorios 2.1]
+			}
+			Seleciona campos da query();								[I-relatorios 1.0]
+			Gerar query();												[I-relatorios 1.0]
+			Executa query();											[I-relatorios 1.0]
+			Gera relatório(){
+				Gera Tabela();											[I-relatorios 1.0]
+					- criar uma função que gera tabela com os campos do banco
+				Gera Grafico(); - (Drag & Drop)							[I-relatorios 2.0]
+					- criar função que gera gráficos com os dados do banco
+				Gera Caixa Texto(); - (Drag & Drop)						[I-relatorios 2.0]
+					- criar função que permite abrir nova caixa de texto no relatório
+				Add Header(); - (Drag & Drop)							[I-relatorios 1.0]
+				Add Footer(); - (Drag & Drop)							[I-relatorios 1.0]
+				Add First Page Header(); - (Drag & Drop)				[I-relatorios 2.0]
+				Add Last Page Footer(); - (Drag & Drop)					[I-relatorios 2.0]
+				Gera PDF();												[I-relatorios 1.0]
+				Gera ODT/DOC/XLS ();									[I-relatorios 2.0]
+			}
+			Encerra conexão();											[I-relatorios 1.0]
+		}
+
+
+WIKI:
+	Reações das semanas 3, 4, 5.
+	Product Backlog
+	Sprint #0 Backlog
+	Sprint #0 Review
+
+	Sprint #1 Backlog
+	Sprint #1 Review
+
+	Sprint #2 Backlog
+	Sprint #2 Review
+
+	Sprint #3 Backlog
+	Sprint #3 Review
+
+	Sprint #4 Backlog
+	Sprint #4 Review
+
+	Sprint #5 Backlog
+	Sprint #5 Review
+
+	Protótipo da tela.
+	Modelo relaional do banco.
+	BurnDown chart
+	Sail Boat
+
+		
+		
+TIME LINE 
+Criar um banco de dados com os campos( Matricula, Nome, Idade, Data de Nascimento, Escola, Serie, Notas_de_cada_materia)
+	Popular o banco
+Gerar relatório em PDF
+	Integrar com o banco
+		gerar relatorio com os campos espefícicos
+Iterface com usuário
+	Definir desing
+Gerar relatório em PDF
+	Inserir texto
+	Inserir Gráfico
+	Inserir Header
+	Inserir Footer
+	Inserir First page Header
+	Inserir Last page footer
+	Inserir PNG
+Gerar relatorio em ODT, DOC, XLS
+
 
 ***
