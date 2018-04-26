@@ -197,6 +197,12 @@ O time considera pronto um software que possibilite ao usuário adicionar, edita
 
 Esta sprint serviu como um preparo geral para o trabalho principal que o grupo terá de codificação das ideias discutidas, nas quais as ferramentas preparadas até agora - o *PM-Canvas*, *Trello*, *Mapa Mental* dentre outros servirão de apoio para um projeto flexível-iterativo, organizado e agilmente desenvolvido.
 ### Sprint 1 (em desenvolvimento)
+#### Entregas (backlog):
+* Tela de Customização (Oca)
+* Tela inicial de seleção emplates (oca)
+* Visual dos Componentes
+* Gerar arquivo XML a partir de uma classe
+* Finalizar modelo E.R e estrutura de hierarquia  do Back End
 #### Modelo Entidade-Relacionamento para Back-end
 ![E.R](https://i.imgur.com/rW7SyFj.png)
 #### Modelo Lógico
