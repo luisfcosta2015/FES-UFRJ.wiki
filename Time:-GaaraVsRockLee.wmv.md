@@ -71,7 +71,7 @@ Por motivos de agilização de workflow, este trello contém materiais disponív
     <td>São listadas aqui as iterações do projeto por data, com funcionalidades esperadas até aquele momento</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#defini%C3%A7%C3%A3o-de-conclusao">Definição de Conclusão</a></td>
+    <td><a href="hhttps://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#defini%C3%A7%C3%A3o-de-pronto">Definição de Conclusão</a></td>
     <td>Um breve adendo sobre os critérios de conclusão do projeto.</td>
   </tr>
   <tr>
