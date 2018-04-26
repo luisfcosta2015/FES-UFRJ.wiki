@@ -203,19 +203,26 @@ Gerar relatorio em ODT, DOC, XLS
 ***
 
 ### Sprint #2
+reunião feita no dia 25-04-2018 de 22:00 as 22:30.
 Sprint #2 - BackLog
+##Michel
 Preparar ambiente.
 	Instalar banco e IDE.
-Criar tutorial de instalãção do ambiente.
+Criar tutorial de instalação do ambiente.
 
-
+XIAO
 Criar um banco de dados com as tabelas:
 	alunos(matrícula, Nome, data de nascimento, escola, serie).
 	notas(aluno_matricula, portugues, matematica, fisica, quimica,filosofia, historia, geografia, ingles, educacao_fisica)
 Popular o banco com alunos e suas notas.
+Integrar Banco com Java
 
+André:
+ajeita trello
 Criar BurnDown Chart
 
+
+Gustavo:
 Atualizar wiki:
 	Reações das semanas 3, 4, 5.
 	Product Backlog
@@ -225,11 +232,14 @@ Atualizar wiki:
 	Sprint #1 Review
 	Sprint #2 Backlog
 	Protótipo da tela.
-	Modelo relaional do banco.
+	Modelo relacional do banco.
 	BurnDown chart
 	Sail Boat
 
 Escolher Biblioteca Gráfica Java.
+
+André, Xiao, Gustavo, Michel.
+http://www.desenvolvimentoagil.com.br/scrum
 
 ***
 
