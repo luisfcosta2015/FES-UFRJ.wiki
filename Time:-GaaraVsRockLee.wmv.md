@@ -67,7 +67,7 @@ Por motivos de agilização de workflow, este trello contém materiais disponív
     <td>Lista elaborada de todas as tarefas a serem cumpridas até o fim das sprints. Uma versão idêntica mas separada em front end e back end para uso prático do grupo se encontra no Trello Principal.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#versoes">Versões</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#itera%C3%A7%C3%B5es-do-produto-final">Iterações do Produto Final</a></td>
     <td>São listadas aqui as iterações do projeto por data, com funcionalidades esperadas até aquele momento</td>
   </tr>
   <tr>
