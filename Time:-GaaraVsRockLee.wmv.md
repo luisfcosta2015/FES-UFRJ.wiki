@@ -31,7 +31,7 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
     <th>Descrição</th> 
   </tr>
   <tr>
-     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVsRockLee.wmv#trello-principal-em-uso>Trello principal</a></td>
+     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVsRockLee.wmv#trello-principal-em-uso">Trello principal</a></td>
      <td>Trello contendo o workflow de Scrum, backlog e tarefas em andamento do grupo.</td>
   </tr>
     <td>
