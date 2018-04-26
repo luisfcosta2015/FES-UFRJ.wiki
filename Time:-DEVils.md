@@ -99,10 +99,24 @@
   </tr>
 
 <tr>
+    <td><strong>Sailboat</strong></td>
+    <td>Sailboat do time DEVils</td> 
+    <td align="center"><strong>25/04/2018</strong></td> 
+    <td><a href="">Link</a></td>
+  </tr>
+
+<tr>
     <td><strong>Reunião Sprint #1 --> #2</strong></td>
     <td>Fotos da reunião sobre revisão e retrospectivas da SPRINT#1 e planejamento da SPRINT#2</td> 
     <td align="center"><strong>25/04/2018</strong></td> 
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#sprint-review-retrospective-e-planejamento-da-sprint-2">Link</a></td>
+  </tr>
+
+<tr>
+    <td><strong>Reação 6</strong></td>
+    <td>Resumo sobre as aulas do dia 25/04</td> 
+    <td align="center"><strong>30/04/2018</strong></td> 
+    <td><a href="">Link</a></td>
   </tr>
 
 </table>
@@ -280,12 +294,19 @@ Para olhar a documentação detalhada da SPRINT#0 do time DEVils <a href="https:
    <hr>
    <br>
 
-  <h1>Sprint Review, Retrospective e Planejamento da Sprint #2</h1>
+  <h1>Sprint Review, Retrospective da Sprint#1 e Planejamento da Sprint #2</h1>
     <div>
       <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril1.JPG" alt="25abril1">    
       <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril2.JPG" alt="25abril2">
     </div>
     <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
+
+   <br> 
+   <hr>
+   <br>
+
+   <h1>SPRINT#1</h1>
+   <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
 </body>
 
 
