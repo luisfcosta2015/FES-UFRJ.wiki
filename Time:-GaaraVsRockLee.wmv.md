@@ -27,6 +27,67 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 ## [Trello principal em uso](https://trello.com/b/CSv2qY3L/fes-20181-gvrlwmv)
 Por motivos de agilização de workflow, este trello contém materiais disponíveis aqui como **mockups, canvas, tirinhas**, assim como ferramentas e links úteis convenientemente organizados na primeira coluna. 
 
+## Sumário de Entregas 
+<table style="width:100%">
+  <tr>
+    <th>Atividade</th>
+    <th>Descrição</th> 
+  </tr>
+  <tr>
+    <td>
+<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#mapa-mental">Mapa Mental</a> </td>
+    <td>Esquema confeccionado para auxiliar e guiar nossos objetivos iniciais e fases de planejamento do projeto</td> 
+  </tr>
+  <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#canvas">Canvas</a></td>
+    <td>Project Model Canvas criado nas primeiras aulas para auxílio à equipe.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#mockups">Mockups</a></td>
+    <td>Lista com mockups criados para o projeto até o presente momento</td>
+  </tr>
+  <tr>
+    <td> 
+     <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#comic-de-desenvolvimento"> Comic de desenvolvimento</a> 
+    </td>
+    <td>Tirinha elaborada conforme conselhos vistos em aula para melhor visualizar problematizações apresentáveis e tangíveis ao cliente final. (product owner).</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#documento-do-projeto">Documento de Requisitos</a></td>
+    <td>Documento com uma gama de informações definitivas sobre o projeto criado ao final da Sprint 0.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#sail-boat-do-time">Sail Boat do time</a>
+    </td>
+    <td> Ilustração, também guiada pelas aulas, para buscar representar e sumarizar as possíveis dificuldades, facilidades e direção geral do projeto, através de uma simples analogia náutica.</td>
+  </tr>
+  <tr> 
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#backlog">Backlog</a>
+    </td>
+    <td>Lista elaborada de todas as tarefas a serem cumpridas até o fim das sprints. Uma versão idêntica mas separada em front end e back end para uso prático do grupo se encontra no Trello Principal.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#versoes">Versões</a></td>
+    <td>São listadas aqui as iterações do projeto por data, com funcionalidades esperadas até aquele momento</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#defini%C3%A7%C3%A3o-de-conclusao">Definição de Conclusão</a></td>
+    <td>Um breve adendo sobre os critérios de conclusão do projeto.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#sprints>Sprints</a></td>
+    <td>Detalhamento das entregas feitas em cada sprint</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#relat%C3%B3rios-produzidos-em-ordem-de-entrega">Relatórios produzidos</a></td>
+    <td>Entregas de impressões, reações e resumos dos conteúdos dados em aula em forma de relatório, em ordem de entrega.</td>
+  </tr>
+
+</table> 
+<br>
+<br>
+<br>
+
 ## Mapa Mental
 ![Mapa Mental](https://i.imgur.com/4OfYltd.png)
 
@@ -112,7 +173,7 @@ Visual do Componente Imagem |Interface Componentes|1h
 Componente Tabela para histórico Escolar|Exportar PDF|4h
 Componente Imagem |Exportar PDF|1h
 
-## Entregas
+## Iterações do Produto Final
 Número|Data|Funcionalidades
 ----|----|-----
 1|18/05|Adicionar e remover Componentes, Acessar banco de dados
@@ -120,7 +181,7 @@ Número|Data|Funcionalidades
 3|?|Exportar para PDF, abrir template e anteriores.
 Final|?|Finalização - polimento - e correção de bugs.
 
-## Definição de Pronto
+## Definição de Conclusão
 O time considera pronto um software que possibilite ao usuário adicionar, editar e remover dados do banco de dados da escola. Além disso a possibilidade de, em cima deles, emitir relatórios com estrutura dividida em Title, Page Header, Body, Page Footer e Footer. Estes relatórios podem acessar os dados do banco de dados de maneira que seja possível listar alunos em uma turma específica e coisas do gênero. Outra funcionalidade é a possibilidade de salvar o template do relatório em um arquivo XML que pode ser lido posteriormente pelo sistema.
 
 ## Sprints
