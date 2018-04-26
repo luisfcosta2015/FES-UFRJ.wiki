@@ -71,7 +71,7 @@ Por motivos de agilização de workflow, este trello contém materiais disponív
     <td>São listadas aqui as iterações do projeto por data, com funcionalidades esperadas até aquele momento</td>
   </tr>
   <tr>
-    <td><a href="hhttps://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#defini%C3%A7%C3%A3o-de-pronto">Definição de Conclusão</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#defini%C3%A7%C3%A3o-de-pronto">Definição de Conclusão</a></td>
     <td>Um breve adendo sobre os critérios de conclusão do projeto.</td>
   </tr>
   <tr>
@@ -242,4 +242,12 @@ Foi realizada outra visita da equipe da prefeitura da Caxias, com duas responsá
 Somado a isso, houve uma reunião geral da turma com a equipe em outra aula instrumental na decisão dos rumos do projeto final. Cada grupo apresentando suas impressões dos estudos até então contribuiu para a instauração de uma nova opção de projeto - um sistema para gerenciar merendas para substituir as planilhas em Excel usados em escolas em Caxias.
 
 Por motivos de alteração da estrutura existente e requisitos originais do projeto, o grupo GaaraVsRockLee.wmv decidiu em uma reunião no domingo, dia 15/04 que optaria pela rota dos relatórios.
+<br>
+
+### Relatório 5 - Entrega de Sprint 0 e planejamentos
+Nessas aulas foram planejados e entregues nos dias subsequentes o backlog final do produto (instrumental no funcionamento do Scrum para popular as sprints), o Sail Boat para auxiliar nos rumos do projeto e serviram de grande auxílio para desencadear o desenvolvimento e estimar com mais corretude o tempo necessário para as etapas do projeto.
+
+Com o auxílio do professor Luis e da Poliana da equipe de Caxias, foi possível dar início ao desenvolvimento do projeto, tendo em vista o dimensionamento das tarefas e reflexões tidas a respeito do projeto. Também foi lecionado ao grupo diretivos para confecção do Burn Down Chart, gráfico responsável pela medição das tarefas cumpridas em relação ao tempo.
+
+
 <br>
