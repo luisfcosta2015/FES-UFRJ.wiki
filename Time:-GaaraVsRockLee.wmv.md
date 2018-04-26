@@ -24,9 +24,6 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 * [*JavaFX*](https://github.com/jfoenixadmin/JFoenix)
 * [*JFoenix*](http://www.jfoenix.com/documentation.html)
 
-## [Trello principal em uso](https://trello.com/b/CSv2qY3L/fes-20181-gvrlwmv)
-Por motivos de agilização de workflow, este trello contém materiais disponíveis aqui como **mockups, canvas, tirinhas**, assim como ferramentas e links úteis convenientemente organizados na primeira coluna. 
-
 ## Sumário de Entregas 
 <table style="width:100%">
   <tr>
@@ -34,6 +31,9 @@ Por motivos de agilização de workflow, este trello contém materiais disponív
     <th>Descrição</th> 
   </tr>
   <tr>
+  <tr>
+<td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVsRockLee.wmv#trello-principal-em-uso>Trello principal</a></td>
+  </tr>
     <td>
 <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#mapa-mental">Mapa Mental</a> </td>
     <td>Esquema confeccionado para auxiliar e guiar nossos objetivos iniciais e fases de planejamento do projeto</td> 
@@ -87,6 +87,9 @@ Por motivos de agilização de workflow, este trello contém materiais disponív
 <br>
 <br>
 <br>
+
+## [Trello principal em uso](https://trello.com/b/CSv2qY3L/fes-20181-gvrlwmv)
+Por motivos de agilização de workflow, este trello contém materiais disponíveis aqui como **mockups, canvas, tirinhas**, assim como ferramentas e links úteis convenientemente organizados na primeira coluna. 
 
 ## Mapa Mental
 ![Mapa Mental](https://i.imgur.com/4OfYltd.png)
@@ -248,6 +251,8 @@ Por motivos de alteração da estrutura existente e requisitos originais do proj
 Nessas aulas foram planejados e entregues nos dias subsequentes o backlog final do produto (instrumental no funcionamento do Scrum para popular as sprints), o Sail Boat para auxiliar nos rumos do projeto e serviram de grande auxílio para desencadear o desenvolvimento e estimar com mais corretude o tempo necessário para as etapas do projeto.
 
 Com o auxílio do professor Luis e da Poliana da equipe de Caxias, foi possível dar início ao desenvolvimento do projeto, tendo em vista o dimensionamento das tarefas e reflexões tidas a respeito do projeto. Também foi lecionado ao grupo diretivos para confecção do Burn Down Chart, gráfico responsável pela medição das tarefas cumpridas em relação ao tempo.
+
+O grupo espera que essas ferramentas possam ser de ajuda constante, isto é, que estejam no auxílio e em uso (principalmente o backlog) até o final do projeto.
 
 
 <br>
