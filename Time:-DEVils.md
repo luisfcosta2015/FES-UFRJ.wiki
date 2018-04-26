@@ -114,7 +114,7 @@
 
 <tr>
     <td><strong>Reação 6</strong></td>
-    <td>Resumo sobre as aulas do dia 25/04</td> 
+    <td>Resumo sobre a aula do dia 25/04</td> 
     <td align="center"><strong>30/04/2018</strong></td> 
     <td><a href="">Link</a></td>
   </tr>
