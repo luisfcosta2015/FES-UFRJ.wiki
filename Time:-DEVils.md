@@ -74,7 +74,7 @@
     <td><strong>Mapa Mental</strong></td>
     <td>Mapa mental sobre o projeto da disciplina</td> 
     <td align="center"><strong>02/04/2018</strong></td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#mapa-mental">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#mapa-mental-1">Link</a></td>
   </tr>
 
 <tr>
@@ -346,7 +346,7 @@ Para olhar a documentação detalhada da SPRINT#0 do time DEVils <a href="https:
    <br>
 
   <h1>Reação 6</h1>
-  
+  <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
    <br> 
    <hr>
    <br>
