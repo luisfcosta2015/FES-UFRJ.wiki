@@ -1,24 +1,28 @@
+<h1 align="center"> LECHUGA! </h1>
+<img src = "https://i.imgur.com/CSJX3HQ.png", align="center"/>
 
-![LECHUGA](https://i.imgur.com/CSJX3HQ.png)
-
-# Corpo Docente
- <table>
- 	<tr> 
- 		<td>Professor</td>
+<div align = "center"> 
+    <h2> Corpo Docente </h2>
+    <table width = 500px >
+ 	<tr>
+	    	<th>Professor</th>
+		<th>Email</th>
+	</tr>
+	<tr> 
  		<td>Eber Assis Schmitz</td>
  		<td>eber@nce.ufrj.br</td>
  	</tr>
  	<tr>
- 		<td>Colaborador</td>
  		<td>Luis Felipe Coimbra Costa</td>
  		<td>luisfcosta@cos.ufrj.br</td>
  	</tr>
- </table>
+     </table>
+</div>
 
-# Membros da Equipe
-
-<table>
-	<tr>
+<div align = "center">
+   <h2> Membros da Equipe </h2>
+      <table width = 500px>
+       	<tr>
 		<th>Nome</th>
 		<th>E-mail</th>
 		<th>DRE</th>
@@ -40,14 +44,18 @@
 		<td>Xiao Yong Kong</td>
 		<td>xiaoykong06@gmail.com</td>
    		<td>114176987</td>
-   </tr>
-</table>
+        </tr>
+      </table>
+</div>
 
-# Objetivo
-   * Desenvolvimento de plugin para customização de relatórios para o software [*i-Educar*](https://github.com/ieducar/ieducar).
 
-# Conteúdo
-  ## Os conteúdos produzidos serão colocados aqui.
+<div align="center">
+ <h2>Objetivo</h2>
+
+ <ul>Desenvolvimento de plugin para customização de relatórios para o software <a href="https://github.com/ieducar/ieducar"> i-Educar </a>
+ </ul>
+
+</div>
 
 <div>
 		<h2>Dados do Time</h2>
@@ -85,65 +93,104 @@
 	</table>
 
 
-	</div>
+</div>
 
+<div align ="center">
 
+  <h2> Conteúdo </h2>
+  <p> Os conteúdos produzidos serão colocados aqui:</p>
 
-### Product BackLog:
-Product Backlog
-	Product Backlog
-	Reações
-	Ir na Aula
-	Instalar Ferramentas
-	Atualizar Wiki/Github semanalmente
-	Sprint Backlog
-	Sprint Review
-	Reuniões diárias
-	Pesquisa
+</div>
 
-
-	Funcionalidades/Funções
-
-
-		Banco
-			- Definir Banco
-				- 
-			- Criar Banco
-			- Popular o Banco
-
-		Interface();
-			- Lembrar de Java
-			- Escolher framework
-			- difinir interface
-			- codificar
-
+<div>
+    <h2 align = "center"> Product BackLog: </h2>
+    <h3>Product Backlog</h3>
+    <ul>  
+	<li>Product Backlog</li>
+	<li>Reações</li>
+	<li>Ir na Aula</li>
+	<li>Instalar Ferramentas</li>
+	<li>Atualizar Wiki/Github semanalmente</li>
+	<li>Sprint Backlog</li>
+	<li>Sprint Review</li>
+	<li>Reuniões diárias</li>
+	<li>Pesquisa</li>
+    </ul>
+        <h3 align = "center"> Funcionalidades/Funções </h3>
+        <h3>Banco</h3>
+        <ol> 
+             <li> Definir Banco</li> 
+             <li> Criar Banco</li>
+	     <li> Popular o Banco</li>
+	</ol>
+	<h3>Interface();</h3>
+	<ol>
+	     <li> Lembrar de Java</li>
+      	     <li> Escolher framework</li>
+             <li> Definir interface</li>
+	     <li> Codificar</li>
+	</ol>
+     
+</div>
 		Relatório(){
-			Integra com nosso banco simplificado();						[I-relatorios 1.0]
+			Integra com nosso banco simplificado();						[I-
+
+relatorios 1.0]
 				- funcão que conversa com o nosso banco
 
-			Integra ao I-educar(); 										[I-relatorios 2.0] 
+			Integra ao I-educar(); 										
+
+[I-relatorios 2.0] 
 				- função que conversa com o I-educar
 			Conecta ao banco(){
-				Autentica usuário();									[I-relatorios 2.1]
+				Autentica usuário();									
+
+[I-relatorios 2.1]
 			}
-			Seleciona campos da query();								[I-relatorios 1.0]
-			Gerar query();												[I-relatorios 1.0]
-			Executa query();											[I-relatorios 1.0]
+			Seleciona campos da query();								
+
+[I-relatorios 1.0]
+			Gerar query();											
+
+	[I-relatorios 1.0]
+			Executa query();										
+
+	[I-relatorios 1.0]
 			Gera relatório(){
-				Gera Tabela();											[I-relatorios 1.0]
+				Gera Tabela();										
+
+	[I-relatorios 1.0]
 					- criar uma função que gera tabela com os campos do banco
-				Gera Grafico(); - (Drag & Drop)							[I-relatorios 2.0]
+				Gera Grafico(); - (Drag & Drop)							
+
+[I-relatorios 2.0]
 					- criar função que gera gráficos com os dados do banco
-				Gera Caixa Texto(); - (Drag & Drop)						[I-relatorios 2.0]
+				Gera Caixa Texto(); - (Drag & Drop)						
+
+[I-relatorios 2.0]
 					- criar função que permite abrir nova caixa de texto no relatório
-				Add Header(); - (Drag & Drop)							[I-relatorios 1.0]
-				Add Footer(); - (Drag & Drop)							[I-relatorios 1.0]
-				Add First Page Header(); - (Drag & Drop)				[I-relatorios 2.0]
-				Add Last Page Footer(); - (Drag & Drop)					[I-relatorios 2.0]
-				Gera PDF();												[I-relatorios 1.0]
-				Gera ODT/DOC/XLS ();									[I-relatorios 2.0]
+				Add Header(); - (Drag & Drop)							
+
+[I-relatorios 1.0]
+				Add Footer(); - (Drag & Drop)							
+
+[I-relatorios 1.0]
+				Add First Page Header(); - (Drag & Drop)				[I-
+
+relatorios 2.0]
+				Add Last Page Footer(); - (Drag & Drop)					[I-
+
+relatorios 2.0]
+				Gera PDF();										
+
+		[I-relatorios 1.0]
+				Gera ODT/DOC/XLS ();									
+
+[I-relatorios 2.0]
 			}
-			Encerra conexão();											[I-relatorios 1.0]
+			Encerra conexão();										
+
+	[I-relatorios 1.0]
 		}
 
 
@@ -176,7 +223,9 @@ Adicionar na WIKI:
 		
 		
 TIME LINE:
-Criar um banco de dados com os campos( Matricula, Nome, Idade, Data de Nascimento, Escola, Serie, Notas_de_cada_materia)
+Criar um banco de dados com os campos( Matricula, Nome, Idade, Data de Nascimento, Escola, Serie, 
+
+Notas_de_cada_materia)
 	Popular o banco
 Gerar relatório em PDF
 	Integrar com o banco
@@ -213,7 +262,9 @@ Criar tutorial de instalação do ambiente.
 XIAO
 Criar um banco de dados com as tabelas:
 	alunos(matrícula, Nome, data de nascimento, escola, serie).
-	notas(aluno_matricula, portugues, matematica, fisica, quimica,filosofia, historia, geografia, ingles, educacao_fisica)
+	notas(aluno_matricula, portugues, matematica, fisica, quimica,filosofia, historia, geografia, ingles, 
+
+educacao_fisica)
 Popular o banco com alunos e suas notas.
 Integrar Banco com Java
 
