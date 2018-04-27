@@ -298,7 +298,6 @@ Para olhar a documentação detalhada da SPRINT#0 do time DEVils <a href="https:
     <div>
       <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril1.JPG" alt="25abril1">    
       <img src="https://github.com/luisfcosta2015/FES-UFRJ/blob/DEVils/Meetings/25abril2.JPG" alt="25abril2">
-
     </div>
     <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
 
