@@ -142,7 +142,7 @@
     <th>#1</th>
     <td>Resumo sobre SPRINT#1 do Time DEvils e Documentação</td>
     <th>25/04/2018</th> 
-    <td>Link</td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#sprint1">Link</a></td>
   </tr>
  
 
