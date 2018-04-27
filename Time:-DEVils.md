@@ -102,7 +102,7 @@
     <td><strong>Sailboat</strong></td>
     <td>Sailboat do time DEVils</td> 
     <td align="center"><strong>25/04/2018</strong></td> 
-    <td><a href="">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#-sail-boat-devils-">Link</a></td>
   </tr>
 
 <tr>
@@ -307,6 +307,7 @@ Para olhar a documentação detalhada da SPRINT#0 do time DEVils <a href="https:
 <ul><p align="justify"></p>Entregar o projeto que propomos pronto.</ul>
 <ul><p align="justify">Estarmos satisfeitos com o percurso feito e com os conhecimentos adquiridos na disciplina.</p></ul>
 <ul><p align="justify">Possuir uma wiki completa e documentada.</p></ul>
+<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
 
    <br> 
    <hr>
