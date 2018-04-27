@@ -109,7 +109,7 @@
     <td><strong>Reunião Sprint #1 --> #2</strong></td>
     <td>Fotos da reunião sobre revisão e retrospectivas da SPRINT#1 e planejamento da SPRINT#2</td> 
     <td align="center"><strong>25/04/2018</strong></td> 
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#sprint-review-retrospective-e-planejamento-da-sprint-2">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#sprint-review-retrospective-da-sprint1-e-planejamento-da-sprint-2">Link</a></td>
   </tr>
 
 <tr>
