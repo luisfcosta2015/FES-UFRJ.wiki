@@ -116,7 +116,7 @@
     <td><strong>Reação 6</strong></td>
     <td>Resumo sobre a aula do dia 25/04</td> 
     <td align="center"><strong>30/04/2018</strong></td> 
-    <td><a href="">Link</a></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#rea%C3%A7%C3%A3o-6">Link</a></td>
   </tr>
 
 </table>
