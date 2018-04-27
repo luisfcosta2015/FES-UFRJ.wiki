@@ -132,67 +132,33 @@
 	</ol>
      
 </div>
-		Relatório(){
-			Integra com nosso banco simplificado();						[I-
-
-relatorios 1.0]
-				- funcão que conversa com o nosso banco
-
-			Integra ao I-educar(); 										
-
-[I-relatorios 2.0] 
-				- função que conversa com o I-educar
-			Conecta ao banco(){
-				Autentica usuário();									
-
-[I-relatorios 2.1]
-			}
-			Seleciona campos da query();								
-
-[I-relatorios 1.0]
-			Gerar query();											
-
-	[I-relatorios 1.0]
-			Executa query();										
-
-	[I-relatorios 1.0]
-			Gera relatório(){
-				Gera Tabela();										
-
-	[I-relatorios 1.0]
-					- criar uma função que gera tabela com os campos do banco
-				Gera Grafico(); - (Drag & Drop)							
-
-[I-relatorios 2.0]
-					- criar função que gera gráficos com os dados do banco
-				Gera Caixa Texto(); - (Drag & Drop)						
-
-[I-relatorios 2.0]
-					- criar função que permite abrir nova caixa de texto no relatório
-				Add Header(); - (Drag & Drop)							
-
-[I-relatorios 1.0]
-				Add Footer(); - (Drag & Drop)							
-
-[I-relatorios 1.0]
-				Add First Page Header(); - (Drag & Drop)				[I-
-
-relatorios 2.0]
-				Add Last Page Footer(); - (Drag & Drop)					[I-
-
-relatorios 2.0]
-				Gera PDF();										
-
-		[I-relatorios 1.0]
-				Gera ODT/DOC/XLS ();									
-
-[I-relatorios 2.0]
-			}
-			Encerra conexão();										
-
-	[I-relatorios 1.0]
-		}
-
+<div>
+    <h3>Relatório()</h3>
+        <h4>&emsp;&emsp; Integra com nosso banco simplificado()<em>[I-relatorios 1.0]</em> {<br>    
+        &emsp;&emsp;&emsp;&emsp; Função que conversa com o nosso banco Integra ao I-educar() [I-relatorios 2.0]<br>
+        &emsp;&emsp;&emsp;&emsp; Função que conversa com o I-educar() [I-relatorios 1.0]<br>
+        &emsp;&emsp;&emsp;&emsp; Conecta ao banco(){<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Autentica usuário(); [I-relatorios 2.1]<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Seleciona campos da query(); [I-relatorios 1.0]<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gerar query(); [I-relatorios 1.0]<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Executa query(); [I-relatorios 1.0]<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera relatório(){<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera Tabela();[I-relatorios 1.0] - criar uma função que gera tabela com os campos do banco<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera Grafico(); - (Drag & Drop) [I-relatorios 2.0]- criar função que gera gráficos com os dados do banco<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera Caixa Texto(); - (Drag & Drop) [I-relatorios 2.0]
+		- criar função que permite abrir nova caixa de texto no relatório<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Add Header(); - (Drag & Drop)[I-relatorios 1.0]<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Add Footer(); - (Drag & Drop)[I-relatorios 1.0]<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Add First Page Header(); - (Drag & Drop)[I-relatorios 2.0]<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &emsp;&emsp; Add Last Page Footer(); - (Drag & Drop)[I-relatorios 2.0]<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera PDF();[I-relatorios 1.0]<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera ODT/DOC/XLS ();[I-relatorios 2.0]<br>
+	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;}<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Encerra Conexão();[I-relatorios 1.0] <br>
+        &emsp;&emsp; &emsp;&emsp;}<br>
+	
+ &emsp;&emsp;}</h4>
+</div>
 
 Adicionar na WIKI:
 	Reações das semanas 3, 4, 5
