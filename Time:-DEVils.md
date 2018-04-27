@@ -274,7 +274,7 @@ O Canvas representa somente o que for essencial para o projeto, podendo ser util
 
    <h1> Sail Boat DEVils </h1>
 <div align="center">
-<img src="https://i.imgur.com/uH53VzX.png" alt="Sailboat" border="0"></a><br /> alt="25abril2">
+<img src="https://i.imgur.com/uH53VzX.png" alt="Sailboat" border="0"></a><br /> 
     
 </div>
 <h3> Rochas</h3>
