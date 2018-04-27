@@ -285,24 +285,28 @@ Para olhar a documentação detalhada da SPRINT#0 do time DEVils <a href="https:
 <img src="https://i.imgur.com/uH53VzX.png" alt="Sailboat" border="0"></a><br /> 
     
 </div>
-<h3> Rochas</h3>
-<ul><p align="justify"></p></ul>
-<ul><p align="justify"></p></ul>
-<ul><p align="justify"></p></ul>
+<h3> Rochas - Rita Repulsa e Goldar</h3>
+<i>Os grandes vilões representam riscos eminentes que podem afundar o barco.</i>
+<ul><p align="justify"></p>Tempo insuficiente para dedicação exclusiva ao projeto.</ul>
+<ul><p align="justify"></p>Inexperiência em integração de mySQL com Java.</ul>
 
-<h3> Âncora </h3>
-<ul><p align="justify"></p></ul>
-<ul><p align="justify"></p></ul>
+<h3> Âncora - Ninjas Dorodoro</h3>
+<i>Os pequenos inimigos representam riscos que podem atrasar o barco.</i>
+<ul><p align="justify"></p>Conhecimento básico em Java.</ul>
+<ul><p align="justify"></p>Provas de outras disciplinas.</ul>
+<ul><p align="justify"></p>Desenvolvimento de um layout bonito.</ul>
 
-<h3> Vento </h3>
-<ul><p align="justify"></p></ul>
-<ul><p align="justify"></p></ul>
-<ul><p align="justify"></p></ul>
+<h3> Vento - Zordon</h3>
+<i>O mestre representa as coisas que estão ajudando o barco a alcançar o obejtivo.</i>
+<ul><p align="justify"></p>Ajuda do professor e compartilhamento de informação com outras equipes.</ul>
+<ul><p align="justify"></p>Divisão das atividades entre a equipe.</ul>
+<ul><p align="justify"></p>Organização e documentação de tudo que é feito por parte da equipe.</ul>
 
-<h3> Objetivo </h3>
-<ul><p align="justify"></p></ul>
-<ul><p align="justify"></p></ul>
-<ul><p align="justify"></p></ul>
+<h3> Objetivo - Alpha 5</h3>
+<i>O amigo representa o objetivo que tem que ser alcançado pelo barco.</i>
+<ul><p align="justify"></p>Entregar o projeto que propomos pronto.</ul>
+<ul><p align="justify">Estarmos satisfeitos com o percurso feito e com os conhecimentos adquiridos na disciplina.</p></ul>
+<ul><p align="justify">Possuir uma wiki completa e documentada.</p></ul>
 
    <br> 
    <hr>
