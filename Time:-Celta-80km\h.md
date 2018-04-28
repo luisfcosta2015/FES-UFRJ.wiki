@@ -55,5 +55,12 @@ Um modo amplamente difundido e conhecido de se aplicar a metodologia ágil no pr
 	Um projeto é uma instância de um processo, pois um determinado processo pode ser aplicado para mais de um projeto, enquanto que um mesmo projeto só pode usar um único processo. Aplicando esta comparação para o projeto atual de desenvolver um plug-in para o e-Educar, o processo utilizado seria o SCRUM.
 	Para desenvolver o projeto será utilizada a linguagem java, por isto, durante uma das aulas foi apresentado sua estrutura principal.
 
+# Algumas histórias
 
+![](https://i.imgur.com/gxOnZQP.jpg)
 
+![](https://i.imgur.com/KQM86fx.jpg)
+
+![](https://i.imgur.com/CBY4rUu.jpg)
+
+![](https://i.imgur.com/motbynZ.jpg)
