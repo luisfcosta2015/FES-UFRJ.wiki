@@ -66,15 +66,15 @@
 		</tr>
 		<tr>
 			<td>Trello do time</td> 
-			<td width="100" height="100"><a href="https://trello.com/b/wgoayWYq/canvas"><img src="https://78.media.tumblr.com/avatar_0901123fd3a7_128.pnj" width="auto" height="auto"/></a></td>
+			<td width="100" height="100"><a href="https://trello.com/b/wgoayWYq/canvas">Link</a></td>
 		</tr>
 		<tr>
 			<td>Nosso Canvas </td>
-			<td width="100" height="100"><a href="https://www.canva.com/design/DACziormCdM/OHDPkj8JUkShXy8LOo7vIg/view?utm_content=DACziormCdM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton"><img src="https://pm1.narvii.com/6378/9968766e7f6fe706464e18db5043f7ecf6e37dab_128.jpg" width="auto" height="auto"/></a></td>
+			<td width="100" height="100"><a href="https://www.canva.com/design/DACziormCdM/OHDPkj8JUkShXy8LOo7vIg/view?utm_content=DACziormCdM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
 		<tr>
 			<td>Nosso Mapa Mental</td>
-			<td width="100" height="100"><a href="https://www.goconqr.com/pt-BR/p/13113140"><img src="https://figuya.com/uploads/product/profile_picture/300/thumb_vorschau-RAH-Link-Zelda-Actionfigur.jpg" width="auto" height="auto"/></a></td>
+			<td width="100" height="100"><a href="https://www.goconqr.com/pt-BR/p/13113140">Link</a></td>
 	</table>
 	<h2>Relatórios</h2>
 	<table>
@@ -84,11 +84,23 @@
 		</tr>
 		<tr>
 			<td>Relatório 1: Scrum e o Manifesto Ágil </td>
-			<td width="100" height="100"><a href="https://www.canva.com/design/DACzb8riaqo/6u8QSGoGYH_ot6c-G2pPHg/view?utm_content=DACzb8riaqo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5HMitX5K9rDYVYKri9zIJri-mOklQ5kwfGMdOlUBAiXk7L-D8UQ" width="auto" height="auto"/></a></td>
+			<td width="100" height="100"><a href="https://www.canva.com/design/DACzb8riaqo/6u8QSGoGYH_ot6c-G2pPHg/view?utm_content=DACzb8riaqo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)">Link</a></td>
 		</tr>
 		<tr>
 			<td>Relatório 2: Processo de Software e Canvas</td>
-			<td width="100" height="100"><a href="https://www.canva.com/design/DACzcN0ZxjM/i7InNKxf3R_CPqLFCJ7kVw/view?utm_content=DACzcN0ZxjM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7odiyh-T7Sjq8-wBECqdWFVddHuNzNodefruMPyBqHk1MQfrO2Q" width="auto" height="auto"/></a></td>
+			<td width="100" height="100"><a href="https://www.canva.com/design/DACzcN0ZxjM/i7InNKxf3R_CPqLFCJ7kVw/view?utm_content=DACzcN0ZxjM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+		</tr>
+                <tr>
+			<td>Relatório 3: Kanban, Sprint 0 e Levantamento de Requisitos </td>
+			<td width="100" height="100"><a href="https://www.canva.com/design/DAC2PGP1jpw/z5yyzpI5MOtur1BirVUtCg/view?utm_content=DAC2PGP1jpw&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+		</tr>
+                 <tr>
+			<td>Relatório 4: Mais Levantamento de Requisitos, Sailboat, Planejamento e Ambientação</td>
+			<td width="100" height="100"><a href="https://www.canva.com/design/DAC2PKeB99s/bMe9hPRKTE55T4Tld4vmjA/view?utm_content=DAC2PKeB99s&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+		</tr>
+                 <tr>
+			<td>Relatório 5:  Sprint 0 e Sprint 1 </td>
+			<td width="100" height="100"><a href="https://www.canva.com/design/DAC2PA1_lsQ/ID7XiAZ2lCC8CyBsQh5hxg/view?utm_content=DAC2PA1_lsQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
 	</table>
 
