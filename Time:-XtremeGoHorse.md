@@ -11,7 +11,7 @@
 <p> A filosofia que move o grupo pode ser encontrada em <a href="http://sou.gohorseprocess.com.br/extreme-go-horse-xgh/">Extreme Go Horse.</p>
 
 <h2> Equipe XGH </h2>
-<ul> André Cordeiro Santos - <a href="#"> GitHub </a></ul>
+<ul> André Cordeiro Santos - <a href="https://github.com/andrecsq"> GitHub </a></ul>
 <ul> Gabriel Silva Pereira - <a href="https://github.com/W1N3"> GitHub </a></ul>
 <ul> Matheus Souza Feitosa - <a href="#"> GitHub </a></ul>
 <ul> Victor Ribeiro Pires - <a href="https://github.com/slowhusky"> GitHub </a></ul>
