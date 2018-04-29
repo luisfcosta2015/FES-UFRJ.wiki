@@ -91,7 +91,6 @@
     <td> Mapa Mental </td>
     <td> Criar um mapa mental afim de gerenciar melhor o projeto tendo em mente suas necessidades e componentes</td>
     <td> 02/04 </td>
-    <td>Canvas no Trello</td>
     <td><a href="https://www.goconqr.com/pt-BR/p/13090447-Relatorio-Costumizavel-mind_maps"> Link</a></td>
   </tr>
 </table>
@@ -106,6 +105,7 @@
     <th>Link(Se tiver)</th>
   <tr>
   <tr>
+    <td>Canvas</td>
     <td>Canvas feito para entender nosso problema</td>
     <td>-</td>
     <td><a href="https://trello.com/b/Bs6L98UC/project-model-canvas">Link</a></td>
