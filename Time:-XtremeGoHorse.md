@@ -117,3 +117,15 @@
     <td><a href="https://trello.com/b/fjbU1GZT/scrum-board">Link</a></td>
   </tr>
 </table>
+
+<h2>Lista de histórias</h2>
+<table style="width:100%">
+  <tr>
+    <th>Índice<th>
+    <th><Histórias>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>O secretário e o diretor de um colégio podem entrar no sistema de merendas.</td>
+  </tr>
+ </table>
