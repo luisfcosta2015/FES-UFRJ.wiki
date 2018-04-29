@@ -7,7 +7,7 @@
 
 <p align="justify"> O grupo XtremeGoHorse, conhecido pela sua sigla XGH foi formado por 4 alunos da disciplina de Fundamentos da Engenharia de Software, do período de 2018.1.</p>
 <p align="justify"> Seus membros tem como meta aprender as tecnologias de desenvolvimento ágil e as usar para desenvolver as tarefas da matéria. Porém, como segunda opção caso a meta de errado, eles podem sempre recorrer ao método XtremeGoHourse de produção, pois nada é mais veloz.</p>
-<p align="justify"> No momento, usamos nosso<a href="https://trello.com/b/Bs6L98UC/xtremegohorse">Trello</a> como a principalforma de manter o grupo organizado, bem como mantemos o contatopelo Telegram do grupo.</p>
+<p align="justify"> No momento, usamos nosso<a href="https://trello.com/b/Bs6L98UC/xtremegohorse"> Trello</a> como a principalforma de manter o grupo organizado, bem como mantemos o contatopelo Telegram do grupo.</p>
 <p> A filosofia que move o grupo pode ser encontrada em <a href="http://sou.gohorseprocess.com.br/extreme-go-horse-xgh/">Extreme Go Horse.</p>
 
 <h2> Equipe XGH </h2>
@@ -91,6 +91,7 @@
     <td> Mapa Mental </td>
     <td> Criar um mapa mental afim de gerenciar melhor o projeto tendo em mente suas necessidades e componentes</td>
     <td> 02/04 </td>
+    <td>Canvas no Trello</td>
     <td><a href="https://www.goconqr.com/pt-BR/p/13090447-Relatorio-Costumizavel-mind_maps"> Link</a></td>
   </tr>
 </table>
@@ -105,7 +106,6 @@
     <th>Link(Se tiver)</th>
   <tr>
   <tr>
-    <td>Canvas no Trello</td>
     <td>Canvas feito para entender nosso problema</td>
     <td>-</td>
     <td><a href="https://trello.com/b/Bs6L98UC/project-model-canvas">Link</a></td>
@@ -121,8 +121,8 @@
 <h2>Lista de histórias</h2>
 <table style="width:100%">
   <tr>
-    <th>Índice<th>
-    <th><Histórias>
+    <th>Índice</th>
+    <th><Histórias</th>
   </tr>
   <tr>
     <td>1</td>
