@@ -128,4 +128,8 @@
     <td>1</td>
     <td>O secretário e o diretor de um colégio podem entrar no sistema de merendas.</td>
   </tr>
+  <tr>
+    <td>2</td>
+    <td>As escolas cadastradas acompanham a entrega de alimentos e informam o que consomem.</td>
+  </tr>
  </table>
