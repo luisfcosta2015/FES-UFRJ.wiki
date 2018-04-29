@@ -1,8 +1,8 @@
 <h1 align="center"> LECHUGA! </h1>
 <img src = "https://i.imgur.com/CSJX3HQ.png", align="center"/>
 
-<div align = "center"> 
-    <h2> Corpo Docente </h2>
+<div> 
+    <h1 align = "center"> Corpo Docente </h1>
     <table width = 500px >
  	<tr>
 	    	<th>Professor</th>
@@ -19,38 +19,26 @@
      </table>
 </div>
 
-<div align = "center">
-   <h2> Membros da Equipe </h2>
-      <table width = 500px>
-       	<tr>
-		<th>Nome</th>
-		<th>E-mail</th>
-		<th>DRE</th>
-	</tr>
-	<tr>
-		<td>André Muniz</td>
-		<td>andre.zinum@gmail.com</td>
-		<td>112028120</td>
-	</tr>
-	<tr>
-		<td>Gustavo de Assis</td>
-		<td>gustavo.siqueira.421@gmail.com</td>
-		<td>112032608</td>
-	</tr>	
-		<td>Michel Caiafa</td>
-		<td>Michel.caiafa@gmail.com</td>
-		<td>115214940</td>
-	<tr>
-		<td>Xiao Yong Kong</td>
-		<td>xiaoykong06@gmail.com</td>
-   		<td>114176987</td>
-        </tr>
-      </table>
+<div>
+   <h1 align = "center"> A Equipe </h1>
+       <img src = "https://i.imgur.com/BXxmD03.png"/><br>
+       <p> <b>Email:</b> <em> andre.zinum@gmail.com </em> </p>
+       <p> <b>DRE:</b> <em> 112 028 120 </em> </p> <br>
+       <img src = "https://imgur.com/uLTu0xi.png"/><br>
+       <p> <b>Email:</b> <em> gustavo.siqueira.421@gmail.com </em> </p>
+       <p> <b>DRE:</b> <em> 112 032 608 </em> </p> <br>
+       <img src = "https://imgur.com/zRmFG4Y.png"/><br>
+       <p> <b>Email:</b> <em> Michel.caiafa@gmail.com </em> </p>
+       <p> <b>DRE:</b> <em> 115 214 940 </em> </p> <br>
+       <img src = "https://imgur.com/3k3pkK6.png"/><br>
+       <p> <b>Email:</b> <em> xiaoykong06@gmail.com </em> </p>
+       <p> <b>DRE:</b> <em> 114 176 987 </em> </p> <br>
+       <img src = "https://imgur.com/ZZYy9eZ.png"/><br>
 </div>
 
 
 <div align="center">
- <h2>Objetivo</h2>
+ <h1>Objetivo</h1>
 
  <ul>Desenvolvimento de plugin para customização de relatórios para o software <a href="https://github.com/ieducar/ieducar"> i-Educar </a>
  </ul>
@@ -58,7 +46,7 @@
 </div>
 
 <div>
-		<h2>Dados do Time</h2>
+	<h1 align="center">Contents</h1>
 	<table>
 		<tr>
 			<th>Informação</th>
@@ -66,15 +54,15 @@
 		</tr>
 		<tr>
 			<td>Trello do time</td> 
-			<td width="100" height="100"><a href="https://trello.com/b/wgoayWYq/canvas">Link</a></td>
+			<td><a href="https://trello.com/b/wgoayWYq/canvas">Link</a></td>
 		</tr>
 		<tr>
 			<td>Nosso Canvas </td>
-			<td width="100" height="100"><a href="https://www.canva.com/design/DACziormCdM/OHDPkj8JUkShXy8LOo7vIg/view?utm_content=DACziormCdM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+			<td><a href="https://www.canva.com/design/DACziormCdM/OHDPkj8JUkShXy8LOo7vIg/view?utm_content=DACziormCdM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
 		<tr>
 			<td>Nosso Mapa Mental</td>
-			<td width="100" height="100"><a href="https://www.goconqr.com/pt-BR/p/13113140">Link</a></td>
+			<td><a href="https://www.goconqr.com/pt-BR/p/13113140">Link</a></td>
 	</table>
 	<h2>Relatórios</h2>
 	<table>
@@ -84,33 +72,26 @@
 		</tr>
 		<tr>
 			<td>Relatório 1: Scrum e o Manifesto Ágil </td>
-			<td width="100" height="100"><a href="https://www.canva.com/design/DACzb8riaqo/6u8QSGoGYH_ot6c-G2pPHg/view?utm_content=DACzb8riaqo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)">Link</a></td>
+			<td><a href="https://www.canva.com/design/DACzb8riaqo/6u8QSGoGYH_ot6c-G2pPHg/view?utm_content=DACzb8riaqo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)">Link</a></td>
 		</tr>
 		<tr>
 			<td>Relatório 2: Processo de Software e Canvas</td>
-			<td width="100" height="100"><a href="https://www.canva.com/design/DACzcN0ZxjM/i7InNKxf3R_CPqLFCJ7kVw/view?utm_content=DACzcN0ZxjM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+			<td><a href="https://www.canva.com/design/DACzcN0ZxjM/i7InNKxf3R_CPqLFCJ7kVw/view?utm_content=DACzcN0ZxjM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                 <tr>
 			<td>Relatório 3: Kanban, Sprint 0 e Levantamento de Requisitos </td>
-			<td width="100" height="100"><a href="https://www.canva.com/design/DAC2PGP1jpw/z5yyzpI5MOtur1BirVUtCg/view?utm_content=DAC2PGP1jpw&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+			<td><a href="https://www.canva.com/design/DAC2PGP1jpw/z5yyzpI5MOtur1BirVUtCg/view?utm_content=DAC2PGP1jpw&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                  <tr>
 			<td>Relatório 4: Mais Levantamento de Requisitos, Sailboat, Planejamento e Ambientação</td>
-			<td width="100" height="100"><a href="https://www.canva.com/design/DAC2PKeB99s/bMe9hPRKTE55T4Tld4vmjA/view?utm_content=DAC2PKeB99s&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+			<td><a href="https://www.canva.com/design/DAC2PKeB99s/bMe9hPRKTE55T4Tld4vmjA/view?utm_content=DAC2PKeB99s&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                  <tr>
 			<td>Relatório 5:  Sprint 0 e Sprint 1 </td>
-			<td width="100" height="100"><a href="https://www.canva.com/design/DAC2PA1_lsQ/ID7XiAZ2lCC8CyBsQh5hxg/view?utm_content=DAC2PA1_lsQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+			<td><a href="https://www.canva.com/design/DAC2PA1_lsQ/ID7XiAZ2lCC8CyBsQh5hxg/view?utm_content=DAC2PA1_lsQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
 	</table>
 
-
-</div>
-
-<div align ="center">
-
-  <h2> Conteúdo </h2>
-  <p> Os conteúdos produzidos serão colocados aqui:</p>
 
 </div>
 
