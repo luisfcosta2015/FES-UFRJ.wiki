@@ -188,6 +188,9 @@ Final|?|Finalização - polimento - e correção de bugs.
 O time considera pronto um software que possibilite ao usuário adicionar, editar e remover dados do banco de dados da escola. Além disso a possibilidade de, em cima deles, emitir relatórios com estrutura dividida em Title, Page Header, Body, Page Footer e Footer. Estes relatórios podem acessar os dados do banco de dados de maneira que seja possível listar alunos em uma turma específica e coisas do gênero. Outra funcionalidade é a possibilidade de salvar o template do relatório em um arquivo XML que pode ser lido posteriormente pelo sistema.
 
 ## Sprints
+### [Burn down Charts de cada Sprint, por membro](https://docs.google.com/spreadsheets/d/1cLAJabJcqsTo1P4E_HbKuMOHV_B_Jd2DMFNLmmlBLp0/edit?usp=sharing)
+Aqui anexamos (link no título) um documento com todos os burn down charts elaborados até então.
+
 ### Sprint 0 
 #### Destaques
 * Backlog iniciado - Trello
