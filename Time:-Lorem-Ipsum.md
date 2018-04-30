@@ -41,6 +41,7 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 | [Mapa mental](#mapa-mental) | Mapa mental do projeto para identificar melhor suas componentes                                             | 02/04/2018      |
 | [Reação 3](#reação-3)       | Texto de até 250 palavras sobre as aulas com os temas: Testes de usabilidade e iEducar em Caxias            | 09/04/2018      |
 | [Reação 4](#reação-4)       | Texto de até 250 palavras sobre as aulas com os temas: Novo levantamento iEducar e nova proposta de projeto | 16/04/2018      |
+| [Sail Boat](#sail-boat)     | Sail Boat do time                                                                                           | 23/04/2018      |
 | [Reação 5](#reação-5)       | Texto de até 250 palavras sobre as aulas com os temas: Começo do projeto e primeira Sprint                  | 23/04/2018      |
 
 
@@ -56,7 +57,7 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 [mapa-link]: https://coggle.it/diagram/WtT5Ild3uLg8HU54/t/merenda/0e116bac6fd2485536772461bfc0217279400f4a309cd5c84152236f6d93528f
 
-## Sail Boat do time
+## Sail Boat
 
 [![Sail Boat](https://docs.google.com/uc?id=1Lk5TlH8yH3hkffdyH_zlnyXydrS9MmAU "Sail Boat")][boat-link]
 
@@ -129,3 +130,8 @@ Mais tarde, devido a todos os problemas apresentados na entrevista citada, somad
 	
 ### Reação 5
 
+A semana se iniciou com a Sprint #0 e refatoramento do backlog para atender à mudança no rumo do projeto (de relatórios customizados para o projeto de merenda escolar) e, logo após, deu-se início a primeira sprint. Durante esse tempo também foram apresentadas ferramentas de confecção do backlog do produto e de acompanhamento das sprints quando elas começassem, tais como o gráfico de Sprint Burndown.
+
+Outro ponto importante que foi passado durante esse período foram as instruções de criação do Sail Boat do time, especificando melhor os objetivos do projeto, os riscos envolvidos no desenvolvimento, as dificuldades e atrasos que podem aparecer para os membros durante o desenvolvimento e as forças e motivações que o grupo possui para mover o projeto adiante.
+
+Com o início da Sprint o grupo encontrou dificuldades em achar seu ritmo e dedicar o tempo necessário à realização das tarefas iniciais. Parte disso ocorreu por causa de tentativas mal sucedidas de instalação e configuração do ambiente de desenvolvimento.
