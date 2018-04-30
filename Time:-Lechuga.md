@@ -64,6 +64,16 @@
 			<td>Nosso Mapa Mental</td>
 			<td><a href="https://www.goconqr.com/pt-BR/p/13113140">Link</a></td>
 	</table>
+        <h2>Sailboat</h2>
+        <img src="https://imgur.com/rSMcQIl.png"/>
+        <h3>Ventos (Ajuda)</h3>
+        <p>Ajuda externa ao time durante o processo. Nossos Product Owners estão dispostos a ajudar com o que for preciso como requisitos do programa, ajuda com dificuldades encontradas no caminho entre outras coisas.</p>
+        <h3>Rochas (Riscos) </h3>
+        <p>Riscos que corremos em nossa jornada. Mal cálculo da relação tempo/tarefa nas sprints é um exemplo. Além do cancelamento do projeto por parte de algum product owner.</p>
+        <h3>Âncora (Empecilhos)</h3>
+        <p>Uma sprint mal planejada pode se tornar um empecilho. As provas de outras disciplinas devem ser levadas em conta na hora de planejar sua sprint backlog por exemplo. O desinteresse por parte de membros do grupo também é um problema que pode afetar todo o projeto.</p>
+        <h3>Goal (Ilha)</h3>
+        <p>É o objetivo final da nossa aventura. Queremos entregar um plugin para emissão de relatórios que consiga conversar com o software i-Educar</p>
 	<h2>Relatórios</h2>
 	<table>
 		<tr>
