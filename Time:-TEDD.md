@@ -102,3 +102,12 @@ Nesta semana tivemos o primeiro contato com a nossa "cliente", a Sandra, que é 
 Ela expôs algumas das dificuldades das escolas de Caxias em usar o sistema em tudo, dentre esses problemas existe a dificuldade de algumas escolas terem computadores conectados à rede, para que acessem e possam inserir os dados no banco centralizado.<br>
 A Sandra também explicou como funciona a aderência dos usuários (escolas) ao sistema. Antes do iEducar todos os formulários eram feitos em um trabalho extensivo, a fim de coletar todos os dados e colocá-los de uma forma organizada, e a maior proposta do sistema vem nesse ponto, simplificar os cálculos e exposição de relatórios. Ela falou também sobre os principais documentos que as escolas usam, o Livro de Matrículas e a Ata de Resultados.<br>
 Já na segunda aula tivemos a oportunidade de configurar as workstations, conhecer o laboratório, tirar as dúvidas relacionadas a isso.
+
+<br>
+
+### Resenha - Semana 4
+
+***
+
+﻿Essa semana houve uma reunião completamente diferente, junto à Sandra veio Poliane, também da equipe de desenvolvimento da prefeitura de Caxias, junto delas encaramos o problema mais a fundo. Vimos a aplicação de produção e as dificuldades entre a aplicação, o banco e o gerador de relatórios iReport. Como o o controle e contato com o banco traz várias complicações para a equipe de desenvolvimento, e também como os relatórios se relacionam com o iReport e o sistema do iEducar. 
+Na segunda aula houve uma discussão sobre que rumo pegar em questão de que problemas atacar, e depois da discussão sobre dever ou não atacar o problema dos relatórios, nossa equipe chegou à conclusão de que o melhor caminho a ser tomado será resolver o problema das merendas.
