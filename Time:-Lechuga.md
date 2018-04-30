@@ -162,7 +162,7 @@
 	
  &emsp;&emsp;}</h4>
 </div>
-
+<div>
 Adicionar na WIKI:
 	Reações das semanas 3, 4, 5
 	Product Backlog
@@ -189,8 +189,8 @@ Adicionar na WIKI:
 	BurnDown chart
 	Sail Boat
 
-		
-		
+</div>	
+<div>	
 TIME LINE:
 Criar um banco de dados com os campos( Matricula, Nome, Idade, Data de Nascimento, Escola, Serie, 
 
@@ -210,8 +210,8 @@ Gerar relatório em PDF
 	Inserir Last page footer
 	Inserir PNG
 Gerar relatorio em ODT, DOC, XLS
-
-
+</div>
+<div>
 ***
 
 ### Sprint #0
@@ -270,3 +270,4 @@ http://www.desenvolvimentoagil.com.br/scrum
 Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
 
 ***
+</div>
