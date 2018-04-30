@@ -58,9 +58,11 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualizaç�
 
 ## Reações 
 
+&emsp;Semanalmente serão publicadas resenhas relacionadas ao que estamos desenvolvendo como um time e em relação às aulas. 
+
 <br>
 
-### Resenha - Semana 1
+### Semana 1 - 26/03, 28/03
 
 ***
 
@@ -83,18 +85,18 @@ Concluindo, enxergamos o Scrum como mais uma forma de aprimorar o processo de de
 
 <br>
 
-### Resenha - Semana 2
+###  Semana 2 - 02/04, 04/04
 
 ***
 
-Nesta segunda semana (26/03 - 28/03), tivemos um conhecimento maior sobre a ferramenta Trello que foi apresentada pelo professor Luis Felipe. Além de tirar dúvidas sobre como utilizar e suas funcionalidades, foi apresentado a estrutura na ferramenta Trello de um projeto real que o professor trabalhou. Com esta conexão feita, o aprendizado e a aplicação sobre tal ferramenta elevou-se completamente, motivando a todos do meu time a utilizar a mesma. Na apresentação do projeto foi mostrado o conceito de boards, cards, backlog, sprints e a organização que segue o conceito de Kanban(“Backlog”, “Fazendo”, “Feito”).
+Nesta segunda semana, tivemos um conhecimento maior sobre a ferramenta Trello que foi apresentada pelo professor Luis Felipe. Além de tirar dúvidas sobre como utilizar e suas funcionalidades, foi apresentado a estrutura na ferramenta Trello de um projeto real que o professor trabalhou. Com esta conexão feita, o aprendizado e a aplicação sobre tal ferramenta elevou-se completamente, motivando a todos do meu time a utilizar a mesma. Na apresentação do projeto foi mostrado o conceito de boards, cards, backlog, sprints e a organização que segue o conceito de Kanban(“Backlog”, “Fazendo”, “Feito”).
 
 Além disso, foi feita uma motivação para atualizarmos constantemente a página Wiki do nosso repositório. Foi explicado como fazer essas atualizações junto com todos da turma.
 Por fim, tivemos a entrega do nosso Canvas. Nosso time teve destaque em Justification e tivemos a tarefa de com base no que foi explicado nas aulas, fazer alterações em campos onde o professor julgou que poderia melhorar, podendo consultar o canvas dos outros times, visto que o proposto não era uma competição, mas sim uma troca de conhecimentos para que todos possam aprimorar seus trabalhos.
 
 <br>
 
-### Resenha - Semana 3
+###  Semana 3 - 09/04, 11/04
 
 ***
 
@@ -105,7 +107,7 @@ Já na segunda aula tivemos a oportunidade de configurar as workstations, conhec
 
 <br>
 
-### Resenha - Semana 4
+###  Semana 4 - 16/04, 18/04
 
 ***
 
