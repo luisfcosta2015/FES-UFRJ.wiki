@@ -111,16 +111,19 @@
 A primeira ferramenta que vamos instalar será o Java 8.
 Passo 0: Antes de tudo vamos remover, caso tenha o Openjdk para evitar possíveis conflitos.
 
-sudo apt-get purge openjdk*
+<code>sudo apt-get purge openjdk*</code>
 
 Passo 1: Agora vamos adicionar o repositório oficial
-sudo add-apt-repository ppa:webupd8team/java
+
+<code>sudo add-apt-repository ppa:webupd8team/java</code>
 
 Passo 2: Atualizar
-sudo apt-get update
+
+<code>sudo apt-get update</code>
 
 Passo 3: Por fim instalar
-sudo apt-get install oracle-java8-installer
+
+<code>sudo apt-get install oracle-java8-installer</code>
 
 opcional
 Passo 4: Pode ser interessante configurar automaticamente as variáveis do java, fazemos isso com o seguinte comando
