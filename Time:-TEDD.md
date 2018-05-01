@@ -58,9 +58,11 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualizaç�
 
 ## Reações 
 
+&emsp;Semanalmente serão publicadas resenhas relacionadas ao que estamos desenvolvendo como um time e em relação às aulas. 
+
 <br>
 
-### Resenha - Semana 1
+### Semana 1 - 26/03, 28/03
 
 ***
 
@@ -83,18 +85,18 @@ Concluindo, enxergamos o Scrum como mais uma forma de aprimorar o processo de de
 
 <br>
 
-### Resenha - Semana 2
+###  Semana 2 - 02/04, 04/04
 
 ***
 
-Nesta segunda semana (26/03 - 28/03), tivemos um conhecimento maior sobre a ferramenta Trello que foi apresentada pelo professor Luis Felipe. Além de tirar dúvidas sobre como utilizar e suas funcionalidades, foi apresentado a estrutura na ferramenta Trello de um projeto real que o professor trabalhou. Com esta conexão feita, o aprendizado e a aplicação sobre tal ferramenta elevou-se completamente, motivando a todos do meu time a utilizar a mesma. Na apresentação do projeto foi mostrado o conceito de boards, cards, backlog, sprints e a organização que segue o conceito de Kanban(“Backlog”, “Fazendo”, “Feito”).
+Nesta segunda semana, tivemos um conhecimento maior sobre a ferramenta Trello que foi apresentada pelo professor Luis Felipe. Além de tirar dúvidas sobre como utilizar e suas funcionalidades, foi apresentado a estrutura na ferramenta Trello de um projeto real que o professor trabalhou. Com esta conexão feita, o aprendizado e a aplicação sobre tal ferramenta elevou-se completamente, motivando a todos do meu time a utilizar a mesma. Na apresentação do projeto foi mostrado o conceito de boards, cards, backlog, sprints e a organização que segue o conceito de Kanban(“Backlog”, “Fazendo”, “Feito”).
 
 Além disso, foi feita uma motivação para atualizarmos constantemente a página Wiki do nosso repositório. Foi explicado como fazer essas atualizações junto com todos da turma.
 Por fim, tivemos a entrega do nosso Canvas. Nosso time teve destaque em Justification e tivemos a tarefa de com base no que foi explicado nas aulas, fazer alterações em campos onde o professor julgou que poderia melhorar, podendo consultar o canvas dos outros times, visto que o proposto não era uma competição, mas sim uma troca de conhecimentos para que todos possam aprimorar seus trabalhos.
 
 <br>
 
-### Resenha - Semana 3
+###  Semana 3 - 09/04, 11/04
 
 ***
 
@@ -102,3 +104,12 @@ Nesta semana tivemos o primeiro contato com a nossa "cliente", a Sandra, que é 
 Ela expôs algumas das dificuldades das escolas de Caxias em usar o sistema em tudo, dentre esses problemas existe a dificuldade de algumas escolas terem computadores conectados à rede, para que acessem e possam inserir os dados no banco centralizado.<br>
 A Sandra também explicou como funciona a aderência dos usuários (escolas) ao sistema. Antes do iEducar todos os formulários eram feitos em um trabalho extensivo, a fim de coletar todos os dados e colocá-los de uma forma organizada, e a maior proposta do sistema vem nesse ponto, simplificar os cálculos e exposição de relatórios. Ela falou também sobre os principais documentos que as escolas usam, o Livro de Matrículas e a Ata de Resultados.<br>
 Já na segunda aula tivemos a oportunidade de configurar as workstations, conhecer o laboratório, tirar as dúvidas relacionadas a isso.
+
+<br>
+
+###  Semana 4 - 16/04, 18/04
+
+***
+
+﻿Essa semana houve uma reunião completamente diferente, junto à Sandra veio Poliane, também da equipe de desenvolvimento da prefeitura de Caxias, junto delas encaramos o problema mais a fundo. Vimos a aplicação de produção e as dificuldades entre a aplicação, o banco e o gerador de relatórios iReport. Como o o controle e contato com o banco traz várias complicações para a equipe de desenvolvimento, e também como os relatórios se relacionam com o iReport e o sistema do iEducar.<br>
+Na segunda aula houve uma discussão sobre que rumo pegar em questão de que problemas atacar, e depois da discussão sobre dever ou não atacar o problema dos relatórios, nossa equipe chegou à conclusão de que o melhor caminho a ser tomado será resolver o problema das merendas.

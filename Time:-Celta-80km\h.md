@@ -38,6 +38,8 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Resumo II  | Resume aulas dos dias 26-28/03. Sobre processo de software e _Canvas_.  | [02/abr](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Rea%C3%A7%C3%B5es/Aula%2026-28%20mar.pdf) |
 |Mapa Mental | Mapa mental sobre o projeto da disciplina | [02/abr](https://www.goconqr.com/pt-BR/p/13072709-Relat-rio-customiz-vel-Celta-80Km-h-mind_maps) |
 |Resumo III | Resume aulas dos dias 09-11/04. Discussão sobre o rumo do projeto tendo em vista os problemas apresentados por Caxias | [16/abr](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Rea%C3%A7%C3%B5es/Aula%2009-11%20abr.pdf) |
+|Metáfora Barco | Análise da metáfora do barco aplicada ao nosso time | [29/abr](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/BARCO.pdf) |
+|Histórias de Usuário | As Histórias de Usuário identificadas pela equipe até o momento | [29/abr](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Est%C3%B3rias.pdf) |
 
 ##  Resumo I - Manifesto Ágil e Scrum
 
@@ -55,7 +57,7 @@ Um modo amplamente difundido e conhecido de se aplicar a metodologia ágil no pr
 	Um projeto é uma instância de um processo, pois um determinado processo pode ser aplicado para mais de um projeto, enquanto que um mesmo projeto só pode usar um único processo. Aplicando esta comparação para o projeto atual de desenvolver um plug-in para o e-Educar, o processo utilizado seria o SCRUM.
 	Para desenvolver o projeto será utilizada a linguagem java, por isto, durante uma das aulas foi apresentado sua estrutura principal.
 
-# Algumas histórias
+# Algumas histórias feitas para o dia 18/04
 
 ![](https://i.imgur.com/gxOnZQP.jpg)
 

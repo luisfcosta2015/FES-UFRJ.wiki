@@ -63,7 +63,21 @@
 		<tr>
 			<td>Nosso Mapa Mental</td>
 			<td><a href="https://www.goconqr.com/pt-BR/p/13113140">Link</a></td>
-	</table>
+                </tr>
+		<tr>
+			<td>Nosso código fonte</td>
+			<td><a href="https://github.com/xiaoyongkong/Estudos/tree/master/UFRJ/FES">Link</a></td>
+        </table>
+        <h2>Sailboat</h2>
+        <img src="https://imgur.com/rSMcQIl.png"/>
+        <h3>Ventos (Ajuda)</h3>
+        <p>Ajuda externa ao time durante o processo. Nossos Product Owners estão dispostos a ajudar com o que for preciso como requisitos do programa, ajuda com dificuldades encontradas no caminho entre outras coisas.</p>
+        <h3>Rochas (Riscos) </h3>
+        <p>Riscos que corremos em nossa jornada. Mal cálculo da relação tempo/tarefa nas sprints é um exemplo. Além do cancelamento do projeto por parte de algum product owner.</p>
+        <h3>Âncora (Empecilhos)</h3>
+        <p>Uma sprint mal planejada pode se tornar um empecilho. As provas de outras disciplinas devem ser levadas em conta na hora de planejar sua sprint backlog por exemplo. O desinteresse por parte de membros do grupo também é um problema que pode afetar todo o projeto.</p>
+        <h3>Goal (Ilha)</h3>
+        <p>É o objetivo final da nossa aventura. Queremos entregar um plugin para emissão de relatórios que consiga conversar com o software i-Educar</p>
 	<h2>Relatórios</h2>
 	<table>
 		<tr>
@@ -94,6 +108,70 @@
 
 
 </div>
+***
+
+<h3>Tutorial de Instalação</h3>
+
+A primeira ferramenta que vamos instalar será o Java 8.
+Passo 0: Antes de tudo vamos remover, caso tenha o Openjdk para evitar possíveis conflitos.
+
+<code>sudo apt-get purge openjdk*</code>
+
+Passo 1: Agora vamos adicionar o repositório oficial
+
+<code>sudo add-apt-repository ppa:webupd8team/java</code>
+
+Passo 2: Atualizar
+
+<code>sudo apt-get update</code>
+
+Passo 3: Por fim instalar
+
+<code>sudo apt-get install oracle-java8-installer</code>
+
+opcional
+Passo 4: Pode ser interessante configurar automaticamente as variáveis do java, fazemos isso com o seguinte comando
+
+<code>sudo apt-get install oracle-java8-set-default</code>
+
+Agora vamos instalar o eclipse que será a nossa IDE
+
+Passo 0: Caso já tenha alguma versão do eclipse instalada, remova ela com os seguinte comandos.
+
+
+<code>rm -Rf /opt/eclipse/</code>
+
+
+<code>rm -Rf /usr/share/applications/eclipse.desktop </code>
+
+Passo 1: verifique se seu sistema é 32 ou 64 bits com o comando
+
+<code>uname -m</code> 
+
+Passo 2: Vá no site e baixe a última versão, compatível com seu sistema e nomeie o arquivo com “eclipse.tar.gz”(sem as aspas).
+https://www.eclipse.org/downloads/
+
+Passo 3: Vamos descompactar o arquivo
+
+<code>sudo tar -zxvf eclipse.tar.gz -C /opt/</code>
+
+Agora por fim vamos instalar o Mysql
+
+Passo 1: Instalar
+
+<code>sudo apt-get install mysql-server </code>
+OBS: na instalação ele vai pedir uma senha que será o Root do banco
+
+Passo 2: Verificar se tudo correu bem
+
+<code>systemctl status mysql</code>
+
+Integrando Mysql com eclipse
+
+Passo 1: Baixe o Conector
+https://www.mysql.com/products/connector/
+
+Passo 2: Adicione o conector ao Java Build Path do projeto
 
 <div>
     <h2 align = "center"> Product BackLog: </h2>
@@ -152,7 +230,7 @@
 	
  &emsp;&emsp;}</h4>
 </div>
-
+<div>
 Adicionar na WIKI:
 	Reações das semanas 3, 4, 5
 	Product Backlog
@@ -179,8 +257,8 @@ Adicionar na WIKI:
 	BurnDown chart
 	Sail Boat
 
-		
-		
+</div>	
+<div>	
 TIME LINE:
 Criar um banco de dados com os campos( Matricula, Nome, Idade, Data de Nascimento, Escola, Serie, 
 
@@ -200,6 +278,8 @@ Gerar relatório em PDF
 	Inserir Last page footer
 	Inserir PNG
 Gerar relatorio em ODT, DOC, XLS
+</div>
+<div>
 
 
 ***
@@ -259,4 +339,6 @@ http://www.desenvolvimentoagil.com.br/scrum
 ### *Extras:
 Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
 
+
 ***
+</div>
