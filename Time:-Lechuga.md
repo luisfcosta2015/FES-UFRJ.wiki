@@ -215,7 +215,7 @@ Gerar relatorio em ODT, DOC, XLS
 ***
 ***
 
-Tutorial de Instalação
+<h3>Tutorial de Instalação</h3>
 
 A primeira ferramenta que vamos instalar será o Java 8.
 Passo 0: Antes de tudo vamos remover, caso tenha o Openjdk para evitar possíveis conflitos.
