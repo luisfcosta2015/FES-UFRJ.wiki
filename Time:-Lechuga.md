@@ -261,6 +261,13 @@ OBS: na instalação ele vai pedir uma senha que será o Root do banco
 Passo 2: Verificar se tudo correu bem
 systemctl status mysql
 
+Integrando Mysql com eclipse
+
+Passo 1: Baixe o Conector
+https://www.mysql.com/products/connector/
+
+Passo 2: Adicione o conector ao Java Build Path do projeto
+
 ***
 
 ### Sprint #0
