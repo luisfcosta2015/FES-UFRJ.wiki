@@ -127,33 +127,40 @@ Passo 3: Por fim instalar
 
 opcional
 Passo 4: Pode ser interessante configurar automaticamente as variáveis do java, fazemos isso com o seguinte comando
-sudo apt-get install oracle-java8-set-default
+
+<code>sudo apt-get install oracle-java8-set-default</code>
 
 Agora vamos instalar o eclipse que será a nossa IDE
 
 Passo 0: Caso já tenha alguma versão do eclipse instalada, remova ela com os seguinte comandos.
 
-rm -Rf /opt/eclipse/
 
-rm -Rf /usr/share/applications/eclipse.desktop
+<code>rm -Rf /opt/eclipse/</code>
+
+
+<code>rm -Rf /usr/share/applications/eclipse.desktop </code>
 
 Passo 1: verifique se seu sistema é 32 ou 64 bits com o comando
-uname -m
+
+<code>uname -m</code> 
 
 Passo 2: Vá no site e baixe a última versão, compatível com seu sistema e nomeie o arquivo com “eclipse.tar.gz”(sem as aspas).
 https://www.eclipse.org/downloads/
 
 Passo 3: Vamos descompactar o arquivo
-sudo tar -zxvf eclipse.tar.gz -C /opt/
+
+<code>sudo tar -zxvf eclipse.tar.gz -C /opt/</code>
 
 Agora por fim vamos instalar o Mysql
 
 Passo 1: Instalar
-sudo apt-get install mysql-server
+
+<code>sudo apt-get install mysql-server </code>
 OBS: na instalação ele vai pedir uma senha que será o Root do banco
 
 Passo 2: Verificar se tudo correu bem
-systemctl status mysql
+
+<code>systemctl status mysql</code>
 
 Integrando Mysql com eclipse
 
