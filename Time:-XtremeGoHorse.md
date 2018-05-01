@@ -116,6 +116,12 @@
     <td>-</td>
     <td><a href="https://trello.com/b/fjbU1GZT/scrum-board">Link</a></td>
   </tr>
+  <tr>
+	<td>Conectar java ao mysql</td>
+	<td>Link que ajuda a conectar oi java com mysql, para ajudar no desenvolvimento</td>
+	<td>-</td>
+	<td><a href="Como conectar ao BD: https://stackoverflow.com/questions/2839321/connect-java-to-a-mysql-database?noredirect=1&lq=1">Link</a></td>
+  </tr>
 </table>
 
 <h2>Lista de histórias</h2>
@@ -131,5 +137,37 @@
   <tr>
     <td>2</td>
     <td>As escolas cadastradas acompanham a entrega de alimentos e informam o que consomem.</td>
+  </tr>
+ </table>
+ 
+ <h2>Tutorial de instação</h2>
+<table style="width:100%">
+  <tr>
+    <th>Passo</th>
+    <th>Ação</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Instalar o GIT, Netbeans e o JDK na sua máquina</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>No seu terminal, numa pasta que você queira salvar o projeto, digite: git clone https://github.com/luisfcosta2015/FES-UFRJ</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Para mudar o branch para do XtremeGoHorse, use o seguinte comando: git fetch && git checkout -b origin/XtremeGoHorse</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Instale o mysql-workbench e configure o banco</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Antes de commitar, verifique seu branch com: git fetch && git pull origin origin/XtremeGoHorse</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Para enviar, use o comando: git pull -u origin origin/XtremeGoHorse</td>
   </tr>
  </table>
