@@ -140,7 +140,7 @@
   </tr>
   <tr>
     <td>3</td>
-    <td>As secretaria de educação cadastra o que pode ser comprado pelas escolas.</td>
+    <td>A secretaria de educação cadastra o que pode ser comprado pelas escolas.</td>
   </tr>
  </table>
  
