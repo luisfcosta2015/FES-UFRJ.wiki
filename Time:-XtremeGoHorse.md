@@ -138,6 +138,10 @@
     <td>2</td>
     <td>As escolas cadastradas acompanham a entrega de alimentos e informam o que consomem.</td>
   </tr>
+  <tr>
+    <td>3</td>
+    <td>As secretaria de educação cadastra o que pode ser comprado pelas escolas.</td>
+  </tr>
  </table>
  
  <h2>Tutorial de instação</h2>
