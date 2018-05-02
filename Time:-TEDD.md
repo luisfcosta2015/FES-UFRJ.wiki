@@ -45,7 +45,7 @@ Nosso objetivo principal é a busca pelo conhecimento nos métodos ágeis e sua 
 
 ### Mapa Mental
 
-Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualização e reunião das informações que temos no momento. 
+Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualização e reunião das informações que temos no momento. (Lucas)
 
 ![](https://i.imgur.com/5QPbdMn.png)
 
@@ -83,6 +83,8 @@ Basicamente o processo consiste em dois backlogs, o primeiro são as funcionalid
 
 Concluindo, enxergamos o Scrum como mais uma forma de aprimorar o processo de desenvolvimento de software, tornando os factíveis problemas grandes em problemas menores, o que além de facilitar o trabalho melhora as relações entre desenvolvedores, times e clientes. 
 
+-Daniel e Dennison. 
+
 <br>
 
 ###  Semana 2 - 02/04, 04/04
@@ -93,6 +95,8 @@ Nesta segunda semana, tivemos um conhecimento maior sobre a ferramenta Trello qu
 
 Além disso, foi feita uma motivação para atualizarmos constantemente a página Wiki do nosso repositório. Foi explicado como fazer essas atualizações junto com todos da turma.
 Por fim, tivemos a entrega do nosso Canvas. Nosso time teve destaque em Justification e tivemos a tarefa de com base no que foi explicado nas aulas, fazer alterações em campos onde o professor julgou que poderia melhorar, podendo consultar o canvas dos outros times, visto que o proposto não era uma competição, mas sim uma troca de conhecimentos para que todos possam aprimorar seus trabalhos.
+
+-Dennison.
 
 <br>
 
@@ -113,3 +117,19 @@ Já na segunda aula tivemos a oportunidade de configurar as workstations, conhec
 
 ﻿Essa semana houve uma reunião completamente diferente, junto à Sandra veio Poliane, também da equipe de desenvolvimento da prefeitura de Caxias, junto delas encaramos o problema mais a fundo. Vimos a aplicação de produção e as dificuldades entre a aplicação, o banco e o gerador de relatórios iReport. Como o o controle e contato com o banco traz várias complicações para a equipe de desenvolvimento, e também como os relatórios se relacionam com o iReport e o sistema do iEducar.<br>
 Na segunda aula houve uma discussão sobre que rumo pegar em questão de que problemas atacar, e depois da discussão sobre dever ou não atacar o problema dos relatórios, nossa equipe chegou à conclusão de que o melhor caminho a ser tomado será resolver o problema das merendas.
+
+-Elvis.
+
+### Semana 4 - Sobre a Sprint #0 
+
+Sprint #0
+
+Por mais que para a maioria dos grupos a questão do projeto já estivesse definido, isso ainda era considerado um 'embate' interno dentro da nossa equipe. A questão de estar desenvolvendo algo similar ao que já existe e já é bom (iReport), na forma de 'curativo' para problemas de desenvolvimento do i-Educar (que está sendo reescrito e não pode ser modificado) foi um tanto quanto desistimulante. Levantamos também a questão de viabilidade, visto que o prazo é curto e o nível de construção desse projeto é relevante; também questionamos se o plugin seria externo ao iReport ou se seria uma modificação no próprio código fonte do programa a fim de modelá-lo à maneira que precisávamos na situação. Em resumo, não havia ânimo e boas ideias para desenvolver esse componente para o i-Educar e a discussão que foi levantada em aula, aliada à possibilidade de um novo projeto, foi agradável e ajudou a compreender a partir dalí como seria a forma correta de se trabalhar em Scrum.
+
+Mais sobre a discussão acalorada que tivemos na aula, os times avaliaram em conjunto qual era a viabilidade e os pontos que cada um consideravam relevantes para sustentar suas respectivas opiniões, que variaram desde a complexidade que seria desenvolver esse tipo de projeto desde um simples "é possível". Os Scrum Masters tiveram uma breve fala pra representar o time e explicar o que cada um estava achando do projeto, foi muito falado sobre a péssima modelagem e os erros presentes no banco de dados, levantando a questão de que isso também pode ser um dos motivos das dificuldades que são enfrentadas no processo de geração de relatórios personalizados. Um dos times apresentou um projeto em estágio avançado em relação aos outros, já mostrando qual seria a ideia que tiveram para interface e um breve levantamento de informações que fizeram com uma olhada no banco. 
+
+Aos grupos que estavam desmotivados com o plugin para os relatórios do i-Educar, o professor propôs  que se dispusessem a desenvolver um projeto voltado ao gerenciamento da merenda escolar no município de Caxias. Explicando a situação: atualmente o gerenciamento da quantidade de refeições diárias, do tipo de alimento consumido e todas as informações adicionais são gerenciadas por uma planilha online (Google Docs). Embora isso seja uma solução que permite um gerenciamento das informações, deve-se concordar que não é feito da melhor maneira. Não há um sistema decente de permissões, não é interessante entregar uma planilha a uma grande quantidade de pessoas para que gerenciem juntas, assim como também não é prático que poucas pessoas tenham acesso a essas planilhas e as escolas enviem separadamente a quantidade de alimento consumido, pois coloca na mão do 'gerente' a responsabilidade de computar as informações de todas as escolas. Nosso plano de projeto é desenvolver um ambiente integrado que irá permitir que todas as escolas tenham autonomia para inserir suas próprias informações no banco de dados, entretanto não podem visualizar e nem alterar informações referentes a outras escolas. Os responsáveis da prefeitura por visualizar essas informações e gerenciar a 'lista de compras' terão todas as informações reunidas de forma clara e detalhada, podendo consultar informações das escolas individualmente tanto quanto as informações gerais. Também estamos planejando permitir ao software um bom detalhamento de dados, permitindo levantar informações e gráficos acerca da quantidade de alimento consumida mensalmente, qual é a média de demanda, média de alunos se alimentando diariamente, semanalmente, mensalmente e quem sabe anualmente.
+
+Em tese, a mudança de projeto nos permitiu enxergar de forma mais clara o que queremos e iremos fazer, tanto quanto nos motivou a pensar nas variadas formas de construir isso utilizando a metodologia ágil. Acreditamos que a partir daqui já temos a motivação necessária para iniciar o desenvolvimento rumo a Sprint #1. 
+
+-Daniel.
