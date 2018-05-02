@@ -116,7 +116,13 @@
      <td> Definição de Pronto </td>
      <td> O que nosso grupo decidiu que vai ser de fato pronto entregue e pronto </td>
      <td> 02/05 </td>
-     <td><a href=""> Link </a></td>
+     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-defini%C3%A7%C3%A3o-de-pronto-"> Link </a></td>
+  </tr>
+  <tr> 
+    <td> Reação 7 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 02/05 </td>
+    <td> 09/05 </td>
+    <td><a href=""></td>
   </tr>
 </table> 
 <br>
