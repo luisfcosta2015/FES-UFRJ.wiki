@@ -122,7 +122,7 @@
     <td> Reação 7 </td>
     <td> Parágrafo em relação ao que aconteceu na aula de 02/05 </td>
     <td> 09/05 </td>
-    <td><a href=""></td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-rea%C3%A7%C3%A3o-da-semana-3004---0205-">Link</td>
   </tr>
 </table> 
 <br>
