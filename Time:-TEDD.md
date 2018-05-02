@@ -13,7 +13,21 @@ Formado por alunos da turma de Fundamentos de Engenharia de Software da Universi
 
 Fomos colocados diante de um cenário real que consiste basicamente em um problema constante à empresa que realiza a administração do software no momento: Os clientes precisam na maioria das vezes realizar alguma alteração nos relatórios que são gerados pelo programa, entretando pela forma que o mesmo foi desenvolvido essa alteração é muito "trabalhosa" e, por não fornecer a opção de customização para o próprio cliente, a empresa está sempre recebendo pedidos para customização individual. 
 
-Nosso objetivo principal é a busca pelo conhecimento nos métodos ágeis e sua aplicação para desenvolver um componente externo (um Plugin ou API) que permitirá ao cliente customizar os relatórios de acordo com suas necessidades. Todo o desenvolvimento será feito em Java com o auxílio da ferramenta Trello (personalizado para funcionar como Canvas para a equipe). Todo o processo de desenvolvimento estará documentado nesta Wiki, tais como os códigos e ideias que venham a surgir.
+Nosso objetivo principal é a busca pelo conhecimento nos métodos ágeis e sua aplicação para desenvolver um componente externo (um Plugin ou API) que permitirá ao cliente customizar os relatórios de acordo com suas necessidades. Todo o desenvolvimento será feito em Java com o auxílio da ferramenta Trello (personalizado para funcionar como Canvas para a equipe). Todo o processo de desenvolvimento estará documentado nesta Wiki, tais como os códigos e ideias que venham a surgir. 
+
+-Daniel
+
+*** 
+
+### Sobre o Projeto Merendinha:
+
+Supondo que você não leu acerca do projeto inicial (texto acima), o TEDD é um time formado por alunos da turma de Fundamentos de Engenharia de Software da Universidade Federal do Rio de Janeiro (UFRJ). Nosso objetivo é estudar a metodologia ágil e aplicá-la de forma concreta em um projeto real, dando segurança a cada um dos alunos para que, futuramente, sejamos capazes de confiar e aplicar essa metodologia de desenvolvimento. Tínhamos como projeto inicial o desenvolvimento de um plugin complementar ao i-Educar, para permitir ao usuário leigo a possibilidade de personalizar relatórios de acordo com suas necessidades.
+
+Por diversos problemas encontrados na ideia e planejamento do projeto anterior, o time preferiu por mudar de ramo, partindo para área de merenda escolar, seguindo a solução proposta pelo professor. O Projeto Merendinha (nome escolhido pelo time) consiste em um ambiente que fornece às escolas um ambiente prático para adicionar informações sobre o sistema de alimentação - quantidade de refeições consumidas diariamente, total de alunos presentes, alimentos que são mais consumidos - e, simultaneamente, fornece à prefeitura um ambiente integrado que reune as informações fornecidas por cada escola e permite uma visualização clara sobre o que é consumido, o quanto é consumido e quando será necessário repor o estoque! 
+
+Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual forma de gerenciamento, que se utiliza de uma planilha online compartilhada para realizar o levantamento de informações sobre as escolas e sobre os alimentos necessários. Esperamos em breve poder melhorar essa descrição, tanto quanto queremos melhorar a forma como que se organiza a Prefeitura de Caxias para realizar a compra mensal de alimentos.
+
+-Daniel
 
 ### Membros do Time
 
