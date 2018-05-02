@@ -55,9 +55,9 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :zap: Sprint **#0**
 - [x] :memo: [Resenha - Semana 4](#semana-4---1604-1804)
 - [x] :zap: Sprint **#1**: apresentação das histórias
-- [x] :memo: [Resenha - Semana 5 -- Sprint #1](#semana-5---2304-2504)
+- [x] :memo: [Resenha - Semana 5](#semana-5---2304-2504)
 - [ ] :zap: Sprint **#2**: apresentação de modelos de interfaces e primeiros entregáveis
-- [x] :memo: [Resenha - Semana 6 -- Sprint #2](#semana-6---0205)
+- [x] :memo: [Resenha - Semana 6](#semana-6---0205)
 - [ ] :zap: Sprint **#3**: 
 
 ***
