@@ -120,6 +120,8 @@ Na segunda aula houve uma discussão sobre que rumo pegar em questão de que pro
 
 -Elvis.
 
+***
+
 ### Semana 4 - Sobre a Sprint #0 
 
 Sprint #0
