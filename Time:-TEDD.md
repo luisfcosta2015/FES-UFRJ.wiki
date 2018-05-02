@@ -52,13 +52,14 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :zap: Preparação da Sprint #0
 - [x] :memo: [Resenha - Semana 3](#semana-3---0904-1104) 
 - [x] :rocket: Kanban
-- [x] :zap: Sprint #0
+- [x] :zap: Sprint **#0**
 - [x] :memo: [Resenha - Semana 4](#semana-4---1604-1804)
-- [x] :zap: Sprint #1 e apresentação das histórias
+- [x] :zap: Sprint **#1**: apresentação das histórias
 - [x] :memo: [Resenha - Semana 5 -- Sprint #1](#semana-5---2304-2504)
-- [x] :zap: Sprint #2
+- [ ] :zap: Sprint **#2**: apresentação de modelos de interfaces e primeiros entregáveis
 - [x] :memo: [Resenha - Semana 6 -- Sprint #2](#semana-6---0205)
-- 
+- [ ] :zap: Sprint **#3**: 
+
 ***
 
 ### Mapa Mental
