@@ -76,7 +76,7 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
   </tr>
   <tr>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#sprints>Sprints</a></td>
-    <td>Detalhamento das entregas feitas em cada sprint</td>
+    <td>Detalhamento das entregas feitas em cada sprint, e burndown charts</td>
   </tr>
   <tr>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#relat%C3%B3rios-produzidos-em-ordem-de-entrega">Relatórios produzidos</a></td>
