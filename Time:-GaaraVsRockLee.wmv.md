@@ -74,15 +74,15 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#defini%C3%A7%C3%A3o-de-pronto">Definição de Conclusão</a></td>
     <td>Um breve adendo sobre os critérios de conclusão do projeto.</td>
   </tr>
-  
+  <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#sprints>Sprints</a></td>
+    <td>Detalhamento das entregas feitas em cada sprint e burndown charts</td>
+  </tr>
   <tr>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#relat%C3%B3rios-produzidos-em-ordem-de-entrega">Relatórios produzidos</a></td>
     <td>Entregas de impressões, reações e resumos dos conteúdos dados em aula em forma de relatório, em ordem de entrega.</td>
   </tr>
-<tr>
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#sprints>Sprints</a></td>
-    <td>Detalhamento das entregas feitas em cada sprint e burndown charts</td>
-  </tr>
+
 
 </table> 
 <br>
