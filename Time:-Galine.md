@@ -112,6 +112,12 @@
     <td> 30/04 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-rea%C3%A7%C3%A3o-da-semana-2204---2504-">Link</a></td>
   </tr>
+  <tr>
+     <td> Definição de Pronto </td>
+     <td> O que nosso grupo decidiu que vai ser de fato pronto entregue e pronto </td>
+     <td> 02/05 </td>
+     <td><a href=""> Link </a></td>
+  </tr>
 </table> 
 <br>
 <br>
@@ -131,6 +137,11 @@
 <p align="justify">Dado que a equipe optou por continuar com o trabalho de Relatório Customizável traçamos como o nosso caminho, nossos objetivos, o seguinte: um software com uma interface amigável que possibilite diferentes templates de relatório para o usuário, e com essa escolha feita a  aplicação fará diferentes perguntas ao usuário para customizá-lo, ao final queremos que o relatório seja gerado em extensão de odt para então, se o usuário desejar, exportar para a pdf. As perguntas mencionadas acima seriam, por exemplo, “deseja a foto de qual lado?”, ou “nome para assinatura”, “qual a turma”, “nome do aluno” e assim por diante. </p>
 <p align="justify">O foco do grupo, por conta do pouco tempo, será produzir um MVP, sem a preocupação de conexão com o banco, que terá pelo menos um relatório completamente funcional e operando. Tal relatório iremos escolher a partir das necessidades da Prefeitura de Caxias. </p>
 <p align="justify">Com isso, ao final, pretendemos ter um produto que gere mais ou menos dois relatórios  que não dependerá do o iEducar ou do iReports. E assim, se tivermos tempo hábil, nós tentaremos fazer a conexão com banco a fim de refinar o projeto.</p>
+
+<h1> Definição de Pronto </h1>
+<p align="justify">
+Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista “Done” no quadro do Trello da equipe. Em questões do ciclo de desenvolvimento, isso significa que um ou mais membros executaram tal tarefa e essa foi trazida a equipe durante a revisão da Sprint na quarta-feira e discutida juntamente ao professor orientador se ela está de acordo com o planejado para o projeto. Caso a tarefa seja relacionada a programação, ela primeiro será colocada na lista “Testing”, período no qual ela deverá passar por todos os testes definidos de acordo com a funcionalidade proposta.
+</p>
 
 <h1> Sail Boat Galine </h1>
 <div align="center">
@@ -208,12 +219,27 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <p align="justify"> Complementar para quem costuma usar eclipse:</p>
 <p align="justify"> http://code.makery.ch/library/javafx-8-tutorial/pt/part1/</p>
 
-<p align
 <br>
 <h1> Parágrafos</h1>
 
+<h2> Reação da semana 30/04 - 02/05 </h2>
+
 <h2> Reação da semana 22/04 - 25/04 </h2>
-<p align="justify"></p>
+<p align="justify">
+No dia 25/04, quarta-feira, aproveitamos para fazer a revisão e retrospectiva da Sprint 1. Os integrantes revisaram o que foi feito, passando do campo “done” para entregue (definição de pronto). A Sprint 1 consistia em tarefas sobre compreensão de tópicos obscuros para o time (como JavaFX e o espelho do banco), prototipação e reação da semana anterior, porém na aula percebemos que algumas dessas tarefas não puderam ser realizadas, ficando como atraso para a sprint 2 (no trello da equipe é possível ver se a atividade está atrasada caso ela esteja com uma etiqueta vermelha).
+</p>
+<p align="justify">
+Com isso, para a sprint 2 ficamos de atraso com:
+<ul> Burndown da sprint 1 </ul>
+<ul> Fazer a interface da tela home. </ul>
+<ul> Definir o número de páginas. </ul>
+<ul> Compreender o espelho do banco. </ul> 
+<ul> Compreender o Dynamic Reports, uma bibilioteca para geração de relatório. </ul>
+</p>
+<p align="justify">
+Além disso para Sprint 2 colocamos para fazer a definição de pronto, a reação da semana e o gráfico de burn down da sprint 2.
+</p>
+
 
 <h2> Reação da semana 16/04 - 18/04 </h2>
 <p align="justify">Nesta semana do dia 16/04 ao dia 18/04 tivemos um maior contato com a prática de metodologias ágeis, o SCRUM. Na segunda-feira, dia 16, fizemos uma reflexão tendo em vista a <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-sail-boat-galine-">imagem do barco</a>, identificando nossos riscos, ajudas que podemos ter, atrasos e objetivos. Com isso, mais os nossos requisitos montamos a nossa sprint#0 e o backlog. Com a sprint#0 definimos o tempo diário que dedicaremos ao projeto, definimos funções para cada integrante, como quem cuida da wiki, por exemplo e, por fim, delimitamos as nossas ferramentas: IntelliJ para o ambiente de desenvolvimento, Google Sheets para a confecção de Burn Down charts, Discord para reunião e o Telegram para a nossa Daily Review, que consiste em um bot que manda mensagem diariamente em um horário fixo para nós verificarmos o que foi feito. Já na quarta-feira, a aula começou com o Professor Luis nos mostrando um video de como fazer o <a href="https://www.youtube.com/watch?v=_Dt_o7MKImQ">Burn Down chart</a> e, assim, demos prosseguimento com o prática de metodologias ágeis refinando o Backlog e colocando-o no <a href="https://trello.com/b/bZQvi5mq/plugin-ieducar">Trello</a> e definimos e criamos nossas <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-hist%C3%B3rias-">histórias de usuário</a>. No fim da aula definimos as nossa primeira Sprint, que também pode ser acompanhada pelo Trello, a fim de começar o desenvolvimento. Com isso a sprint tem atividades dedicadas a compreensão de assuntos ainda meio obscuros, prototipação de tela e produção de conteúdo, com o prazo de até 25/04.</p>
