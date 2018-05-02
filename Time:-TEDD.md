@@ -43,18 +43,22 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 
 ### Lista de Tarefas
 - [x] :busts_in_silhouette: Formação dos Times  
-- [x] :memo: [Resenha - Semana 1](#resenha---semana-1): Os métodos ágeis e o Scrum 
+- [x] :memo: [Resenha - Semana 1](#semana-1---2603-2803): Os métodos ágeis e o Scrum 
 - [x] :rocket: [Project Model Canvas](#project-model-canvas---primeiro-modelo-desatualizado): Primeira demarcação de objetivos e ideias por parte da equipe 
 - [x] :question: Criação de uma Wiki própria para o Time  
-- [x] :memo: [Resenha - Semana 2](#resenha---semana-2): A ferramenta Trello e a entrega do Canvas   
+- [x] :memo: [Resenha - Semana 2](#semana-2---0204-0404): A ferramenta Trello e a entrega do Canvas   
 - [ ] :vertical_traffic_light: Etapas de Desenvolvimento
 - [x] :thought_balloon: [Mapa Mental](#mapa-mental)
-- [ ] :zap: Preparação da Sprint #0
-- [ ] :memo: [Resenha - Semana 3](#resenha---semana-3): 
-- [ ] :zap: Sprint #1 e apresentação das histórias
-- [ ] :rocket: Kanban
-- [ ] :memo: [Resenha - Semana 4](#resenha---semana-4):
-
+- [x] :zap: Preparação da Sprint #0
+- [x] :memo: [Resenha - Semana 3](#semana-3---0904-1104) 
+- [x] :rocket: Kanban
+- [x] :zap: Sprint #0
+- [x] :memo: [Resenha - Semana 4](#semana-4---1604-1804)
+- [x] :zap: Sprint #1 e apresentação das histórias
+- [x] :memo: [Resenha - Semana 5 -- Sprint #1](#semana-5---2304-2504)
+- [x] :zap: Sprint #2
+- [x] :memo: [Resenha - Semana 6 -- Sprint #2](#semana-6---0205)
+- 
 ***
 
 ### Mapa Mental
@@ -144,8 +148,30 @@ Por mais que para a maioria dos grupos a questão do projeto já estivesse defin
 
 Mais sobre a discussão acalorada que tivemos na aula, os times avaliaram em conjunto qual era a viabilidade e os pontos que cada um consideravam relevantes para sustentar suas respectivas opiniões, que variaram desde a complexidade que seria desenvolver esse tipo de projeto desde um simples "é possível". Os Scrum Masters tiveram uma breve fala pra representar o time e explicar o que cada um estava achando do projeto, foi muito falado sobre a péssima modelagem e os erros presentes no banco de dados, levantando a questão de que isso também pode ser um dos motivos das dificuldades que são enfrentadas no processo de geração de relatórios personalizados. Um dos times apresentou um projeto em estágio avançado em relação aos outros, já mostrando qual seria a ideia que tiveram para interface e um breve levantamento de informações que fizeram com uma olhada no banco. 
 
-Aos grupos que estavam desmotivados com o plugin para os relatórios do i-Educar, o professor propôs  que se dispusessem a desenvolver um projeto voltado ao gerenciamento da merenda escolar no município de Caxias. Explicando a situação: atualmente o gerenciamento da quantidade de refeições diárias, do tipo de alimento consumido e todas as informações adicionais são gerenciadas por uma planilha online (Google Docs). Embora isso seja uma solução que permite um gerenciamento das informações, deve-se concordar que não é feito da melhor maneira. Não há um sistema decente de permissões, não é interessante entregar uma planilha a uma grande quantidade de pessoas para que gerenciem juntas, assim como também não é prático que poucas pessoas tenham acesso a essas planilhas e as escolas enviem separadamente a quantidade de alimento consumido, pois coloca na mão do 'gerente' a responsabilidade de computar as informações de todas as escolas. Nosso plano de projeto é desenvolver um ambiente integrado que irá permitir que todas as escolas tenham autonomia para inserir suas próprias informações no banco de dados, entretanto não podem visualizar e nem alterar informações referentes a outras escolas. Os responsáveis da prefeitura por visualizar essas informações e gerenciar a 'lista de compras' terão todas as informações reunidas de forma clara e detalhada, podendo consultar informações das escolas individualmente tanto quanto as informações gerais. Também estamos planejando permitir ao software um bom detalhamento de dados, permitindo levantar informações e gráficos acerca da quantidade de alimento consumida mensalmente, qual é a média de demanda, média de alunos se alimentando diariamente, semanalmente, mensalmente e quem sabe anualmente.
+Aos grupos que estavam desmotivados com o plugin para os relatórios do i-Educar, o professor propôs  que se dispusessem a desenvolver um projeto voltado ao gerenciamento da merenda escolar no município de Caxias. Explicando a situação: atualmente o gerenciamento da quantidade de refeições diárias, do tipo de alimento consumido e todas as informações adicionais são gerenciadas por uma planilha online (Google Docs). Embora isso seja uma solução que permite um gerenciamento das informações, deve-se concordar que não é feito da melhor maneira. Não há um sistema decente de permissões, não é interessante entregar uma planilha a uma grande quantidade de pessoas para que gerenciem juntas, assim como também não é prático que poucas pessoas tenham acesso a essas planilhas e as escolas enviem separadamente a quantidade de alimento consumido, pois coloca na mão do 'gerente' a responsabilidade de computar as informações de todas as escolas. Nosso plano de projeto é desenvolver um ambiente integrado que irá permitir que todas as escolas tenham autonomia para inserir suas próprias informações no banco de dados, entretanto não podem visualizar e nem alterar informações referentes a outras escolas. Os responsáveis da prefeitura por visualizar essas informações e gerenciar a 'lista de compras' terão todas as informações reunidas de forma clara e detalhada, podendo consultar informações das escolas individualmente tanto quanto as informações gerais. Também estamos planejando permitir ao software um bom detalhamento de dados, permitindo levantar informações e gráficos acerca da quantidade de alimento consumida mensalmente, qual é a média de demanda, média de alunos se alimentando diariamente, semanalmente, mensalmente e quem sabe anualmente. Escrevemos com base nisso todas as nossas histórias.
 
 Em tese, a mudança de projeto nos permitiu enxergar de forma mais clara o que queremos e iremos fazer, tanto quanto nos motivou a pensar nas variadas formas de construir isso utilizando a metodologia ágil. Acreditamos que a partir daqui já temos a motivação necessária para iniciar o desenvolvimento rumo a Sprint #1. 
+
+-Daniel.
+
+***
+
+### Semana 5 - 23/04, 25/04
+
+> **Âncora**: "Os objetos que estão ao nosso redor têm uma finalidade utilitária. Entretanto, certos objetos incorporam outra perspectiva, seu significado simbólico. Assim, a âncora é muito mais do que uma simples peça de metal destinada a fixar uma embarcação no fundo do mar. Deve-se destacar que um barco sem âncora flui de maneira inevitável e esta circunstância é tão evidente que a âncora serve como metáfora para expressar qualquer tipo de ideia."
+
+Nosso time não é um barco sem âncora, na verdade ele possui uma âncora bastante pesada. Embora tenhamos conseguido escrever as histórias que guiariam o nosso projeto, nada além disso foi feito. O fato de ter um rumo a seguir, não significa que o mesmo será seguido e muito menos que todos os ventos que virão serão favoráveis. 
+
+Nessa primeira semana enfrentamos um obstáculo conhecido como falta de comprometimento, que gerou desconforto e, consequentimente, improdutividade. A partir do bom senso e das conversas que tivemos, esperamos que esse não seja um problema que ocorra novamente. Foi sugerido por um dos membros do time a utilização da Framework Spring e iremos analisar a possibilidade para a Sprint #2. Nada foi entregue. 
+
+-Daniel.
+
+***
+
+### Semana 6 - 02/05
+
+Novamente, nossa âncora permanece fincada ao solo dos problemas. Embora tenha tido um breve momento em que navegamos, dessa vez a falta de comprometimento não foi o maior dos nossos desafios internos; esbarramos numa semana de provas complicadas, em que todos os membros do grupo possuem exames para fazer na quarta e quinta feira, que impossibilitou com que focássemos no nosso projeto. 
+
+Embora tenhamos *commitado* a base do nosso projeto em Spring, não desenvolvemos nenhuma interface e nenhuma linha de código próprio, conjunto a isso não trouxemos nada que pode ser considerado entregável para a aula. Aqui, hoje, utilizamos o tempo para tentar tirar um pouco do atraso passado, acrescentando alguns textos que estavam pendentes e montando nosso *Sailboat*. Nosso planejamento para a Sprint #3 é conseguir alcançar os grupos mais adiantados e tentar, no mínimo, compensar de alguma forma todo o nosso atraso nos *Deliverables*, concluindo algumas de nossas histórias e subindo nosso banco de dados.
 
 -Daniel.
