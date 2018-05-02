@@ -346,6 +346,7 @@ Para olhar a documentação detalhada da SPRINT#0 do time DEVils <a href="https:
    <br>
 
   <h1>Reação 6</h1>
+Nesta semana, só tivemos aula na quarta onde houve uma "reunião" com o professor e a Poliana tendo como objetivo tirar nossas duvidas a respeito do andamento do projeto. No nosso caso as dúvidas foram em relação ao banco de dados que havíamos esboçado. Revisamos e corrigimos vários parâmetros que faltavam adicionar para traçar o bd. Discutimos com a Poli também sobre o fluxo de telas do nosso sistema e apresentamos um protótipo, que a princípio foi validado por ela. Feito isso, nos concentramos em definir o backlog da próxima sprint(2) e traçar novas metas e prazos, atribuindo pontuações a cada tarefa com o método de planning poker.
   <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-DEVils#tarefas-desenvolvidas-pelo-grupo">Back</a>
    <br> 
    <hr>
