@@ -104,6 +104,10 @@
 			<td>Relatório 5:  Sprint 0 e Sprint 1 </td>
 			<td><a href="https://www.canva.com/design/DAC2PA1_lsQ/ID7XiAZ2lCC8CyBsQh5hxg/view?utm_content=DAC2PA1_lsQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
+                 <tr>
+			<td>Relatório 6:  Sprint 2 </td>
+			<td><a href="https://www.canva.com/design/DAC2obcyiZY/Om-qZGhlu_---g7TCrMwfQ/view?utm_content=DAC2obcyiZY&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+		</tr>
 	</table>
 
 
