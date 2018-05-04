@@ -18,7 +18,7 @@
  	</tr>
      </table>
 </div>
-<a href="product"> Product Backlog </a>
+
 <div>
    <h1 align = "center"> A Equipe </h1>
        <img src = "https://i.imgur.com/BXxmD03.png"/><br>
@@ -47,7 +47,7 @@
 
 <div>
 	<h1 align="center">Contents</h1>
-	<table>
+	<table id ="contets">
 		<tr>
 			<th>Informação</th>
 			<th>Link</th>
@@ -67,7 +67,17 @@
 		<tr>
 			<td>Nosso código fonte</td>
 			<td><a href="https://github.com/xiaoyongkong/Estudos/tree/master/UFRJ/FES">Link</a></td>
+               </tr>
+		<tr>
+			<td>Nosso Sailboat</td>
+			<td><a href="#sailboat">Go</a></td>
+               </tr>
+               <tr>
+			<td>Tutorial de Instalação</td>
+			<td><a href="#tutorial">Go</a></td>
+               </tr>
         </table>
+<div id="sailboat">
         <h2>Sailboat</h2>
         <img src="https://imgur.com/rSMcQIl.png"/>
         <h3>Ventos (Ajuda)</h3>
@@ -78,6 +88,8 @@
         <p>Uma sprint mal planejada pode se tornar um empecilho. As provas de outras disciplinas devem ser levadas em conta na hora de planejar sua sprint backlog por exemplo. O desinteresse por parte de membros do grupo também é um problema que pode afetar todo o projeto.</p>
         <h3>Goal (Ilha)</h3>
         <p>É o objetivo final da nossa aventura. Queremos entregar um plugin para emissão de relatórios que consiga conversar com o software i-Educar</p>
+</div>
+<a href="#contents">Back</a>
 	<h2>Relatórios</h2>
 	<table>
 		<tr>
@@ -110,9 +122,9 @@
 		</tr>
 	</table>
 
-
+<a href="#contents">Back</a>
 </div>
-***
+<div id="tutorial">
 
 <h3>Tutorial de Instalação</h3>
 
@@ -175,8 +187,10 @@ Integrando Mysql com eclipse
 Passo 1: Baixe o Conector
 https://www.mysql.com/products/connector/
 
-Passo 2: Adicione o conector ao Java Build Path do projeto
-<a name ="product"></a>
+Passo 2: Adicione o conector ao Java Build Path do projeto <br>
+<a href="#contents">Back</a>
+</div>
+
 <div>
     <h2 align = "center"> Product BackLog: </h2>
     <h3>Product Backlog</h3>
@@ -208,60 +222,40 @@ Passo 2: Adicione o conector ao Java Build Path do projeto
      
 </div>
 <div>
-    <h3>Relatório()</h3>
-        <h4>&emsp;&emsp; Integra com nosso banco simplificado()<em>[I-relatorios 1.0]</em> {<br>    
-        &emsp;&emsp;&emsp;&emsp; Função que conversa com o nosso banco Integra ao I-educar() [I-relatorios 2.0]<br>
-        &emsp;&emsp;&emsp;&emsp; Função que conversa com o I-educar() [I-relatorios 1.0]<br>
-        &emsp;&emsp;&emsp;&emsp; Conecta ao banco(){<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Autentica usuário(); [I-relatorios 2.1]<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Seleciona campos da query(); [I-relatorios 1.0]<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gerar query(); [I-relatorios 1.0]<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Executa query(); [I-relatorios 1.0]<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera relatório(){<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera Tabela();[I-relatorios 1.0] - criar uma função que gera tabela com os campos do banco<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera Grafico(); - (Drag & Drop) [I-relatorios 2.0]- criar função que gera gráficos com os dados do banco<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera Caixa Texto(); - (Drag & Drop) [I-relatorios 2.0]
-		- criar função que permite abrir nova caixa de texto no relatório<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Add Header(); - (Drag & Drop)[I-relatorios 1.0]<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Add Footer(); - (Drag & Drop)[I-relatorios 1.0]<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Add First Page Header(); - (Drag & Drop)[I-relatorios 2.0]<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &emsp;&emsp; Add Last Page Footer(); - (Drag & Drop)[I-relatorios 2.0]<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera PDF();[I-relatorios 1.0]<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Gera ODT/DOC/XLS ();[I-relatorios 2.0]<br>
-	&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;}<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Encerra Conexão();[I-relatorios 1.0] <br>
-        &emsp;&emsp; &emsp;&emsp;}<br>
-	
- &emsp;&emsp;}</h4>
+
+<h4>Relatório( )</h4>
+{<br>
+&emsp;&emsp; Integra com nosso banco simplificado( ); [I-relatorios 1.0]
+&emsp;&emsp; - funcão que conversa com o nosso banco
+<br>
+&emsp;&emsp; Integra ao I-educar( ); [I-relatorios 2.0] 
+&emsp;&emsp; - função que conversa com o I-educar<br>
+&emsp;&emsp; Conecta ao banco( ){<br>
+&emsp;&emsp; &emsp;&emsp; Autentica usuário( ); [I-relatorios 2.1]<br>
+&emsp;&emsp; &emsp;&emsp; Seleciona campos da query( ); [I-relatorios 1.0]<br>
+&emsp;&emsp; &emsp;&emsp; Gerar query( ); [I-relatorios 1.0]<br>
+&emsp;&emsp; &emsp;&emsp; Executa query( ); [I-relatorios 1.0]<br>
+&emsp;&emsp; &emsp;&emsp; Gera relatório( ){<br>
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; Gera Tabela( ); [I-relatorios 1.0]
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; - criar uma função que gera tabela com os campos do banco<br>
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; Gera Grafico( ); - (Drag & Drop) [I-relatorios 2.0]
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; - criar função que gera gráficos com os dados do banco<br>
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; Gera Caixa Texto( ); - (Drag & Drop) [I-relatorios 2.0]
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; - criar função que permite abrir nova caixa de texto no relatório<br>
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; Add Header( ); - (Drag & Drop)	[I-relatorios 1.0]<br>
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; Add Footer( ); - (Drag & Drop) [I-relatorios 1.0]<br>
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; Add First Page Header( ); - (Drag & Drop) [I-relatorios 2.0]<br>
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; Add Last Page Footer( ); - (Drag & Drop) [I-relatorios 2.0]<br>
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; Gera PDF( ); [I-relatorios 1.0]<br>
+&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; Gera ODT/DOC/XLS ( ); [I-relatorios 2.0]<br>
+&emsp;&emsp; &emsp;&emsp; }<br>
+&emsp;&emsp; &emsp;&emsp; Encerra conexão( ); [I-relatorios 1.0]<br>
+&emsp;&emsp; }<br>
+}<br>
+
+<a href="#contents">Back</a>
 </div>
-<div>
-Adicionar na WIKI:
-	Reações das semanas 3, 4, 5
-	Product Backlog
-	Sprint #0 Backlog
-	Sprint #0 Review
 
-	Sprint #1 Backlog
-	Sprint #1 Review
-
-	Sprint #2 Backlog
-	Sprint #2 Review
-
-	Sprint #3 Backlog
-	Sprint #3 Review
-
-	Sprint #4 Backlog
-	Sprint #4 Review
-
-	Sprint #5 Backlog
-	Sprint #5 Review
-
-	Protótipo da tela.
-	Modelo relaional do banco.
-	BurnDown chart
-	Sail Boat
-
-</div>	
 <div>	
 TIME LINE:
 Criar um banco de dados com os campos( Matricula, Nome, Idade, Data de Nascimento, Escola, Serie, 
