@@ -73,12 +73,28 @@
 			<td><a href="#sailboat">Go</a></td>
                </tr>
                <tr>
+			<td>Relatórios</td>
+			<td><a href="#rel">Go</a></td>
+               </tr>
+               <tr>
 			<td>Tutorial de Instalação</td>
 			<td><a href="#tutorial">Go</a></td>
                </tr>
+               <tr>
+			<td>Product Backlog</td>
+			<td><a href="#product">Go</a></td>
+               </tr>
+               <tr>
+			<td>Sprints</td>
+			<td><a href="#sprint">Go</a></td>
+               </tr>
+               <tr>
+			<td>Extras</td>
+			<td><a href="#extra">Go</a></td>
+               </tr>
         </table>
-<div id="sailboat">
-        <h2>Sailboat</h2>
+<div>
+        <h2 id="sailboat">Sailboat</h2>
         <img src="https://imgur.com/rSMcQIl.png"/>
         <h3>Ventos (Ajuda)</h3>
         <p>Ajuda externa ao time durante o processo. Nossos Product Owners estão dispostos a ajudar com o que for preciso como requisitos do programa, ajuda com dificuldades encontradas no caminho entre outras coisas.</p>
@@ -90,7 +106,7 @@
         <p>É o objetivo final da nossa aventura. Queremos entregar um plugin para emissão de relatórios que consiga conversar com o software i-Educar</p>
 </div>
 <a href="#contents">Back</a>
-	<h2>Relatórios</h2>
+	<h2 id="rel">Relatórios</h2>
 	<table>
 		<tr>
 			<th>Tarefa</th>
@@ -124,9 +140,9 @@
 
 <a href="#contents">Back</a>
 </div>
-<div id="tutorial">
+<div>
 
-<h3>Tutorial de Instalação</h3>
+<h3 id="tutorial">Tutorial de Instalação</h3>
 
 A primeira ferramenta que vamos instalar será o Java 8.
 Passo 0: Antes de tudo vamos remover, caso tenha o Openjdk para evitar possíveis conflitos.
@@ -192,7 +208,7 @@ Passo 2: Adicione o conector ao Java Build Path do projeto <br>
 </div>
 
 <div>
-    <h2 align = "center"> Product BackLog: </h2>
+    <h2 align = "center", id ="product"> Product BackLog: </h2>
     <h3>Product Backlog</h3>
     <ul>  
 	<li>Product Backlog</li>
@@ -257,86 +273,86 @@ Passo 2: Adicione o conector ao Java Build Path do projeto <br>
 </div>
 
 <div>	
-TIME LINE:
-Criar um banco de dados com os campos( Matricula, Nome, Idade, Data de Nascimento, Escola, Serie, 
-
-Notas_de_cada_materia)
-	Popular o banco
-Gerar relatório em PDF
-	Integrar com o banco
-		gerar relatorio com os campos espefícicos
-Iterface com usuário
-	Definir desing
-Gerar relatório em PDF
-	Inserir texto
-	Inserir Gráfico
-	Inserir Header
-	Inserir Footer
-	Inserir First page Header
-	Inserir Last page footer
-	Inserir PNG
-Gerar relatorio em ODT, DOC, XLS
+<h4>TIME LINE:</h4>
+<ol>
+    <li>Criar um banco de dados com os campos( Matricula, Nome, Idade, Data de Nascimento, Escola, Serie, 
+Notas_de_cada_materia)</li>
+    <li>Popular o banco</li>
+    <li>Gerar relatório em PDF</li>
+    <li>Integrar com o banco</li>
+    <li>gerar relatorio com os campos espefícicos</li>
+    <li>Iterface com usuário</li>
+    <li>Definir desing</li>
+    <li>Gerar relatório em PDF</li>
+    <li>Inserir texto</li>
+    <li>Inserir Gráfico</li>
+    <li>Inserir Header</li>
+    <li>Inserir Footer</li>
+    <li>Inserir First page Header</li>
+    <li>Inserir Last page footer</li>
+    <li>Inserir PNG</li>
+    <li>Gerar relatorio em ODT, DOC, XLS</li>
+</ol>
 </div>
 <div>
+<h2 align="center", id="sprint"> Sprints </h2>
+<h3> Sprint #0 </h3>
 
 
-***
-
-### Sprint #0
-***
-
-### Sprint #1
-***
-
-### Sprint #2
-reunião feita no dia 25-04-2018 de 22:00 as 22:30.
-Sprint #2 - BackLog
-##Michel
-Preparar ambiente.
-	Instalar banco e IDE.
-Criar tutorial de instalação do ambiente.
-
-XIAO
-Criar um banco de dados com as tabelas:
-	alunos(matrícula, Nome, data de nascimento, escola, serie).
-	notas(aluno_matricula, portugues, matematica, fisica, quimica,filosofia, historia, geografia, ingles, 
-
-educacao_fisica)
-Popular o banco com alunos e suas notas.
-Integrar Banco com Java
-
-André:
-ajeita trello
-Criar BurnDown Chart
+<h3> Sprint #1 </h3>
 
 
-Gustavo:
-Atualizar wiki:
-	Reações das semanas 3, 4, 5.
-	Product Backlog
-	Sprint #0 Backlog
-	Sprint #0 Review
-	Sprint #1 Backlog
-	Sprint #1 Review
-	Sprint #2 Backlog
-	Protótipo da tela.
-	Modelo relacional do banco.
-	BurnDown chart
-	Sail Boat
+<h3> Sprint #2 </h3>
+<em>Reunião feita no dia 25-04-2018 de 22:00 as 22:30</em><br>
+<h4>Sprint #2 - BackLog</h4>
+<b>Michel</b>
 
+<p>Preparar ambiente.<br>
+&emsp;&emsp; Instalar banco e IDE.<br>
+&emsp;&emsp; Criar tutorial de instalação do ambiente.</p>
+
+<b>Xiao</b>
+
+<p>Criar um banco de dados com as tabelas:<br>
+&emsp;&emsp; alunos(matrícula, Nome, data de nascimento, escola, serie).<br>
+&emsp;&emsp; notas(aluno_matricula, portugues, matematica, fisica, quimica,filosofia, historia, geografia, ingles, 
+educacao_fisica)<br>
+&emsp;&emsp; Popular o banco com alunos e suas notas.<br>
+&emsp;&emsp; Integrar Banco com Java</p>
+
+<b>André:</b>
+<p>Ajeita trello <br>
+Criar BurnDown Chart</p>
+
+<b>Gustavo:</b>
+<p>Atualizar wiki:<br>
+&emsp;&emsp; Reações das semanas 3, 4, 5. <br>
+&emsp;&emsp; Product Backlog <br>
+&emsp;&emsp; Sprint #0 Backlog <br>
+&emsp;&emsp; Sprint #0 Review <br>
+&emsp;&emsp; Sprint #1 Backlog <br>
+&emsp;&emsp; Sprint #1 Review <br>
+&emsp;&emsp; Sprint #2 Backlog <br>
+&emsp;&emsp; Protótipo da tela. <br>
+&emsp;&emsp; Modelo relacional do banco. <br>
+&emsp;&emsp; BurnDown chart <br>
+&emsp;&emsp; Sail Boat <br>
+</p>
 Escolher Biblioteca Gráfica Java.
 
 André, Xiao, Gustavo, Michel.
 http://www.desenvolvimentoagil.com.br/scrum
 
-***
-
-### Sprint #3
-***
-
-### *Extras:
-Desenvolvimento de Software explicado com carros por [*Toggl*](https://toggl.com/developer-methods-infographic)
 
 
-***
+<h3> Sprint #3 </h3>
+<a href="#contents">Back</a>
+</div>
+
+<div>
+   <h2 align = "center", id ="extra"> Extras: </h2>
+     <ul>
+          <li>Desenvolvimento de Software explicado com carros por <a href="https://toggl.com/developer-methods-infographic">Toggl</a></li>
+     </ul>
+<a href="#contents">Back</a>
 </div>
