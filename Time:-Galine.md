@@ -12,7 +12,6 @@
 
 <h2> Equipe </h2>
 
-#
 | Habilidades   | Aline Rezende | Gilberto Lopes | Larissa Galeno | Tomaz Cuber |
 |:--------------|:-------------:|:--------------:|:--------------:|:-----------:|
 |Organização    |  :stars:      | :star:         | :stars:        | :star:      |
