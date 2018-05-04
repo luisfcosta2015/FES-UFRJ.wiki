@@ -228,7 +228,18 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <br>
 <h1> Parágrafos</h1>
 
+<h2> Reação da semana 07/05 - 09/05 </h2>
+
 <h2> Reação da semana 30/04 - 02/05 </h2>
+<p align="justify">
+Como 01/05, terça-feira, foi feriado do dia do trabalho não tivemos aula na segunda-feira, de forma que a única aula da disciplina fosse na quarta dia 02/05.
+</p>
+<p align="justify">
+Nessa aula de laboratório seguimos os mesmos procedimentos da última, fazendo a sprint review, porém como os membros da equipe tiveram a semana complicada por conta de provas de cálculo o desempenho da sprint foi extremamente baixo, dado que não conseguimos fazer nada do que estava na Sprint Backlog. Com isso, afim de minimizar danos, na aula produzimos o parágrafo referente a aula da semana passada (25/04) e a <a href='https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-defini%C3%A7%C3%A3o-de-pronto-'>definição de pronto</a>.
+</p>
+<p align="justify"> 
+Como não conseguimos cumprir com o objetivo da segunda Sprint, para a Sprint 3 (que é para ser finalizada em 9/05) deixamos as tarefas faltantes da Sprint 2, porém reorganizando a divisão de tarefas. Dessa forma, pretendemos voltar mais engajados e entusiasmados com o projeto para que na Sprint 4 ocorra o planejado.
+</p> 
 
 <h2> Reação da semana 22/04 - 25/04 </h2>
 <p align="justify">
