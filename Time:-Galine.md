@@ -11,13 +11,8 @@
 <p align="justify"> O desenvolvimento irá ocorrer ao longo dos meses de abril até junho e a linguagem usada será Java </p> 
 
 <h2> Equipe </h2>
-<ul> Aline Rezende <a href="https://github.com/siliconemonster"> Github </a></ul>
-<ul> Gilberto Lopes <a href="https://github.com/myfavouriteaxe"> Github </a></ul>
-<ul> Larissa Galeno <a href="https://github.com/lagaleno"> Github </a></ul>
-<ul> Tomaz Cuber <a href="https://github.com/tomazcuber"> Github </a></ul>
 
-# 
-
+#
 | Habilidades   | Aline Rezende | Gilberto Lopes | Larissa Galeno | Tomaz Cuber |
 |:--------------|:-------------:|:--------------:|:--------------:|:-----------:|
 |Organização    |  :stars:      | :star:         | :stars:        | :star:      |
@@ -29,6 +24,13 @@
 |Banco de dados | :star:        | :star:         | :star:         | :star2:     |
 |Git/Github     | :star:        | :stars:        | :star2:        | :star2:     |
 |Métodos ágeis  | :star2:       | :star2:        | :stars:        | :stars:     |
+|  | <a href="https://github.com/siliconemonster"> Github </a>       | <a href="https://github.com/myfavouriteaxe"> Github </a>        | <a href="https://github.com/lagaleno"> Github </a>        | <a href="https://github.com/tomazcuber"> Github </a>     |
+
+
+<h3> Legenda </h3>
+:star: Baixo
+:star2: Médio 
+:stars: Alto
 
 <h2> Dficuldades </h2>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-github-"> GitHub </a></ul>
@@ -123,6 +125,12 @@
     <td> Parágrafo em relação ao que aconteceu na aula de 02/05 </td>
     <td> 09/05 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-rea%C3%A7%C3%A3o-da-semana-3004---0205-">Link</td>
+  </tr>
+  <tr> 
+    <td> Reação 8 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 07/05-09/05 </td>
+    <td> 14/05 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-rea%C3%A7%C3%A3o-da-semana-0705---0905-">Link</td>
   </tr>
 </table> 
 <br>
