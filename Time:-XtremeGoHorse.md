@@ -93,6 +93,12 @@
     <td> 02/04 </td>
     <td><a href="https://www.goconqr.com/pt-BR/p/13090447-Relatorio-Costumizavel-mind_maps"> Link</a></td>
   </tr>
+  <tr>
+    <td> Reação 7</td>
+    <td>Foi discutido entre o grupo que nossos encontros de time ocorrem todos os domingos, 20h. Nossa sprint tem como data de encerramento os domingos e isso nos fez melhorar nosso rendimento. Conseguimos produzir uma série de itens. Nossas reuniões diárias tem ocorrido via telegram. Com essas mudanças, reparamos uma crescente evolução no desenvolvimento do projeto.</td>
+    <td> 06/05 </td>
+    <td>  -  </td>
+  <tr>
 </table>
 
 
