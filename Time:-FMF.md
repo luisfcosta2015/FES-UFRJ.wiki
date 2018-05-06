@@ -18,3 +18,33 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 |  Canvas | 26/03  |  [Link](https://docs.google.com/drawings/d/1pe9gv8kEqGblXFYg3FejjVN-CSbRsKtCfLBq7y_o1bA/edit) |
 | Reação 3  |  02/04 |  [Link](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Rea%C3%A7%C3%B5es/Reacao_3_FES.pdf) |
 |  Mapa mental | 02/04  | [Link](https://www.goconqr.com/pt-BR/p/13050526-Relat-rio-Customiz-vel---FMF-mind_maps) | 
+
+## Como funcionará a nossa ferramenta:
+### Visão inicial:
+- Produzir uma ferramenta capaz de gerar relatórios a partir de um banco de dados.
+- Personalizar os relatórios de acordo com o desejo do usuário
+- Tornar a ferramenta flexível para acessar e gerar relatórios a partir de qualquer banco de dados
+        
+### Usuários da ferramenta
+- **Usuário Final**
+    - Escolhe um **modelo de relatório** preenche a lista de **informações** requeridas para este modelo escolhido e recebe uma visualização ou gera o arquivo pdf deste relatório
+- **Modelador de relatórios**
+    - Cria um **modelo de relatório** ou seleciona um para editar
+    - Tem acesso a uma lista completa com todos os **atributos** disponíveis
+    - Escolhe um atributo e o posiciona no relatório
+    - Visualiza a lista de **informações** que será requerida ao usuário final para este modelo de relatório 
+- **Especialista em BD**
+    - Responsável por criar a lista de **atributos**
+    - Para cada **atributo**, listará as **informações** necessárias para realizar tal consulta
+    - Para cada **atributo** criará um arquivo que contenha a consulta em SQL que pega as **informações** necessárias para retornar o valor específico do **atributo** 
+
+### Glossário
+- **Modelo de relatório**: Como a ferramenta pode gerar vários tipos de relatórios diferentes, cada um deles será um modelo de relatório, ex: "Boletim", "Lista de Presença"...
+- **Atributo**: é um recurso que irá conectar o banco de dados com a ferramenta Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar um atributo a partir de uma lista de **Informações necessárias**. Exemplo: retornar nome de aluno a partir do número de matrícula, logo, o atributo é nome e a lista de inforações necessárias é apenas o número de matrícula.
+
+## Sprints
+
+### Sprint 1
+- Entender o funcionamento de um banco de dados e produzir um banco de dados de teste para ser utilizado durante o desenvolvimento da ferramenta
+
+![](https://image.ibb.co/h7OVJn/sprint1.png)
