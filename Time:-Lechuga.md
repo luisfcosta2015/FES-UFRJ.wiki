@@ -297,10 +297,25 @@ Notas_de_cada_materia)</li>
 <div>
 <h2 align="center", id="sprint"> Sprints </h2>
 <h3> Sprint #0 </h3>
-
+<em>Reunião feita no dia 16-04-2018 em sala de aula</em><br>
+<h4>Sprint #0 - BackLog</h4>
+<p> A Sprint #0 foi uma preparação para nossa Sprint #1. Nela decidimos qual projeto iriamos realizar sendo o das merendas ou dos relatórios. A equipe optou pelos relatórios. Também definimos as tecnologias que seriam utilizadas, como o uso do Eclipse ao invés do NetBeans como fora proposto antes.</p><br>
 
 <h3> Sprint #1 </h3>
+<em>Reunião feita no dia 18-04-2018 durante a aula de laboratório</em><br>
+<h4>Sprint #1 - BackLog</h4>
 
+<p>Criar um banco de dados com as tabelas:<br>
+&emsp;&emsp; alunos(matrícula, Nome, data de nascimento, escola, serie).<br>
+&emsp;&emsp; notas(aluno_matricula, portugues, matematica, fisica, quimica,filosofia, historia, geografia, ingles, 
+educacao_fisica)<br>
+&emsp;&emsp; Popular o banco com alunos e suas notas.<br>
+&emsp;&emsp; Integrar Banco com Java</p><br>
+<p>Criar BurnDown Chart</p><br>
+<p>Escolher Biblioteca Gráfica Java.</p><br>
+
+<h4>Review</h4>
+<p> A Sprint #1 foi um tremendo fracasso do time. Não levamos em conta nosso calendário de provas na hora de planejar o sprint e tivemos dificuldade de dialogar uns com os outros durante a semana. Assim, nenhuma das tarefas foi concluída.</p><br>
 
 <h3> Sprint #2 </h3>
 <em>Reunião feita no dia 25-04-2018 de 22:00 as 22:30</em><br>
@@ -343,9 +358,43 @@ Escolher Biblioteca Gráfica Java.
 André, Xiao, Gustavo, Michel.
 http://www.desenvolvimentoagil.com.br/scrum
 
-
+<h4>Review</h4>
+<p>Durante o Sprint #2, os integrantes do grupo conseguiram realizar as tarefas com sobra no tempo estipulado de 3:30h por semana. Foi decidido então ajustar para um sistema de pontos/min, onde cada 30 min representam 1 ponto. Além disso, estipulamos uma quantidade mínima (7 pontos), ideal (10 pontos) e máxima (12 pontos) a serem entregues por semana.</p><br>
 
 <h3> Sprint #3 </h3>
+<em>Reunião feita no dia 02-05-2018 de 18:30 as 19:00</em><br>
+
+<h4>Sprint #3 - BackLog</h4>
+<b>Michel:</b><br>
+&emsp;&emsp; Banco mais robusto para testes futuros<br>
+&emsp;&emsp; Função gerar query<br>
+&emsp;&emsp; Função seleciona campos do BD<br>
+&emsp;&emsp; encerrar conexao<br>
+
+<b>Xiao:</b><br>
+&emsp;&emsp; Escolher interface grafica<br>
+&emsp;&emsp; Janela Vazia<br>
+&emsp;&emsp; Menu Superior<br>
+&emsp;&emsp; Check Box (left)<br>
+&emsp;&emsp; Tela de Visualização em tempo real (center)<br>
+&emsp;&emsp; Editor (rigth)<br>
+
+
+<b>André:</b><br>
+&emsp;&emsp; Gera Relatório em PDF<br>
+&emsp;&emsp; Tabela<br>
+&emsp;&emsp; Add Imagem<br>
+&emsp;&emsp; Add Header<br>
+&emsp;&emsp; Add Footer<br>
+
+
+<b>Gustavo:</b><br>
+&emsp;&emsp; Documentação<br>
+&emsp;&emsp; Relatório 6<br>
+&emsp;&emsp; Add BurnDownChart na wiki<br>
+&emsp;&emsp; Add protótipo de Tela<br>
+&emsp;&emsp; Ajustar Layout<br>
+
 <a href="#contents">Back</a>
 </div>
 
