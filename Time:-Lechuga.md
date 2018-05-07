@@ -53,23 +53,23 @@
 			<th>Link</th>
 		</tr>
 		<tr>
-			<td>Trello do time</td> 
+			<td>Trello</td> 
 			<td><a href="https://trello.com/b/wgoayWYq/canvas">Link</a></td>
 		</tr>
 		<tr>
-			<td>Nosso Canvas </td>
+			<td>Canvas </td>
 			<td><a href="https://www.canva.com/design/DACziormCdM/OHDPkj8JUkShXy8LOo7vIg/view?utm_content=DACziormCdM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
 		<tr>
-			<td>Nosso Mapa Mental</td>
+			<td>Mapa Mental</td>
 			<td><a href="https://www.goconqr.com/pt-BR/p/13113140">Link</a></td>
                 </tr>
 		<tr>
-			<td>Nosso código fonte</td>
+			<td>Código fonte</td>
 			<td><a href="https://github.com/xiaoyongkong/Estudos/tree/master/UFRJ/FES">Link</a></td>
                </tr>
 		<tr>
-			<td>Nosso Sailboat</td>
+			<td>Sailboat</td>
 			<td><a href="#sailboat">Go</a></td>
                </tr>
                <tr>
