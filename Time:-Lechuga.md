@@ -68,11 +68,11 @@
 			<td>Código fonte</td>
 			<td><a href="https://github.com/xiaoyongkong/Estudos/tree/master/UFRJ/FES">Link</a></td>
                </tr>
-		<tr>
+	       <tr>
 			<td>Sailboat</td>
 			<td><a href="#sailboat">Go</a></td>
                </tr>
-		<tr>
+	       <tr>
 			<td>Protótipo Ilusório</td>
 			<td><a href="#prototipo">Go</a></td>
                </tr>
@@ -97,20 +97,32 @@
 			<td><a href="#extra">Go</a></td>
                </tr>
         </table>
-<div>
-        <h2 id="sailboat">Sailboat</h2>
-        <img src="https://imgur.com/rSMcQIl.png"/>
-        <h3>Ventos (Ajuda)</h3>
-        <p>Ajuda externa ao time durante o processo. Nossos Product Owners estão dispostos a ajudar com o que for preciso como requisitos do programa, ajuda com dificuldades encontradas no caminho entre outras coisas.</p>
-        <h3>Rochas (Riscos) </h3>
-        <p>Riscos que corremos em nossa jornada. Mal cálculo da relação tempo/tarefa nas sprints é um exemplo. Além do cancelamento do projeto por parte de algum product owner.</p>
-        <h3>Âncora (Empecilhos)</h3>
-        <p>Uma sprint mal planejada pode se tornar um empecilho. As provas de outras disciplinas devem ser levadas em conta na hora de planejar sua sprint backlog por exemplo. O desinteresse por parte de membros do grupo também é um problema que pode afetar todo o projeto.</p>
-        <h3>Goal (Ilha)</h3>
-        <p>É o objetivo final da nossa aventura. Queremos entregar um plugin para emissão de relatórios que consiga conversar com o software i-Educar</p>
 </div>
+
+<div>
+        <h3 id="sailboat">&emsp;&emsp; Sailboat</h3>
+        <img src="https://imgur.com/rSMcQIl.png"/>
+        <h4>Ventos (Ajuda)</h4>
+        <p>Ajuda externa ao time durante o processo. Nossos Product Owners estão dispostos a ajudar com o que for preciso como requisitos do programa, ajuda com dificuldades encontradas no caminho entre outras coisas.</p>
+        <h4>Rochas (Riscos) </h4>
+        <p>Riscos que corremos em nossa jornada. Mal cálculo da relação tempo/tarefa nas sprints é um exemplo. Além do cancelamento do projeto por parte de algum product owner.</p>
+        <h4>Âncora (Empecilhos)</h4>
+        <p>Uma sprint mal planejada pode se tornar um empecilho. As provas de outras disciplinas devem ser levadas em conta na hora de planejar sua sprint backlog por exemplo. O desinteresse por parte de membros do grupo também é um problema que pode afetar todo o projeto.</p>
+        <h4>Goal (Ilha)</h4>
+        <p>É o objetivo final da nossa aventura. Queremos entregar um plugin para emissão de relatórios que consiga conversar com o software i-Educar</p><br>
 <a href="#contents">Back</a>
-	<h2 id="rel">Relatórios</h2>
+</div>
+
+<div>
+     <h3 id="prototipo">&emsp;&emsp; Protótipo Ilusório</h3>
+         <p><em>Clique para vizualizar a apresentação completa</em></p><br>
+         <a href="https://drive.google.com/file/d/1LJOYClI0TpvOgBCHBc0zdv2a0-NqpprY/view"><img src="https://imgur.com/t3qqYRk.png"/></a>
+     <a href="#contents">Back</a>
+</div>
+
+
+<div>
+	<h3 id="rel">&emsp;&emsp; Relatórios</h3>
 	<table>
 		<tr>
 			<th>Tarefa</th>
@@ -144,15 +156,9 @@
 
 <a href="#contents">Back</a>
 </div>
-<div>
-     <h3 id="prototipo">Protótipo Ilusório</h3>
-         <p><em>Clique para vizualizar a apresentação completa</em></p><br>
-         <a href="https://drive.google.com/file/d/1LJOYClI0TpvOgBCHBc0zdv2a0-NqpprY/view"><img src="https://imgur.com/t3qqYRk.png"/></a>
-     <a href="#contents">Back</a>
-</div>
-<div>
 
-<h3 id="tutorial">Tutorial de Instalação</h3>
+<div>
+<h3 id="tutorial">&emsp;&emsp; Tutorial de Instalação</h3>
 
 A primeira ferramenta que vamos instalar será o Java 8.
 Passo 0: Antes de tudo vamos remover, caso tenha o Openjdk para evitar possíveis conflitos.
