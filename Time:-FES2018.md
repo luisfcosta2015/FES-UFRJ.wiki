@@ -125,7 +125,7 @@ Portanto nossas primeiras ações são:
 
 # 1. Transparência e medição de atividades de uma Sprint#: Planejamento, Revisão e Retrospectiva.
 
-Cada iteração é um mini projeto de software do próprio software planejado e inclui atividades necessárias para implantar uma nova funcionalidade:
+Cada iteração é um mini projeto de software do próprio software planejado e inclui atividades necessárias para implantar uma nova funcionalidade. Veja aqui um [exemplo](https://github.com/culturagovbr/epracas-frontend/wiki)
 
 O padrão para registramos estas três atividades(Planejamento, Revisão e Retrospectiva) é: Cada time cria uma pasta chamada Sprint dentro do seu branch. Nesta pasta cada Sprint vai ter um arquivo sprint#(número sprint).md contendo:
 
