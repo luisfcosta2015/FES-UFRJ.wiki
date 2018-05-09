@@ -40,7 +40,7 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 
 ### Glossário
 - **Modelo de relatório**: Como a ferramenta pode gerar vários tipos de relatórios diferentes, cada um deles será um modelo de relatório, ex: "Boletim", "Lista de Presença"...
-- **Atributo**: é um recurso que irá conectar o banco de dados com a ferramenta Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar um atributo a partir de uma lista de **Informações necessárias**. Exemplo: retornar nome de aluno a partir do número de matrícula, logo, o atributo é nome e a lista de inforações necessárias é apenas o número de matrícula.
+- **Atributo**: é um recurso que irá conectar o banco de dados com a ferramenta. Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar um atributo a partir de uma lista de **Informações necessárias**. Exemplo: retornar nome de aluno a partir do número de matrícula, logo, o atributo é nome e a lista de inforações necessárias é apenas o número de matrícula.
 
 ## Sprints
 
