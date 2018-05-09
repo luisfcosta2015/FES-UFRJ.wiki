@@ -101,8 +101,6 @@ Avaliação da disciplina:
 
 # Retrospectiva - 60 dias de convivência
 
-Chegamos a mais uma etapa!
-
 Chegamos a mais uma etapa. Agora os barcos estão todos no mar!
 
 No primeiro mês realizamos as tarefas descritas na restrospectiva de 30 dias, terminando o planejamento do projeto e a definição de seus requisitos.
