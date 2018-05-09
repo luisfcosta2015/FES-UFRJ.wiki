@@ -109,7 +109,7 @@ Agora que já temos a mochila preparada com as ferramentas e as habilidades(mape
 
 Afinal agora é o momento de colocar a mão na massa implementando processos, atividades e tarefas relacionadas ao desenvolvimento e operação de um produto de software. Esta etapa faz parte do ciclo de desenvolvimento do software, como vimos no primeiro mês.
 
-Relembrando onde estamos: Definição de requisitos, análise, projeto, desenvolvimento, teste e implantação. Faltam três etapas e estamos firmes e fortes.
+Relembrando onde estamos: Definição de requisitos, análise, projeto, _desenvolvimento_, teste e implantação. Faltam três etapas e estamos firmes e fortes.
 
 * Criamos o Bakclog e desenvolvemos histórias que geraram tarefas para serem trabalhadas. Aqui neste ponto se alguém estiver com dúvidas é legal consultar os materiais do moodle, grupo do telegram e wiki, principalmente referentes as atividades que compõe a Sprint#: Planejamento, Revisão e Retrospectiva. Vamos precisar estar com estes conceitos bem claros para aplicarmos.
 
