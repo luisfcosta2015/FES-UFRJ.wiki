@@ -97,3 +97,48 @@ Avaliação da disciplina:
 * 1-Testes (2) = 40% da nota final.
 * 2-Sprints(?) = 50% da nota final. Aqui serão avaliadas as tarefas desenvolvidas por todos os membros do time com a ajuda do Burndown Chart criado por cada time e as entregas com a definição de "prontas" pelos times.  
 * 3-Participação = 10% da nota final. Aqui serão avaliadas as wikis de cada time, participação em aula, sala virtual(telegram), ajuda a outros times, engajamento e interesse no projeto. 
+
+
+# Retrospectiva - 60 dias de convivência
+
+Chegamos a mais uma etapa!
+
+Chegamos a mais uma etapa. Agora os barcos estão todos no mar!
+
+No primeiro mês realizamos as tarefas descritas na restrospectiva de 30 dias, terminando o planejamento do projeto e a definição de seus requisitos.
+
+Agora que já temos a mochila preparada com as ferramentas e as habilidades(mapeadas pelos times), necessárias para chegarmos até o destino final, na ilha dos coqueiros, vamos precisar entender as condições do tempo para prosseguirmos a viagem.
+
+Afinal agora é o momento de colocar a mão na massa implementando processos, atividades e tarefas relacionadas ao desenvolvimento e operação de um produto de software. Esta etapa faz parte do ciclo de desenvolvimento do software, como vimos no primeiro mês.
+
+Relembrando onde estamos: Definição de requisitos, análise, projeto, desenvolvimento, teste e implantação. Faltam três etapas e estamos firmes e fortes.
+
+* Criamos o Bakclog e desenvolvemos histórias que geraram tarefas para serem trabalhadas. Aqui neste ponto se alguém estiver com dúvidas é legal consultar os materiais do moodle, grupo do telegram e wiki, principalmente referentes as atividades que compõe a Sprint#: Planejamento, Revisão e Retrospectiva. Vamos precisar estar com estes conceitos bem claros para aplicarmos.
+
+* Após as duas primeiras sprints, percebemos novos desafios que fazem parte da Engenharia de Software. Além de métodos, ferramentas e processos, nós precisamos de humanos! sim, nós humanos temos diversos fatores que influenciam na gestão do nosso tempo.
+
+* Em nosso caso, vivenciamos dificuldades de auto-organização dos times, implementação do método(reuniões diárias por exemplo), desafios técnicos(principalmente banco de dados e lingagem Java) e conflito de tempo. Disputa com outras disciplinas, principalmente na época de provas e testes agora se apresentam como um vento desfavorável para o barco. Estes fatores levaram a algumas situações de confilto interno, perda de energia e cansaço físico e mental.
+
+# Atitudade é mais importante que aptidão(Ilan Goldstain) e a sabedoria de todos é mais importante que o brilhantismo de um(Roman Pichler).
+
+# Responder a mudanças mais que seguir um plano é uma premissa dos métodos ágeis segundo o manifesto ágil. Um método deve ser bastante flexível para permitir ajustes durante a execução do projeto.
+
+Portanto nossas primeiras ações são:
+
+# 1. Transparência e medição de atividades de uma Sprint#: Planejamento, Revisão e Retrospectiva.
+
+* Cada iteração é um mini projeto de software do próprio software planejado e inclui atividades necessárias para implantar uma nova funcionalidade:
+
+* O padrão para registramos estas três atividades(Planejamento, Revisão e Retrospectiva) é: Cada time cria uma pasta chamada Sprint dentro do seu branch. Nesta pasta cada Sprint vai ter um arquivo sprint#(número sprint).md contendo:
+
+* Planejamento: Itens do Backlog geram histórias que viram tarefas. Estas tarefas são estimadas e colocadas num gráfico, para acompanhamento do projeto e devem ficar registradas aqui. Esta produção é o sprint backlog de uma semana. 
+
+* Revisão: Fica resgitrado aqui as possíveis alterações ou adições nas histórias, e análise dos itens considerados "prontos", Aqui o "cliente" ou no nosso caso, a representante da prefeitura de Caxias atua junto nesta análise para validar o trabalho.
+
+* Retrospectiva: Fica registrado aqui os pontos fortes e os pontos fracos no desenvolvimento das tarefas relativas a semana.
+
+# 2.Apoio do grupo SouJava-RJ e desenho de um processo de apoio para os times com relação a Java e Banco de dados.
+
+* Afinal pessoas e interações são mais importantes que processos e ferramentas! o método que usamos está relacionado com atitudes, papéis, artefatos e ritos.
+
+* Neste momento existem times que estão conduzindo a "gestação" do projeto usando parto natural(sem complicações) e outros que irão precisar de uma cirurgia para o nascimento do projeto. Como um dos desafios apresentados é relacionado com a linguegem Java e a conexão com o banco de dados, vamos atacar este desafio com a parceria SouJava e FES2018 para realizar a cirugia.
