@@ -45,6 +45,9 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 ## Sprints
 
 ### Sprint 1
-- Entender o funcionamento de um banco de dados e produzir um banco de dados de teste para ser utilizado durante o desenvolvimento da ferramenta
-
+- Entender o funcionamento de um banco de dados e produzir um banco de dados de teste para ser utilizado durante o desenvolvimento da ferramenta.
 ![](https://image.ibb.co/h7OVJn/sprint1.png)
+
+### Sprint 2
+- Entender como tratar o resultado de uma consulta de SQL em Java, arquivos em Java e como tratar uma requisição em SQL com passagem de parâmetros pelo usuário. 
+
