@@ -117,17 +117,17 @@ Relembrando onde estamos: Definição de requisitos, análise, projeto, _desenvo
 
 * Em nosso caso, vivenciamos dificuldades de auto-organização dos times, implementação do método(reuniões diárias por exemplo), desafios técnicos(principalmente banco de dados e lingagem Java) e conflito de tempo. Disputa com outras disciplinas, principalmente na época de provas e testes agora se apresentam como um vento desfavorável para o barco. Estes fatores levaram a algumas situações de confilto interno, perda de energia e cansaço físico e mental.
 
-# Atitudade é mais importante que aptidão(Ilan Goldstain) e a sabedoria de todos é mais importante que o brilhantismo de um(Roman Pichler).
+## Atitudade é mais importante que aptidão(Ilan Goldstain) e a sabedoria de todos é mais importante que o brilhantismo de um(Roman Pichler).
 
-# Responder a mudanças mais que seguir um plano é uma premissa dos métodos ágeis segundo o manifesto ágil. Um método deve ser bastante flexível para permitir ajustes durante a execução do projeto.
+## Responder a mudanças mais que seguir um plano é uma premissa dos métodos ágeis segundo o manifesto ágil. Um método deve ser bastante flexível para permitir ajustes durante a execução do projeto.
 
 Portanto nossas primeiras ações são:
 
 # 1. Transparência e medição de atividades de uma Sprint#: Planejamento, Revisão e Retrospectiva.
 
-* Cada iteração é um mini projeto de software do próprio software planejado e inclui atividades necessárias para implantar uma nova funcionalidade:
+Cada iteração é um mini projeto de software do próprio software planejado e inclui atividades necessárias para implantar uma nova funcionalidade:
 
-* O padrão para registramos estas três atividades(Planejamento, Revisão e Retrospectiva) é: Cada time cria uma pasta chamada Sprint dentro do seu branch. Nesta pasta cada Sprint vai ter um arquivo sprint#(número sprint).md contendo:
+O padrão para registramos estas três atividades(Planejamento, Revisão e Retrospectiva) é: Cada time cria uma pasta chamada Sprint dentro do seu branch. Nesta pasta cada Sprint vai ter um arquivo sprint#(número sprint).md contendo:
 
 * Planejamento: Itens do Backlog geram histórias que viram tarefas. Estas tarefas são estimadas e colocadas num gráfico, para acompanhamento do projeto e devem ficar registradas aqui. Esta produção é o sprint backlog de uma semana. 
 
@@ -135,7 +135,7 @@ Portanto nossas primeiras ações são:
 
 * Retrospectiva: Fica registrado aqui os pontos fortes e os pontos fracos no desenvolvimento das tarefas relativas a semana.
 
-# 2.Apoio do grupo SouJava-RJ e desenho de um processo de apoio para os times com relação a Java e Banco de dados.
+# 2. Apoio do grupo SouJava-RJ e desenho de um processo de apoio para os times com relação a Java e Banco de dados.
 
 * Afinal pessoas e interações são mais importantes que processos e ferramentas! o método que usamos está relacionado com atitudes, papéis, artefatos e ritos.
 
