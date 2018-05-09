@@ -139,4 +139,6 @@ O padrão para registramos estas três atividades(Planejamento, Revisão e Retro
 
 * Afinal pessoas e interações são mais importantes que processos e ferramentas! o método que usamos está relacionado com atitudes, papéis, artefatos e ritos.
 
-* Neste momento existem times que estão conduzindo a "gestação" do projeto usando parto natural(sem complicações) e outros que irão precisar de uma cirurgia para o nascimento do projeto. Como um dos desafios apresentados é relacionado com a linguegem Java e a conexão com o banco de dados, vamos atacar este desafio com a parceria SouJava e FES2018 para realizar a cirugia.
+* Neste momento existem times que estão conduzindo a "gestação" do projeto usando parto natural(sem complicações) e outros que irão precisar de uma cirurgia para o nascimento do projeto.
+
+* Como um dos desafios apresentados é relacionado com a linguegem Java e a conexão com o banco de dados, conforme a [planilha](https://docs.google.com/spreadsheets/d/1kMABrIV3ku2os6QUoY2hE8RJfxO1eEDsL8cThOhJdVs/edit?usp=sharing), vamos atacar este desafio com a parceria SouJava e FES2018 para realizar a cirugia.
