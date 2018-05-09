@@ -49,5 +49,5 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 ![](https://image.ibb.co/h7OVJn/sprint1.png)
 
 ### Sprint 2
-- Entender como tratar o resultado de uma consulta de SQL em Java, arquivos em Java e como tratar uma requisição em SQL com passagem de parâmetros pelo usuário. 
+- Entender como tratar o resultado de uma consulta de SQL em Java, leitura de arquivos em Java e como tratar uma requisição em SQL com passagem de parâmetros pelo usuário. 
 
