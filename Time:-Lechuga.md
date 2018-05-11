@@ -113,12 +113,12 @@
 <a href="#contents">Back</a>
 </div>
 
-https://imgur.com/a/zOr7iIs
+
 
 <div>
      <h3 id="burndown">&emsp;&emsp; BurnDown Chart</h3>
          <p><em>Clique para vizualizar a tabela completa</em></p><br>
-         <a href="https://docs.google.com/spreadsheets/d/1qHERlrdXrByCH25PdKjknQy37PKATHYalJK6WGseLI8/edit?usp=sharing"><img src="https://imgur.com/t3qqYRk.png"/></a>
+         <a href="https://docs.google.com/spreadsheets/d/1qHERlrdXrByCH25PdKjknQy37PKATHYalJK6WGseLI8/edit?usp=sharing"><img src="https://imgur.com/fVBOrcW.png"/></a> <br>
      <a href="#contents">Back</a>
 </div>
 
