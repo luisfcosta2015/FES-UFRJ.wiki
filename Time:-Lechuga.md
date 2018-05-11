@@ -145,8 +145,12 @@
 			<td><a href="https://www.canva.com/design/DAC2PA1_lsQ/ID7XiAZ2lCC8CyBsQh5hxg/view?utm_content=DAC2PA1_lsQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                  <tr>
-			<td>Relatório 6:  Sprint 2 </td>
+			<td>Relatório 6:  Sprint 2 e início de  Sprint 3 </td>
 			<td><a href="https://www.canva.com/design/DAC2obcyiZY/Om-qZGhlu_---g7TCrMwfQ/view?utm_content=DAC2obcyiZY&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+		</tr>
+                 <tr>
+			<td>Relatório 7: Aula 07/05 e Sprint 4</td>
+			<td><a href="https://www.canva.com/design/DAC3b3Txf6Q/kQPEczfDkOBVNbG_GlRtUg/view?utm_content=DAC3b3Txf6Q&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
 	</table>
 
