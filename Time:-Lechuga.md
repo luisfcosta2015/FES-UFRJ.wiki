@@ -57,10 +57,6 @@
 			<td><a href="https://trello.com/b/wgoayWYq/canvas">Link</a></td>
 		</tr>
                 <tr>
-			<td>BurnDown Chart </td> 
-			<td><a href="https://docs.google.com/spreadsheets/d/1qHERlrdXrByCH25PdKjknQy37PKATHYalJK6WGseLI8/edit?usp=sharing">Link</a></td>
-		</tr>
-		<tr>
 			<td>Canvas </td>
 			<td><a href="https://www.canva.com/design/DACziormCdM/OHDPkj8JUkShXy8LOo7vIg/view?utm_content=DACziormCdM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
@@ -73,6 +69,10 @@
 			<td><a href="#sailboat">Go</a></td>
                </tr>
 	       <tr>
+			<td>BurnDown Chart</td>
+			<td><a href="#burndown">Go</a></td>
+               </tr>
+               <tr>
 			<td>Protótipo Ilusório</td>
 			<td><a href="#prototipo">Go</a></td>
                </tr>
@@ -112,6 +112,16 @@
         <p>É o objetivo final da nossa aventura. Queremos entregar um plugin para emissão de relatórios que consiga conversar com o software i-Educar</p><br>
 <a href="#contents">Back</a>
 </div>
+
+https://imgur.com/a/zOr7iIs
+
+<div>
+     <h3 id="burndown">&emsp;&emsp; BurnDown Chart</h3>
+         <p><em>Clique para vizualizar a tabela completa</em></p><br>
+         <a href="https://docs.google.com/spreadsheets/d/1qHERlrdXrByCH25PdKjknQy37PKATHYalJK6WGseLI8/edit?usp=sharing"><img src="https://imgur.com/t3qqYRk.png"/></a>
+     <a href="#contents">Back</a>
+</div>
+
 
 <div>
      <h3 id="prototipo">&emsp;&emsp; Protótipo Ilusório</h3>
