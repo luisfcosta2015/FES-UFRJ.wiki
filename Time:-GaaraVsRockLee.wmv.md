@@ -75,6 +75,10 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
     <td>Um breve adendo sobre os critérios de conclusão do projeto.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#sprints">Sprints e Burn downs</a></td>
+    <td>Aqui estão todas as sprints, o que foi entregue em cada uma delas e os respectivos burn down charts de cada membro por semana. Também é anexada a retrospectiva de cada sprint. </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#sprints>Sprints</a></td>
     <td>Detalhamento das entregas feitas em cada sprint e burndown charts</td>
   </tr>
@@ -193,15 +197,15 @@ O time considera pronto um software que possibilite ao usuário adicionar, edita
 Aqui anexamos (link no título) um documento com todos os burn down charts elaborados até então.
 
 ### Sprint 0 
-#### Destaques
 * Backlog iniciado - Trello
 * Reunião decisiva da equipe para planejamento do backlog, objetivo e funções de cada membro da equipe.
 * Rumo de projeto decidido, objetivo na Wiki atualizado
 * Primeiros planejamentos de back-end, interface (mockups)
-
+#### Retrospectiva:
 Esta sprint serviu como um preparo geral para o trabalho principal que o grupo terá de codificação das ideias discutidas, nas quais as ferramentas preparadas até agora - o *PM-Canvas*, *Trello*, *Mapa Mental* dentre outros servirão de apoio para um projeto flexível-iterativo, organizado e agilmente desenvolvido.
-### Sprint 1 (em desenvolvimento)
-#### Entregas (backlog):
+### Sprint 1
+#### Retrospectiva:
+#### Backlog:
 * Tela de Customização (Oca)
 * Tela inicial de seleção emplates (oca)
 * Visual dos Componentes
@@ -211,6 +215,12 @@ Esta sprint serviu como um preparo geral para o trabalho principal que o grupo t
 ![E.R](https://i.imgur.com/rW7SyFj.png)
 #### Modelo Lógico
 ![Lógico](https://i.imgur.com/ArXUp52.png)
+#### Retrospectiva:
+Nessa sprint foi acertado a divisão do desenvolvimento foi dividido em Front-end e Back-end. Foi concluído cerca de um  terço dos requisitos levantados. Destaques, conforme já citados na reação 6, incluem serialização e deserialização em XML, um esboço de interface semi-oca pronto, e o Banco de Dados modelado em E.R. A partir dessas sprints, encontram-se anexados Burndown Charts para cada membro conforme o dependível [vídeo instrucional do Cesar Brod](https://www.youtube.com/watch?v=_Dt_o7MKImQ) (recomendação do Professor Luis)
+### Burn down charts:
+### Sprint 2
+#### Retrospectiva:
+* 
 ## Relatórios produzidos _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 <br>
