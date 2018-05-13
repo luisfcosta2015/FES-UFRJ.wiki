@@ -204,7 +204,6 @@ Aqui anexamos (link no título) um documento com todos os burn down charts elabo
 #### Retrospectiva:
 Esta sprint serviu como um preparo geral para o trabalho principal que o grupo terá de codificação das ideias discutidas, nas quais as ferramentas preparadas até agora - o *PM-Canvas*, *Trello*, *Mapa Mental* dentre outros servirão de apoio para um projeto flexível-iterativo, organizado e agilmente desenvolvido.
 ### Sprint 1
-#### Retrospectiva:
 #### Backlog:
 * Tela de Customização (Oca)
 * Tela inicial de seleção emplates (oca)
