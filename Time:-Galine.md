@@ -131,6 +131,12 @@
     <td> 14/05 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-rea%C3%A7%C3%A3o-da-semana-0705---0905-">Link</td>
   </tr>
+  <tr> 
+    <td> Reação 9 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 14/05-16/05 </td>
+    <td> 20/05 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-1405---1605-">Link</td>
+  </tr>
 </table> 
 <br>
 <br>
@@ -235,8 +241,15 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <br>
 <h1> Parágrafos</h1>
 
-<h2> Reação da semana 07/05 - 09/05 </h2>
+<h2> Reação da semana 14/05 - 16/05 </h2>
 
+<h2> Reação da semana 07/05 - 09/05 </h2>
+<p align="justify">
+Na segunda-feira, dia 07/05, o Professor Eber começou a nos apresentar o conceito e conteúdos sobre Testes De Softwares. Mostrando que a qualidade de um produto é feito é certificada ao longo do processo de testes, e também apontando características gerais de processos de teste: Nível, Diferentes técnicas, Atores e Depuração. E com isso ele introduziu as diferentes estratégias de teste que existem, como testes de unidade por exemplo. Porém, por conta do tempo, ele irá finalizar essa parte na próxima aula de segunda-feira.
+</p>
+<p align="justify">
+Já na quarta-feira, por ser aula de laboratório, infelizmente dois membros do grupo tiveram que se ausentar por razões médicas, porém em aula o professor Luis e colaboradores, especialistas em Java, deram o auxílio necessário para que a Sprint review e dúvidas fossem sanadas de forma urgente.
+</p>
 <h2> Reação da semana 30/04 - 02/05 </h2>
 <p align="justify">
 Como 01/05, terça-feira, foi feriado do dia do trabalho não tivemos aula na segunda-feira, de forma que a única aula da disciplina fosse na quarta dia 02/05.

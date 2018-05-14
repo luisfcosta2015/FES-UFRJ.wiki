@@ -99,6 +99,27 @@ Então, também preocupados com o prazo, refizemos o planejamento de forma que c
 ## Trello
 [https://trello.com/b/ALrCvTKp/i-educar](https://trello.com/b/ALrCvTKp/i-educar)
 
+## Testes
+* Banco de dados fictício
+  * Consultas geradas para teste e preenchimento de combobox:
+<p>Para auxiliar o processo de testes na geração de relatórios, o grupo optou por criar um banco de dados fictício que simularia o i-educar(utilizando, da mesma forma, o postgresql). O resultado dos testes será postado no repositório assim que os mesmos forem realizados.</p>
+
+ <img src="https://i.imgur.com/S1hoGF8.jpg">
+
+* Consultadas padronizadas:
+  * Select distinct 
+nome_turma as turmas 
+from tutma t 
+join escola e one.id_escola=t.fk_escola 
+and e.nome_escola like '%{filtroEscola}%'
+
+  *  select
+ano 
+from turma t 
+where Lower(t.nome_turma) like Lower('%{filtroNomeTurma}%')
+
+<p>Os filtros entre chaves deverão ser substituídos por um parâmetro enviado pela página.</p>
+
 ## Backlog
 * Categorizado por Planning poker
 <table>
@@ -117,4 +138,3 @@ Então, também preocupados com o prazo, refizemos o planejamento de forma que c
 
 ## Diagrama de funcionamento
 [Acesse o diagrama interativo](https://realtimeboard.com/app/board/o9J_kz18Bac=/)
-

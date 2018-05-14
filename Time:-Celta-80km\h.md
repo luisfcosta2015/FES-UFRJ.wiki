@@ -66,3 +66,9 @@ Um modo amplamente difundido e conhecido de se aplicar a metodologia ágil no pr
 ![](https://i.imgur.com/CBY4rUu.jpg)
 
 ![](https://i.imgur.com/motbynZ.jpg)
+
+# Burndown charts
+
+## Sprint 2
+
+![](https://i.imgur.com/EjZZ5OP.png)

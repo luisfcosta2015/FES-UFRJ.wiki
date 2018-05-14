@@ -40,11 +40,22 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 
 ### Glossário
 - **Modelo de relatório**: Como a ferramenta pode gerar vários tipos de relatórios diferentes, cada um deles será um modelo de relatório, ex: "Boletim", "Lista de Presença"...
-- **Atributo**: é um recurso que irá conectar o banco de dados com a ferramenta Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar um atributo a partir de uma lista de **Informações necessárias**. Exemplo: retornar nome de aluno a partir do número de matrícula, logo, o atributo é nome e a lista de inforações necessárias é apenas o número de matrícula.
+- **Atributo**: é um recurso que irá conectar o banco de dados com a ferramenta. Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar um atributo a partir de uma lista de **Informações necessárias**. Exemplo: retornar nome de aluno a partir do número de matrícula, logo, o atributo é nome e a lista de inforações necessárias é apenas o número de matrícula.
 
 ## Sprints
 
 ### Sprint 1
-- Entender o funcionamento de um banco de dados e produzir um banco de dados de teste para ser utilizado durante o desenvolvimento da ferramenta
-
+- Entender o funcionamento de um banco de dados e produzir um banco de dados de teste para ser utilizado durante o desenvolvimento da ferramenta.
 ![](https://image.ibb.co/h7OVJn/sprint1.png)
+
+### Sprint 2
+- Entender como tratar o resultado de uma consulta de SQL em Java, leitura de arquivos em Java e como tratar uma requisição em SQL com passagem de parâmetros pelo usuário.
+
+## Relação de pontuação planejada pelo time vs Relação de pontuação real pós-Sprint
+
+![](https://image.ibb.co/c36U1J/Sprint_Review_2.png) 
+
+## Gráfico referente à pontuação real
+
+![](https://image.ibb.co/dJwJvd/Sprint_Review_2_gr_fico.png)
+

@@ -75,6 +75,10 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
     <td>Um breve adendo sobre os critérios de conclusão do projeto.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#sprints">Sprints e Burn downs</a></td>
+    <td>Aqui estão todas as sprints, o que foi entregue em cada uma delas e os respectivos burn down charts de cada membro por semana. Também é anexada a retrospectiva de cada sprint. </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#sprints>Sprints</a></td>
     <td>Detalhamento das entregas feitas em cada sprint e burndown charts</td>
   </tr>
@@ -189,19 +193,19 @@ Final|?|Finalização - polimento - e correção de bugs.
 O time considera pronto um software que possibilite ao usuário adicionar, editar e remover dados do banco de dados da escola. Além disso a possibilidade de, em cima deles, emitir relatórios com estrutura dividida em Title, Page Header, Body, Page Footer e Footer. Estes relatórios podem acessar os dados do banco de dados de maneira que seja possível listar alunos em uma turma específica e coisas do gênero. Outra funcionalidade é a possibilidade de salvar o template do relatório em um arquivo XML que pode ser lido posteriormente pelo sistema.
 
 ## Sprints
+### Sessão descontinuada e movida para [repositório próprio do grupo](https://github.com/TanookiVerde/OpenReport)!
 ### [Burn down Charts de cada Sprint, por membro](https://docs.google.com/spreadsheets/d/1cLAJabJcqsTo1P4E_HbKuMOHV_B_Jd2DMFNLmmlBLp0/edit?usp=sharing)
 Aqui anexamos (link no título) um documento com todos os burn down charts elaborados até então.
 
-### Sprint 0 
-#### Destaques
+### Sprint 0
 * Backlog iniciado - Trello
 * Reunião decisiva da equipe para planejamento do backlog, objetivo e funções de cada membro da equipe.
 * Rumo de projeto decidido, objetivo na Wiki atualizado
 * Primeiros planejamentos de back-end, interface (mockups)
-
+#### Retrospectiva:
 Esta sprint serviu como um preparo geral para o trabalho principal que o grupo terá de codificação das ideias discutidas, nas quais as ferramentas preparadas até agora - o *PM-Canvas*, *Trello*, *Mapa Mental* dentre outros servirão de apoio para um projeto flexível-iterativo, organizado e agilmente desenvolvido.
-### Sprint 1 (em desenvolvimento)
-#### Entregas (backlog):
+### Sprint 1
+#### Backlog:
 * Tela de Customização (Oca)
 * Tela inicial de seleção emplates (oca)
 * Visual dos Componentes
@@ -211,6 +215,12 @@ Esta sprint serviu como um preparo geral para o trabalho principal que o grupo t
 ![E.R](https://i.imgur.com/rW7SyFj.png)
 #### Modelo Lógico
 ![Lógico](https://i.imgur.com/ArXUp52.png)
+#### Retrospectiva:
+Nessa sprint foi acertado a divisão do desenvolvimento foi dividido em Front-end e Back-end. Foi concluído cerca de um  terço dos requisitos levantados. Destaques, conforme já citados na reação 6, incluem serialização e deserialização em XML, um esboço de interface semi-oca pronto, e o Banco de Dados modelado em E.R. A partir dessas sprints, encontram-se anexados Burndown Charts para cada membro conforme o dependível [vídeo instrucional do Cesar Brod](https://www.youtube.com/watch?v=_Dt_o7MKImQ) (recomendação do Professor Luis)
+### Burn down charts:
+### Sprint 2
+#### Retrospectiva:
+* 
 ## Relatórios produzidos _(em ordem de entrega)_
 Os links *(nos títulos)* concedem permissão para comentários, agradecemos quaisquer observações que possam ser feitas para melhorar a qualidade de nossos relatórios!
 <br>
@@ -263,6 +273,9 @@ Nessas aulas foram planejados e entregues nos dias subsequentes o backlog final 
 Com o auxílio do professor Luis e da Poliana da equipe de Caxias, foi possível dar início ao desenvolvimento do projeto, tendo em vista o dimensionamento das tarefas e reflexões tidas a respeito do projeto. Também foi lecionado ao grupo diretivos para confecção do Burn Down Chart, gráfico responsável pela medição das tarefas cumpridas em relação ao tempo.
 
 O grupo espera que essas ferramentas possam ser de ajuda constante, isto é, que estejam no auxílio e em uso (principalmente o backlog) até o final do projeto.
-
-
 <br>
+
+### Relatório 6 - Entrega de Sprint 1, 2 e mais planejamentos
+Apesar da interrupção de alguns feriados tomando tempo precioso das aulas, o time teve um relativo sucesso em cumprir as tarefas graças a abundância de documentação conquistada e disponibilizada por esforço individual e em conjunto com a turma   e o professor. 
+
+Na altura da sprint 1, o desenvolvimento foi dividido em Front-end e Back-end e a codificação do que representa praticamente um  terço dos requisitos levantados já foi concluída. Destaques incluem serialização e deserialização em XML, um esboço de interface semi-oca pronto, e o Banco de Dados modelado em E.R. Além disso, foi concluído o Burndown Chart para cada membro conforme o dependível [vídeo instrucional do Cesar Brod](https://www.youtube.com/watch?v=_Dt_o7MKImQ) (recomendação do Professor Luis)

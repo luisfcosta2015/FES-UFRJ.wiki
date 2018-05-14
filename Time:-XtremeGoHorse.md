@@ -167,11 +167,11 @@
   </tr>
   <tr>
     <td>2</td>
-    <td>No seu terminal, numa pasta que você queira salvar o projeto, digite: git clone https://github.com/luisfcosta2015/FES-UFRJ</td>
+    <td>No seu terminal, numa pasta que você queira salvar o projeto, digite: <code> git clone https://github.com/luisfcosta2015/FES-UFRJ </code> </td>
   </tr>
   <tr>
     <td>3</td>
-    <td>Para mudar o branch para do XtremeGoHorse, use o seguinte comando: git fetch && git checkout -b origin/XtremeGoHorse</td>
+    <td>Para mudar o branch para do XtremeGoHorse, use o seguinte comando: <code> git fetch && git checkout XtremeGoHorse </code> </td>
   </tr>
   <tr>
     <td>4</td>
@@ -179,10 +179,10 @@
   </tr>
   <tr>
     <td>5</td>
-    <td>Antes de commitar, verifique seu branch com: git fetch && git pull origin origin/XtremeGoHorse</td>
+    <td>Antes de commitar, verifique seu branch com: <code> git fetch && git pull origin XtremeGoHorse </code> </td>
   </tr>
   <tr>
     <td>6</td>
-    <td>Para enviar, use o comando: git pull -u origin origin/XtremeGoHorse</td>
+    <td>Para enviar, use o comando: <code> git push -u origin XtremeGoHorse </code> </td>
   </tr>
  </table>

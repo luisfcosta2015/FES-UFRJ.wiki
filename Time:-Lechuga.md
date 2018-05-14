@@ -53,24 +53,28 @@
 			<th>Link</th>
 		</tr>
 		<tr>
-			<td>Trello do time</td> 
+			<td>Trello</td> 
 			<td><a href="https://trello.com/b/wgoayWYq/canvas">Link</a></td>
 		</tr>
-		<tr>
-			<td>Nosso Canvas </td>
+                <tr>
+			<td>Canvas </td>
 			<td><a href="https://www.canva.com/design/DACziormCdM/OHDPkj8JUkShXy8LOo7vIg/view?utm_content=DACziormCdM&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
 		<tr>
-			<td>Nosso Mapa Mental</td>
+			<td>Mapa Mental</td>
 			<td><a href="https://www.goconqr.com/pt-BR/p/13113140">Link</a></td>
                 </tr>
-		<tr>
-			<td>Nosso código fonte</td>
-			<td><a href="https://github.com/xiaoyongkong/Estudos/tree/master/UFRJ/FES">Link</a></td>
-               </tr>
-		<tr>
-			<td>Nosso Sailboat</td>
+	       <tr>
+			<td>Sailboat</td>
 			<td><a href="#sailboat">Go</a></td>
+               </tr>
+	       <tr>
+			<td>BurnDown Chart</td>
+			<td><a href="#burndown">Go</a></td>
+               </tr>
+               <tr>
+			<td>Protótipo Ilusório</td>
+			<td><a href="#prototipo">Go</a></td>
                </tr>
                <tr>
 			<td>Relatórios</td>
@@ -93,20 +97,42 @@
 			<td><a href="#extra">Go</a></td>
                </tr>
         </table>
-<div>
-        <h2 id="sailboat">Sailboat</h2>
-        <img src="https://imgur.com/rSMcQIl.png"/>
-        <h3>Ventos (Ajuda)</h3>
-        <p>Ajuda externa ao time durante o processo. Nossos Product Owners estão dispostos a ajudar com o que for preciso como requisitos do programa, ajuda com dificuldades encontradas no caminho entre outras coisas.</p>
-        <h3>Rochas (Riscos) </h3>
-        <p>Riscos que corremos em nossa jornada. Mal cálculo da relação tempo/tarefa nas sprints é um exemplo. Além do cancelamento do projeto por parte de algum product owner.</p>
-        <h3>Âncora (Empecilhos)</h3>
-        <p>Uma sprint mal planejada pode se tornar um empecilho. As provas de outras disciplinas devem ser levadas em conta na hora de planejar sua sprint backlog por exemplo. O desinteresse por parte de membros do grupo também é um problema que pode afetar todo o projeto.</p>
-        <h3>Goal (Ilha)</h3>
-        <p>É o objetivo final da nossa aventura. Queremos entregar um plugin para emissão de relatórios que consiga conversar com o software i-Educar</p>
 </div>
+
+<div>
+        <h3 id="sailboat">&emsp;&emsp; Sailboat</h3>
+        <img src="https://imgur.com/rSMcQIl.png"/>
+        <h4>Ventos (Ajuda)</h4>
+        <p>Ajuda externa ao time durante o processo. Nossos Product Owners estão dispostos a ajudar com o que for preciso como requisitos do programa, ajuda com dificuldades encontradas no caminho entre outras coisas.</p>
+        <h4>Rochas (Riscos) </h4>
+        <p>Riscos que corremos em nossa jornada. Mal cálculo da relação tempo/tarefa nas sprints é um exemplo. Além do cancelamento do projeto por parte de algum product owner.</p>
+        <h4>Âncora (Empecilhos)</h4>
+        <p>Uma sprint mal planejada pode se tornar um empecilho. As provas de outras disciplinas devem ser levadas em conta na hora de planejar sua sprint backlog por exemplo. O desinteresse por parte de membros do grupo também é um problema que pode afetar todo o projeto.</p>
+        <h4>Goal (Ilha)</h4>
+        <p>É o objetivo final da nossa aventura. Queremos entregar um plugin para emissão de relatórios que consiga conversar com o software i-Educar</p><br>
 <a href="#contents">Back</a>
-	<h2 id="rel">Relatórios</h2>
+</div>
+
+
+
+<div>
+     <h3 id="burndown">&emsp;&emsp; BurnDown Chart</h3>
+         <p><em>Clique para vizualizar a tabela completa</em></p><br>
+         <a href="https://docs.google.com/spreadsheets/d/1qHERlrdXrByCH25PdKjknQy37PKATHYalJK6WGseLI8/edit?usp=sharing"><img src="https://imgur.com/fVBOrcW.png"/></a> <br>
+     <a href="#contents">Back</a>
+</div>
+
+
+<div>
+     <h3 id="prototipo">&emsp;&emsp; Protótipo Ilusório</h3>
+         <p><em>Clique para vizualizar a apresentação completa</em></p><br>
+         <a href="https://drive.google.com/file/d/1LJOYClI0TpvOgBCHBc0zdv2a0-NqpprY/view"><img src="https://imgur.com/t3qqYRk.png"/></a>
+     <a href="#contents">Back</a>
+</div>
+
+
+<div>
+	<h3 id="rel">&emsp;&emsp; Relatórios</h3>
 	<table>
 		<tr>
 			<th>Tarefa</th>
@@ -133,16 +159,20 @@
 			<td><a href="https://www.canva.com/design/DAC2PA1_lsQ/ID7XiAZ2lCC8CyBsQh5hxg/view?utm_content=DAC2PA1_lsQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                  <tr>
-			<td>Relatório 6:  Sprint 2 </td>
+			<td>Relatório 6:  Sprint 2 e início de  Sprint 3 </td>
 			<td><a href="https://www.canva.com/design/DAC2obcyiZY/Om-qZGhlu_---g7TCrMwfQ/view?utm_content=DAC2obcyiZY&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+		</tr>
+                 <tr>
+			<td>Relatório 7: Aula 07/05 e Sprint 4</td>
+			<td><a href="https://www.canva.com/design/DAC3b3Txf6Q/kQPEczfDkOBVNbG_GlRtUg/view?utm_content=DAC3b3Txf6Q&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
 	</table>
 
 <a href="#contents">Back</a>
 </div>
-<div>
 
-<h3 id="tutorial">Tutorial de Instalação</h3>
+<div>
+<h3 id="tutorial">&emsp;&emsp; Tutorial de Instalação</h3>
 
 A primeira ferramenta que vamos instalar será o Java 8.
 Passo 0: Antes de tudo vamos remover, caso tenha o Openjdk para evitar possíveis conflitos.
@@ -297,10 +327,25 @@ Notas_de_cada_materia)</li>
 <div>
 <h2 align="center", id="sprint"> Sprints </h2>
 <h3> Sprint #0 </h3>
-
+<em>Reunião feita no dia 16-04-2018 em sala de aula</em><br>
+<h4>Sprint #0 - BackLog</h4>
+<p> A Sprint #0 foi uma preparação para nossa Sprint #1. Nela decidimos qual projeto iriamos realizar sendo o das merendas ou dos relatórios. A equipe optou pelos relatórios. Também definimos as tecnologias que seriam utilizadas, como o uso do Eclipse ao invés do NetBeans como fora proposto antes.</p><br>
 
 <h3> Sprint #1 </h3>
+<em>Reunião feita no dia 18-04-2018 durante a aula de laboratório</em><br>
+<h4>Sprint #1 - BackLog</h4>
 
+<p>Criar um banco de dados com as tabelas:<br>
+&emsp;&emsp; alunos(matrícula, Nome, data de nascimento, escola, serie).<br>
+&emsp;&emsp; notas(aluno_matricula, portugues, matematica, fisica, quimica,filosofia, historia, geografia, ingles, 
+educacao_fisica)<br>
+&emsp;&emsp; Popular o banco com alunos e suas notas.<br>
+&emsp;&emsp; Integrar Banco com Java</p><br>
+<p>Criar BurnDown Chart</p><br>
+<p>Escolher Biblioteca Gráfica Java.</p><br>
+
+<h4>Review</h4>
+<p> A Sprint #1 foi um tremendo fracasso do time. Não levamos em conta nosso calendário de provas na hora de planejar o sprint e tivemos dificuldade de dialogar uns com os outros durante a semana. Assim, nenhuma das tarefas foi concluída.</p><br>
 
 <h3> Sprint #2 </h3>
 <em>Reunião feita no dia 25-04-2018 de 22:00 as 22:30</em><br>
@@ -343,9 +388,46 @@ Escolher Biblioteca Gráfica Java.
 André, Xiao, Gustavo, Michel.
 http://www.desenvolvimentoagil.com.br/scrum
 
-
+<h4>Review</h4>
+<p>Durante o Sprint #2, os integrantes do grupo conseguiram realizar as tarefas com sobra no tempo estipulado de 3:30h por semana. Foi decidido então ajustar para um sistema de pontos/min, onde cada 30 min representam 1 ponto. Além disso, estipulamos uma quantidade mínima (7 pontos), ideal (10 pontos) e máxima (12 pontos) a serem entregues por semana.</p><br>
 
 <h3> Sprint #3 </h3>
+<em>Reunião feita no dia 02-05-2018 de 18:30 as 19:00</em><br>
+
+<h4>Sprint #3 - BackLog</h4>
+<b>Michel:</b><br>
+&emsp;&emsp; Banco mais robusto para testes futuros<br>
+&emsp;&emsp; Função gerar query<br>
+&emsp;&emsp; Função seleciona campos do BD<br>
+&emsp;&emsp; encerrar conexao<br>
+
+<b>Xiao:</b><br>
+&emsp;&emsp; Escolher interface grafica<br>
+&emsp;&emsp; Janela Vazia<br>
+&emsp;&emsp; Menu Superior<br>
+&emsp;&emsp; Check Box (left)<br>
+&emsp;&emsp; Tela de Visualização em tempo real (center)<br>
+&emsp;&emsp; Editor (rigth)<br>
+
+
+<b>André:</b><br>
+&emsp;&emsp; Gera Relatório em PDF<br>
+&emsp;&emsp; Tabela<br>
+&emsp;&emsp; Add Imagem<br>
+&emsp;&emsp; Add Header<br>
+&emsp;&emsp; Add Footer<br>
+
+
+<b>Gustavo:</b><br>
+&emsp;&emsp; Documentação<br>
+&emsp;&emsp; Relatório 6<br>
+&emsp;&emsp; Add BurnDownChart na wiki<br>
+&emsp;&emsp; Add protótipo de Tela<br>
+&emsp;&emsp; Ajustar Layout<br>
+
+<h3> Sprint #3 </h3>
+
+
 <a href="#contents">Back</a>
 </div>
 
