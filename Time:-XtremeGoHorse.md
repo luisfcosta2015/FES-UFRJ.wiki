@@ -99,6 +99,11 @@
     <td> 06/05 </td>
     <td>  -  </td>
   <tr>
+    <td> Reação 8</td>
+    <td>Foi discutido em sala sobre o papel dos testes e sobre como fazer. Também tivemos a visita de programadores de java para sanar nossas dúvidas. Sobre nosso sprint, foi concertado nosso banco de dados, para que ficasse mais uniforme e que não ouvesse conflito em etapas futuras. Foram realizas mais tarefas nas telas de cadastro e as conexões com o banco funcionam. Nosso modelo de banco de dados foi feito no DER do MysqlWorkbench para que ganhasse mais dinamismo nas etapas de modificação de tabelas e de relações.</td>
+    <td> 13/05 </td>
+    <td>  -  </td>
+  <tr>
 </table>
 
 
