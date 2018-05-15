@@ -238,6 +238,9 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <p align="justify"> Complementar para quem costuma usar eclipse:</p>
 <p align="justify"> http://code.makery.ch/library/javafx-8-tutorial/pt/part1/</p>
 
+<h2> Dynamic Reports </h2>
+<p align="justify"> Para a geração dos relatórios, o grupo usará o <ul><a href="http://www.dynamicreports.org/"> Dynamic Reports </a></ul>, uma biblioteca livre (<ul><a href="http://www.dynamicreports.org/license"> Licença LGPL </a></ul>) baseada no JasperReports, cujo diferencial é a capacidade de geração dinâmica de relatórios diretamente no código Java, de modo que toda lógica implementada no código pode alterar o visual do relatório em tempo de execução. Dessa forma, a customização do relatório pode ser feita pelo usuário através da UI.   
+
 <br>
 <h1> Parágrafos</h1>
 
