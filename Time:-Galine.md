@@ -227,7 +227,6 @@ necessário fazer uma sequencia de 3 comandos:
 qual branch que esta fazendo modificações de forma a ter pleno controle da onde esta
 realizando modificacoes. Ja usuarios de Linux precisam dar o comando “git branch” para ver a
 branch que está trablhando.</p>
-<br>
 </p>
 
 <h2> JavaFX </h2>
