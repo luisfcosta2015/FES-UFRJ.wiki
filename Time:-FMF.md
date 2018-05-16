@@ -59,3 +59,7 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 
 ![](https://image.ibb.co/dJwJvd/Sprint_Review_2_gr_fico.png)
 
+
+### Sprint 3
+## Burndown
+![](https://image.ibb.co/eXqefd/Sprint3brundown.png)
