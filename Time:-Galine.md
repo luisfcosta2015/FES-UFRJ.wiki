@@ -202,6 +202,10 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
     <a href="https://ibb.co/bAJr3c"><img src="https://preview.ibb.co/mxi29H/Relat_rio_Customiz_vel_1.png" alt="Relat_rio_Customiz_vel_1" border="0"></a>
 </div>
 
+<h1> Gráfico Burndown</h1>
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/grYwty/chart.png" alt="chart" border="0"></a>
+<p align="justify">      </p>
+
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
 <p align="center"> Tutorial de Git rápido: </p>
