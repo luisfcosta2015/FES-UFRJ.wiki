@@ -34,6 +34,7 @@
 <h2> Dficuldades </h2>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-github-"> GitHub </a></ul>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-javafx-"> JavaFX </a></ul>
+<ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-dynamic-reports-"> Dynamic Reports</a></ul>
 <h2> Lista de Entregáveis </h2>
 <table style="width:100%">
   <tr>
