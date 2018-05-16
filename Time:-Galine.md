@@ -170,7 +170,7 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 <h3> Rochas</h3>
 <ul><p align="justify">Negligenciar o projeto em prol de outras matérias</p></ul>
 <ul><p align="justify">Conhecimento de Banco de dados</p></ul>
-<ul><p align="justify">O que fazermos ser inutilizável </p></ul>
+<ul><p align="justify">O que fizermos ser inutilizável </p></ul>
 
 <h3> Âncora </h3>
 <ul><p align="justify">Java (falta prática com bibliotecas de teste, gráficas e outras necessárias para o projeto)</p></ul>
