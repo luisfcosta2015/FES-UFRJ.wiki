@@ -280,7 +280,49 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <p align="justify">
 A licença GNU/GPL 2 é uma versão de 1991 da Licença Pública Geral do GNU. Essa é uma licença  de software que oferece proteção dos direitos autorais ao autor do programa além de garantir as liberdades do usuário de executar o programa para qualquer propósito; de estudar o funcionamento do programa e alterá-lo como bem entender (acesso ao código-fonte é um pré-requisito para tanto); de redistribuir cópias do programa em qualquer meio ou mídia (inclusive cobrando um valor por esse ato) & a liberdade de distribuir cópias de suas versões modificadas para outros. Entretanto, qualquer cópia do programa ou obra baseada no programa programa deve também ser licenciada nos termos da GNU/GPL e conter avisos da modificação dos arquivos e datas das modificações. Além disso, é importante destacar que a licença GPL não provê garantia de qualquer tipo ao programa, sendo os riscos quanto à qualidade e desempenho do programa assumidos pelo usuário.
 </p>
+<h2> Reação da semana 21/05 - 23/05 </h2>
+
 <h2> Reação da semana 14/05 - 16/05 </h2>
+<h3 align="center">Sobre Teste</h3>
+
+<p align="justify">A aula do professor Eber, dia 14/05, nos deu como base algum dos conceitos mais importantes da área de testes:</p>
+<li>Verificação</li>
+<li>Validação</li>
+<li>Qualidade</li>
+<li>Test Driven Development (TEDD) </li>
+<li>Estratégia de Teste</li>
+<li>Teste de Unidade</li>
+<li>Teste de Integração</li>
+<li>Teste Alfa</li>
+<li>Teste Beta</li>
+<li>Teste de Integração</li>
+<li>Teste de Sistema</li>
+<p align="justify">E com isso seguimos para a Definição formal de Testes e para mais conceitos que são usados na prática de Testes:</p>
+<li>Caso de Teste</li>
+<li>Procedimento de Teste</li>
+<li>Oráculo de Teste</li>
+<li>Caso de Teste Positivo</li>
+<li>Caso de Teste Negativo</li>
+<p align="justify">Com esses conceitos em mente, na aula prática de quarta-feira foi debatido qual ferramenta de teste seria utilizada pela disciplina, com isso segue a pesquisa feita pelo grupo em JUnit (a principio ferramenta escolhida para teste) e algumas ferramentas pesquisadas para a confecção de Testes no front-end.</p>
+
+<h3> JUnit </h3>
+
+<p align="justify">JUnit, rudimentarmente falando, consiste em Testes de Unidade de Java, assim como o PyUnit serve para Python, Cutest para C. Testes de unidade, em geral, possui o foco de testar menor unidade do software por partes e é costumeiro que esses testes sejam feitos antes do produto estar terminado. A partir desse teste pode-se ter diferentes tipos de teste sendo feito: caminhos possíveis, condições de contorno, tratamentos de erros.</p>
+
+<p align="justify">Para fazer testes em unidade Java, de maneira simples, é preciso criar uma classe de Teste para o método específico, e nessa classe o programador irá criar diferentes funções para testar diferentes aspectos de um módulo. E isso, muitas vezes,é feito pelo método <code>assertEquals(esperado, resultadoReal)</code> esse método, que faz parte da classe Assert,  irá verificar se o resultado é de fato o esperado.</p>
+
+<p align="justify">Refêrencias:</p>
+<ul>https://stackoverflow.com/questions/8751553/how-to-write-a-unit-test - O passo a passo explicado de forma resumida sobre como montar um teste</ul>
+<ul>https://www.devmedia.com.br/junit-tutorial/1432 e https://www.tutorialspoint.com/junit/junit_test_framework.htm - Contribuiram para o entendimento geral do conceito de testes </ul>
+<ul>http://www.vogella.com/tutorials/JUnit/article.html - um tutorial melhor explicado e mais extenso sobre como criar um teste de fato</ul>
+
+<h3> Teste de Interface (sem o usuário) </h3>
+
+<p align="justify">Como sugerido por um dos especialistas em Java, como opção para testes de Interface temos o Frologic (https://www.froglogic.com/squish/free-trial/), que serve para automatizar os testes e a ferramenta auxilia, pois com ela é capaz de gravar os testes gerados e revisar o passo a passo.</p>
+
+<p align="justify">Porém, existem as classes chamadas TestFX que foram feitas para teste de unidade de aplicações que usam JavaFX. Para esse caso, tais referências podem ser vistas: https://medium.com/@mglover/java-fx-testing-with-testfx-c3858b571320 que explica o passo a passo de como criar esse teste e uma refêrencia relevante é a wiki do gitHub do TestFX https://github.com/TestFX/TestFX/wiki/Getting-Started.</p> 
+
+<p align="justify">Além disso, também é possível fazer o teste do JavaFX a partir do próprio JUnit, pelo o JavaFX tratar de uma ferramenta MVC (model-view-controller), que pareceu mais complicado que o caso do TestFX, algumas referências seria: https://dzone.com/articles/junit-testing-spring-mvc-2 e https://krishnasblog.com/2013/02/21/junit-testing-of-spring-mvc-application-testing-frontend-using-selenium/.</p>
 
 <h2> Reação da semana 07/05 - 09/05 </h2>
 <p align="justify">
