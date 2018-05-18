@@ -35,6 +35,8 @@
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-github-"> GitHub </a></ul>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-javafx-"> JavaFX </a></ul>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-dynamic-reports-"> Dynamic Reports</a></ul>
+<ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-gr%C3%A1fico-burndown"> Burndown Charts</a></ul>
+
 <h2> Lista de Entregáveis </h2>
 <table style="width:100%">
   <tr>
@@ -133,10 +135,22 @@
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-rea%C3%A7%C3%A3o-da-semana-0705---0905-">Link</td>
   </tr>
   <tr> 
+    <td> Sprint/ </td>
+    <td> Diretório no repositório da Branch do time que irá indicar o andamento das sprints, deixando claro as erapas de Planejamento, revsão e retrospectiva </td>
+    <td> 16/05 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/tree/Galine/Sprint">Link</td>
+  </tr>
+  <tr> 
     <td> Reação 9 </td>
     <td> Parágrafo em relação ao que aconteceu na aula de 14/05-16/05 </td>
     <td> 20/05 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-1405---1605-">Link</td>
+  </tr>
+  <tr> 
+    <td> Sobre a Licença GPL2 </td>
+    <td> Parágrafo explicando a licença GPL2 </td>
+    <td> 18/05 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-sobre-a-licen%C3%A7a-gpl2-">Link</td>
   </tr>
 </table> 
 <br>
