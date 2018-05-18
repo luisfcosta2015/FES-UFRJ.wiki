@@ -173,6 +173,10 @@
 <div>
 <h2>Analisando o texto de um partido político,  podemos tentar entender e refletir sobre a questão de desenvolvimento de softwares por governos. Na visão deles claro. Mas faz sentido? </h2>
 
+Faz e não faz.Por um lado se temos algo público, fica explicito que tem que ser público, mas não necessariamente precisa ser de uso de todos do mundo inteiro e nem precisa ser compartilhado com todos como é feito.As pesquisas e operações da Petrobras por exemplo, é uma empresa pública, então vamos sair contando para todo mundo o que descobrimos e como realizamos as operações? Vejo um problema até de segurança nisso, o video expõe que contratos permitem que empresas tenham "Backdoors" e utilizem as informações adquiridas como bem entenderem, mas se é um problema de contrato, tem que fazer um contrato diferente, n precisa expor para todo mundo como é feito. Um outro exemplo seria a urna eletrônica, imagina se o código for aberto e todos souberem o que ela faz e como faz? Sem entrar no contexto da segurança atual da urna, com o código fica bem mais fácil quebrar e invadir o sistema.
+Existem coisas que são públicas mas não devem ser divulgadas para todos, o video pega exemplos que realmente poderiam ser estudados, com um software livre, todos poderiam saber exatamente o que o governo está fazendo, mas realmente queremos que todos, inclusive outros países, saibam tudo sobre nossos softwares?
+Talvez um solução que foi implementada em praticamente todos os outros setores seria uma agência reguladora, que controle a produção e utilização dos sistemas, que ajude nos contratos e previna qualquer exigência absurda ao adquirirem uma licença de uso.
+
 </div>
 
 
