@@ -181,6 +181,7 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 <ul><p align="justify">Apoio de especialistas na sala virtual</p></ul>
 <ul><p align="justify">Compreensão e auxilio do professor e das outras equipes</p></ul>
 
+
 <h3> Objetivo </h3>
 <ul><p align="justify">Entregar uma fatia vertical da nossa visão consistente com o escopo e tempo da disciplina</p></ul>
 <ul><p align="justify">Ter a wiki e uma documentação formal relevante</p></ul>
@@ -261,7 +262,10 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 
 <br>
 <h1> Parágrafos</h1>
-
+<h2> Sobre a Licença GPL2: </h2>
+<p align="justify">
+A licença GNU/GPL 2 é uma versão de 1991 da Licença Pública Geral do GNU. Essa é uma licença  de software que oferece proteção dos direitos autorais ao autor do programa além de garantir as liberdades do usuário de executar o programa para qualquer propósito; de estudar o funcionamento do programa e alterá-lo como bem entender (acesso ao código-fonte é um pré-requisito para tanto); de redistribuir cópias do programa em qualquer meio ou mídia (inclusive cobrando um valor por esse ato) & a liberdade de distribuir cópias de suas versões modificadas para outros. Entretanto, qualquer cópia do programa ou obra baseada no programa programa deve também ser licenciada nos termos da GNU/GPL e conter avisos da modificação dos arquivos e datas das modificações. Além disso, é importante destacar que a licença GPL não provê garantia de qualquer tipo ao programa, sendo os riscos quanto à qualidade e desempenho do programa assumidos pelo usuário.
+</p>
 <h2> Reação da semana 14/05 - 16/05 </h2>
 
 <h2> Reação da semana 07/05 - 09/05 </h2>
