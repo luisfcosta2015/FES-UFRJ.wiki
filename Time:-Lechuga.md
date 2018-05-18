@@ -170,6 +170,11 @@
 
 <a href="#contents">Back</a>
 </div>
+<div>
+<h2>Analisando o texto de um partido político,  podemos tentar entender e refletir sobre a questão de desenvolvimento de softwares por governos. Na visão deles claro. Mas faz sentido? </h2>
+
+</div>
+
 
 <div>
 <h3 id="tutorial">&emsp;&emsp; Tutorial de Instalação</h3>
