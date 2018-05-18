@@ -142,3 +142,112 @@ O padrão para registramos estas três atividades(Planejamento, Revisão e Retro
 * Neste momento existem times que estão conduzindo a "gestação" do projeto usando parto natural(sem complicações) e outros que irão precisar de uma cirurgia para o nascimento do projeto.
 
 * Como um dos desafios apresentados é relacionado com a linguegem Java e a conexão com o banco de dados, conforme a [planilha](https://docs.google.com/spreadsheets/d/1kMABrIV3ku2os6QUoY2hE8RJfxO1eEDsL8cThOhJdVs/edit?usp=sharing), vamos atacar este desafio com a parceria SouJava e FES2018 para realizar a cirugia.
+
+# Retropesctiva Maio
+
+* Relembrando: passamos pela definição de requisitos, análise, projeto e desenvolvimento até agora. 
+
+* Estamos quase chegando na parte de testes.
+
+* Segundo o calendário disponível(1) nós temos como período letivo: 12 de março de 2018 a 14 de julho de 2018.
+
+Desta forma, temos 8 Sprints até o final do nosso projeto sendo:
+
+Maio: 23 e 30
+
+Junho: 6, 13, 20 e 27
+
+Julho: 4,11
+
+* Vamos nos esforçar para trabalhar com os testes no mês de Junho. 
+
+* No último dia de aula, nós vamos ter uma apresentação de 10 minutos de todos os times como avaliação final. Para este momento, vocês podem usar todo o conteúdo que produzimos na wiki, slides, vídeos, fala e todos os demais recursos que considerem necessários. 
+
+* A missão dos times será: defender o produto final de software que vocês desenvolveram durante nossa jornada.
+
+* Vai ser o momento de vocês justificarem como chegaram na ilha dos coqueiros. Pretendo fazer uma transmissão ao vivo das apresentações num canal de divulgação(sobre softwares livres) na internet, caso todos os times estejam de acordo.
+
+* Como sugestão: Usem mais arte na wiki(Fotos, vídeos etc...), afinal fazer software também é uma arte.
+
+Manifesto do Artesanato de Software(2)
+
+Como aspirantes a verdadeiros Artesãos de Software, estamos ampliando as fronteiras da qualidade no desenvolvimento profissional de programas de computadores através da prática e ensinando outros a aprender nossa arte. Graças a esse trabalho, valorizamos:
+
+    Não apenas software em funcionamento, mas software de excelente qualidade
+    Não apenas responder a mudanças, mas agregar valor de forma constante e crescente
+    Não apenas indivíduos e suas interações, mas uma comunidade de profissionais
+    Não apenas a colaboração do cliente, mas parcerias produtivas
+
+
+
+
+(1)http://www.ccmn.ufrj.br/comunicacao/noticias/78-calend%C3%A1rio-acad%C3%AAmico-2018-gradua%C3%A7%C3%A3o 
+(2)http://artesaniadesoftware.com.br/
+
+# Licenças e Direitos Autorais:
+
+Como todos sabem, estamos desenvolvendo um software usando métodos ágeis. Todo software precisa de uma licença, caso contrário ele se torna um software privativo por definição, não permitindo a liberdade de acesso ao código fonte por outras pessoas. Para solucionar esta questão, precisamos inserir um licença em todos os softwares que estamos desenvolvendo.
+
+No ano de 2005, o Governo Federal licencia o seu primeiro software livre, seguindo as prerrogativas legais do país: a Lei do Direto Autoral(1), a Lei do Software(2) e a Resolução nº 58 do INPI(3). A solução ofertada por um ente público é de inventário de hardware e software chamado de Configurador Automático e Coletor de Informações Computacionais - Cacic, desenvolvido pela Empresa de Tecnologia e Informações da Previdência Social - Dataprev e lançado no 6ºFórum Internacional de Software Livre, na cidade de Porto Alegre, sob a segunda versão da Licença Pública Geral em português. O estudo sobre a Licença Pública Geral - GPL, realizado pela Fundação Getúlio Vargas(4), sinaliza que tal licença não afronta a Constituição Federal tampouco o ordenamento jurídico brasileiro. O estudo  mostra ainda que a licença pode ser utilizada com o devido amparo legal, inclusive para a  liberação de softwares desenvolvidos pelo setor público.
+
+Em função da legislação corrente, sabe-se que o software desenvolvido por instituições de direito público é por natureza um bem público. A  união da premissa de que o software é um bem público com a percepção de que a disponibilização(amparada pela lei) de um software pelo setor público extrapola o universo do código livre estabeleceu a primeira base para o conceito de software público, cujo mote principal é a manifestação do interesse público por determinada solução. A experiência do software público no âmbito do governo federal sustentou as primeiras premissas básicas para a formulação do modelo, sendo elas:o produto(software), os serviços associados, a prestação de serviços e gestão da colaboração. 
+
+De inicío nos serve como modelo o licenciamento do software público I-educar, que contém a a licença GNU/GPL 2."É uma versão de 1991 da Licença Pública Geral do GNU. Essa é uma licença de software que oferece proteção dos direitos autorais ao autor do programa além de garantir as liberdades do usuário de executar o programa para qualquer propósito; de estudar o funcionamento do programa e alterá-lo como bem entender (acesso ao código-fonte é um pré-requisito para tanto); de redistribuir cópias do programa em qualquer meio ou mídia (inclusive cobrando um valor por esse ato) & a liberdade de distribuir cópias de suas versões modificadas para outros. Entretanto, qualquer cópia do programa ou obra baseada no programa programa deve também ser licenciada nos termos da GNU/GPL e conter avisos da modificação dos arquivos e datas das modificações. Além disso, é importante destacar que a licença GPL não provê garantia de qualquer tipo ao programa, sendo os riscos quanto à qualidade e desempenho do programa assumidos pelo usuário.(Texo by Galine)"
+
+Podemos encontrar as seguintes informações dentro dos arquivos disponibilizados no repositório oficial do i-Educar no Github:
+
+"Todos os arquivos da pasta Core vem com um cabeçalho desse tipo:
+"/**
+* i-Educar - Sistema de gestão escolar
+*
+* Copyright (C) 2006 Prefeitura Municipal de Itajaí
+* <ctima@itajai.sc.gov.br>
+*
+* Este programa é software livre; você pode redistribuí-lo e/ou modificá-lo
+* sob os termos da Licença Pública Geral GNU conforme publicada pela Free
+* Software Foundation; tanto a versão 2 da Licença, como (a seu critério)
+* qualquer versão posterior.
+*
+* Este programa é distribuí­do na expectativa de que seja útil, porém, SEM
+* NENHUMA GARANTIA; nem mesmo a garantia implí­cita de COMERCIABILIDADE OU
+* ADEQUAÇÃO A UMA FINALIDADE ESPECÍFICA. Consulte a Licença Pública Geral
+* do GNU para mais detalhes.
+*
+* Você deve ter recebido uma cópia da Licença Pública Geral do GNU junto
+* com este programa; se não, escreva para a Free Software Foundation, Inc., no
+* endereço 59 Temple Street, Suite 330, Boston, MA 02111-1307 USA.
+*
+* @author Eriksen Costa Paixão <eriksen.paixao_bs@cobra.com.br>
+* @category i-Educar
+* @license @@license@@
+* @package Core_View
+* @since Arquivo disponível desde a versão 1.1.0
+* @version $Id$
+*/" 
+
+***Trecho localizado pelo membro do time Galine***
+
+Podemos verificar que ele foi desenvolvido originalmente pela prefeitura de Itajaí [ Copyright (C) 2006 Prefeitura Municipal de Itajaí <ctima@itajai.sc.gov.br> ] e disponibilizado sob a segunda versão da Licença Pública Geral em português. Também podemos observar que esta licença permitiu que o desenvolvimento do software continuasse a acontecer independente da Prefeitura de Itajaí e hoje conta com centenas ou milhares(5) de colaboradores. Um deles é EriKsen Costa que escreveu sua autoria(direito autoral) no arquivo em questão [ @author Eriksen Costa Paixão <eriksen.paixao_bs@cobra.com.br>. ] Sendo assim, desde a disponibilização do I-Educar em 2009 ele segue permitindo que várias pessoas possam executar, estudar, redistribuir e distribuir cópias modificadas.
+
+As quatro liberdades essenciais de um software livre, sendo a Free Software Foundation são(6):
+
+Um programa é software livre se os usuários possuem as quatro liberdades essenciais: [1]
+
+    A liberdade de executar o programa como você desejar, para qualquer propósito (liberdade 0).
+    A liberdade de estudar como o programa funciona, e adaptá-lo às suas necessidades (liberdade 1). Para tanto, acesso ao código-fonte é um pré-requisito.
+    A liberdade de redistribuir cópias de modo que você possa ajudar outros (liberdade 2).
+    A liberdade de distribuir cópias de suas versões modificadas a outros (liberdade 3). Desta forma, você pode dar a toda comunidade a chance de beneficiar de suas mudanças. Para tanto, acesso ao código-fonte é um pré-requisito.
+
+(1) http://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+
+(2) http://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+
+(3) http://www.inpi.gov.br/sobre/legislacao-1/normas_auditoria_final_15_3_2013_c.pdf
+
+(4) http://bibliotecadigital.fgv.br/dspace/handle/10438/2673
+
+(5) difícil ter uma precisão do número de pessoas que usam o determinado software com uma licença livre.
+
+(6) https://www.gnu.org/philosophy/free-sw.pt-br.html  
+
+Com estes elementos, todos os times já podem colocar como tarefa em seu backlog uma estimativa de tempo de 1 hora para pesquisar e inserir os direitos autorais e a licença de toda a produção desenvolvidas por vocês.
