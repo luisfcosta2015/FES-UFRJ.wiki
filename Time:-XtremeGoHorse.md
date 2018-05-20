@@ -194,7 +194,7 @@
 
   <tr>
     <td>4.3</td>
-    <td>Sequência de respostas : <code> y [uma_boa_senha] y n y y </code> /td>
+    <td>Sequência de respostas : <code> y [uma_boa_senha] y n y y </code> </td>
   </tr>
 
   <tr>
@@ -218,7 +218,7 @@
   <tr>
     <tr>
     <td>4.7</td>
-    <td>Dar acesso total ao usuário para a base de dados dele : <code> GRANT ALL PRIVILEGES ON merenda.* TO 'secretaria'@'localhost'; </code> </hr> <code> FLUSH PRIVILEGES; </code></td>
+    <td>Dar acesso total ao usuário para a base de dados dele : <code> GRANT ALL PRIVILEGES ON merenda.* TO 'secretaria'@'localhost'; </code> \n <code> FLUSH PRIVILEGES; </code></td>
   </tr>
 
   <tr>
