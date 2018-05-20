@@ -218,7 +218,7 @@
   <tr>
     <tr>
     <td>4.7</td>
-    <td>Dar acesso total ao usuário para a base de dados dele : <code> GRANT ALL PRIVILEGES ON merenda.* TO 'secretaria'@'localhost'; </code> <code> FLUSH PRIVILEGES; </code></td>
+    <td>Dar acesso total ao usuário para a base de dados dele : <code> GRANT ALL PRIVILEGES ON merenda.* TO 'secretaria'@'localhost'; </code> </hr> <code> FLUSH PRIVILEGES; </code></td>
   </tr>
 
   <tr>
