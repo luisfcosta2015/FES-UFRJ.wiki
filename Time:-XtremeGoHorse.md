@@ -161,26 +161,71 @@
     <th>Passo</th>
     <th>Ação</th>
   </tr>
+
   <tr>
     <td>1</td>
     <td>Instalar o GIT, Netbeans e o JDK na sua máquina</td>
   </tr>
+
   <tr>
     <td>2</td>
     <td>No seu terminal, numa pasta que você queira salvar o projeto, digite: <code> git clone https://github.com/luisfcosta2015/FES-UFRJ </code> </td>
   </tr>
+
   <tr>
     <td>3</td>
     <td>Para mudar o branch para do XtremeGoHorse, use o seguinte comando: <code> git fetch && git checkout XtremeGoHorse </code> </td>
   </tr>
+
   <tr>
     <td>4</td>
     <td>Instale o mysql-workbench e configure o banco</td>
   </tr>
+
+  <tr>
+    <td>4.1</td>
+    <td>Depois de instalado e rodando verificado por : <code> systemctl status mariadb </code></td>
+  </tr>
+
+  <tr>
+    <td>4.2</td>
+    <td>Execute o seguinte comando : <code> mysql_secure_installation </code></td>
+  </tr>
+
+  <tr>
+    <td>4.3</td>
+    <td>Sequência de respostas : <code> y [uma_boa_senha] y n y y </code> /td>
+  </tr>
+
+  <tr>
+    <tr>
+    <td>4.4</td>
+    <td>Agora, entrar pela primeira vez como root : <code> mysql -u root -p  </code></td>
+  </tr>
+
+  <tr>
+    <tr>
+    <td>4.5</td>
+    <td>Criar usuário específico para o projeto : <code> CREATE USER 'secretaria'@'localhost' IDENTIFIED BY 'uma_boa_senha'; </code></td>
+  </tr>
+
+  <tr>
+    <tr>
+    <td>4.6</td>
+    <td>Criar a base de dados : <code> CREATE SCHEMA IF NOT EXISTS `merenda` DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci ; </code></td>
+  </tr>
+
+  <tr>
+    <tr>
+    <td>4.7</td>
+    <td>Dar acesso total ao usuário para a base de dados dele : <code> GRANT ALL PRIVILEGES ON merenda.* TO 'secretaria'@'localhost'; </code> <code> FLUSH PRIVILEGES; </code></td>
+  </tr>
+
   <tr>
     <td>5</td>
     <td>Antes de commitar, verifique seu branch com: <code> git fetch && git pull origin XtremeGoHorse </code> </td>
   </tr>
+
   <tr>
     <td>6</td>
     <td>Para enviar, use o comando: <code> git push -u origin XtremeGoHorse </code> </td>
