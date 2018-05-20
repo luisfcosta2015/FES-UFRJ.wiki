@@ -8,7 +8,6 @@
 <p align="justify"> O grupo XtremeGoHorse, conhecido pela sua sigla XGH foi formado por 4 alunos da disciplina de Fundamentos da Engenharia de Software, do período de 2018.1.</p>
 <p align="justify"> Seus membros tem como meta aprender as tecnologias de desenvolvimento ágil e as usar para desenvolver as tarefas da matéria. Porém, como segunda opção caso a meta de errado, eles podem sempre recorrer ao método XtremeGoHourse de produção, pois nada é mais veloz.</p>
 <p align="justify"> No momento, usamos nosso<a href="https://trello.com/b/Bs6L98UC/xtremegohorse"> Trello</a> como a principalforma de manter o grupo organizado, bem como mantemos o contatopelo Telegram do grupo.</p>
-<p> A filosofia que move o grupo pode ser encontrada em <a href="http://sou.gohorseprocess.com.br/extreme-go-horse-xgh/">Extreme Go Horse.</p>
 
 <h2> Equipe XGH </h2>
 <ul> André Cordeiro Santos - <a href="https://github.com/andrecsq"> GitHub </a></ul>
