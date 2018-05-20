@@ -104,7 +104,13 @@
     <td> 13/05 </td>
     <td>  -  </td>
   <tr>
-</table>
+  <tr>
+    <td> Reação 9</td>
+    <td>Em sala foi continuada a visão sobre a importancia dos testes durante a criação de softwares. Falamos sobre os testes experimentais e emṕíricos, casos de teste (caixas pretas e brancas), particionamento e análise do valor limite. Continuamos o desenvolvimento do software merenda,  mantendo os encontros de domingo e a análise semanal. Para um grupo que os membros não se conheciam no início da matéria, o grupo tem conseguido manter bem a comunicação e o senso de divisão das tarefas.</td>
+    <td> 20/05 </td>
+    <td>  -  </td>
+  <tr>    
+  </tr></table>
 
 
 <h2> Lista de Power Ups! </h2>
@@ -153,8 +159,28 @@
     <td>3</td>
     <td>A secretaria de educação cadastra o que pode ser comprado pelas escolas.</td>
   </tr>
+  <tr>
+    <td>4</td>
+    <td>A secretaria de educação deve acompanhar a situação das escolas, sem modificar os dados.</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Os itens que sobrarem do mês, devem ser incluidos na tabela de alimentos do mês seguinte.</td>
  </table>
- 
+  <tr>
+    <td> Reação 9</td>
+    <td>Em sala foi continuada a visão sobre a importancia dos testes durante a criação de softwares. Falamos sobre os testes experimentais e emṕíricos, casos de teste (caixas pretas e brancas), particionamento e análise do valor limite. Continuamos o desenvolvimento do software merenda,  mantendo os encontros de domingo e a análise semanal. Para um grupo que os membros não se conheciam no início da matéria, o grupo tem conseguido manter bem a comunicação e o senso de divisão das tarefas.</td>
+    <td> 20/05 </td>
+    <td>  -  </td>
+  <tr>    
+  <tr>
+    <td>4</td>
+    <td>A secretaria de educação deve acompanhar a situação das escolas, sem modificar os dados.</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Os itens que sobrarem do mês, devem ser incluidos na tabela de alimentos do mês seguinte.</td>
+  </tr> 
  <h2>Tutorial de instação</h2>
 <table style="width:100%">
   <tr>
