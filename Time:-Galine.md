@@ -34,6 +34,7 @@
 <h2> Dficuldades </h2>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-github-"> GitHub </a></ul>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-javafx-"> JavaFX </a></ul>
+<ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-javafxscenebuilder-">JavaFX/SceneBuilder </a></ul>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-dynamic-reports-"> Dynamic Reports</a></ul>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-gr%C3%A1fico-burndown"> Burndown Charts</a></ul>
 
@@ -262,6 +263,16 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <p align="justify">https://docs.oracle.com/javase/8/javafx/get-started-tutorial/get_start_apps.htm</p>
 <p align="justify"> Complementar para quem costuma usar eclipse:</p>
 <p align="justify"> http://code.makery.ch/library/javafx-8-tutorial/pt/part1/</p>
+
+<h2> JavaFX/SceneBuilder </h2> 
+<p align="justify">Após começar de fato o desenvolvimento da interface com JavaFX foram encontrados diversas “pedras”. Uma delas foi o descobrimento de uma ferramenta chamada “Scenebuilder”, a princípio oferecida pela própria Oracle, que tinha o intuito de facilitar o desenvolvimento, porém foi um empecilho no início, dado que era necessário entender como a ferramenta funcionava, que gastou ao desenvolvedor 4 horas a mais do e esperada na sprint. Além disso, depois de um tempo se acostumado com a interface, foi descoberto, por meio de mais pesquisas, que atualmente é usado o Gluon Scenebuilder (http://gluonhq.com/), uma vez que o oferecido pela oracle era limitado em certo aspectos. Dessa forma, até migrar a página para uma nova ferramenta, gerou mais um gasto de tempo não previsto.</p>
+<p align="justify">Com essas dificuldades iniciais apontadas, foram, então, enfrentadas algumas outras “rochas” no momento do desenvolvimento. Uma delas foi a questão das “Pane”, no caso do nosso projeto, o jeito mais simples que o desenvolvedor encontrou foi fazer o esquema, em ambas as páginas, foi usar uma “Border Pane” como fundo mais geral, pois possibilita o uso em separado de bordas: “top” (onde fica o titulo da página, por exemplo), “right”, “left”, “bottom” (que serviram como margens), e o “center” (local em que colocamos o conteúdo de fato da página). E quem em cada borda dessa era necessário adicionar uma nova “Pane” de forma a eu poder incluir os componentes que eu quisesse (como botões, textos e afins).</p>
+<p align="justify">Após isso, algumas etapas foram indo mais tranquilamente, como o uso de “Label” para o um titulo, a geração e customização de botões e ações dos botões. Entretanto, no momento de desenvolver a página em que o usuário iria escolher as definições para o formulário uma grande rocha foi encontrada. Pois, o uso do Menu dropdown não é nada intuitivo. De início o desenvolvedor tentou utilizar o “Menu Buttom”, porém esse componente não possuía nenhum método simples que retornasse o item o selecionado pelo usuário (o que gastou um tempo considerável de pesquisa), assim, apoś a ajuda dos integrantes do grupo Gaara vs. Rocklee.wmv, que nos enviaram um material que ensinava como fazer exatamente o que o grupo estava buscando, porém como componente “Choice Box”, dessa forma, mudamos o componente para “Choice box” conseguindo prosseguir com o fluxo do desenvolvimento.</p>
+<p align="justify">Algumas das referências que usamos ao longo de todo esse processo pode ser vista em:
+<li>https://www.youtube.com/watch?v=MUw7MHIibBc</li>
+<li>https://www.youtube.com/watch?v=K3CenJ2bMok</li>
+<li>https://www.youtube.com/watch?v=Z1W4E2d4Yxo</li>
+</p>
 
 <h2> Dynamic Reports </h2>
 <p align="justify"> Para a geração dos relatórios, o grupo usará o <a href="http://www.dynamicreports.org/"> Dynamic Reports </a>, uma biblioteca livre (<a href="http://www.dynamicreports.org/license"> Licença LGPL </a>) baseada no JasperReports, cujo diferencial é a capacidade de geração dinâmica de relatórios diretamente no código Java, de modo que toda lógica implementada no código pode alterar o visual do relatório em tempo de execução. Dessa forma, a customização do relatório pode ser feita pelo usuário através da UI.   
