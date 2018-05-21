@@ -279,8 +279,10 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <a href=http://www.dynamicreports.org/examples/adhoccustomizerreport">Exemplo 2</a>
 </div>
 
-
-<br>
+<h2> Como restaurar o Banco de Dados </h2> 
+<p align="justify"> Nos foi fornecido pelo time de desenvolvimento do i-educar um <i>Dump</i>  do Banco de Dados da própria plataforma para que pudessemos desenvolver com uma referência real das tabelas do projeto. Um <i>Dump</i> de Banco de Dados é um arquivo texto contendo comandos SQL que, quando alimentados ao SGDB, irão recrear o banco no mesmo  estado do instante no qual o <i>Dump</i> foi criado.</p>
+<p align="justify"> O SGDB usado pelo i-educar é PostgreSQL 
+<br> 
 <h1> Parágrafos</h1>
 <h2> Sobre a Licença GPL2: </h2>
 <p align="justify">
