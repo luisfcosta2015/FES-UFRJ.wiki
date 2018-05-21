@@ -31,6 +31,12 @@
 :star2: Médio 
 :stars: Alto
 
+<h1> Andamento das Sprints - Gráfico Burndown</h1>
+<div align="center">
+    <a href="https://imgbb.com/"><img src="https://image.ibb.co/grYwty/chart.png" alt="chart" border="0"></a>
+</div>
+<p align="justify">      </p>
+
 <h2> Dficuldades </h2>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-github-"> GitHub </a></ul>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-javafx-"> JavaFX </a></ul>
@@ -224,10 +230,6 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 <div align="center">
     <a href="https://ibb.co/bAJr3c"><img src="https://preview.ibb.co/mxi29H/Relat_rio_Customiz_vel_1.png" alt="Relat_rio_Customiz_vel_1" border="0"></a>
 </div>
-
-<h1> Gráfico Burndown</h1>
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/grYwty/chart.png" alt="chart" border="0"></a>
-<p align="justify">      </p>
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
