@@ -37,6 +37,7 @@
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-javafxscenebuilder-">JavaFX/SceneBuilder </a></ul>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-dynamic-reports-"> Dynamic Reports</a></ul>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-gr%C3%A1fico-burndown"> Burndown Charts</a></ul>
+<ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-como-restaurar-o-banco-de-dados-"> Restaurar o Banco De dados</a></ul>
 
 <h2> Lista de Entregáveis </h2>
 <table style="width:100%">
