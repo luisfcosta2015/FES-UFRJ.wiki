@@ -279,9 +279,19 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <a href=http://www.dynamicreports.org/examples/adhoccustomizerreport">Exemplo 2</a>
 </div>
 
-<h2> Como restaurar o Banco de Dados </h2> 
-<p align="justify"> Nos foi fornecido pelo time de desenvolvimento do i-educar um <i>Dump</i>  do Banco de Dados da própria plataforma para que pudessemos desenvolver com uma referência real das tabelas do projeto. Um <i>Dump</i> de Banco de Dados é um arquivo texto contendo comandos SQL que, quando alimentados ao SGDB, irão recrear o banco no mesmo  estado do instante no qual o <i>Dump</i> foi criado.</p>
-<p align="justify"> O SGDB usado pelo i-educar é PostgreSQL 
+
+<h2> Como restaurar o Banco de Dados </h2>
+<p align="justify"> Nos foi fornecido pelo time de desenvolvimento do i-educar um <i>Dump</i>  do Banco de Dados da própria plataforma para que pudessemos desenvolver
+                    com uma referência real das tabelas do projeto. Um <i>Dump</i> de Banco de Dados é um arquivo texto contendo comandos SQL que,
+                    quando alimentados ao SGDB, irão recrear o banco no mesmo  estado do instante no qual o <i>Dump</i> foi criado.
+</p>
+<p align="justify"> O SGDB usado pelo i-educar é PostgreSQL, logo para restaurar o <i>Dump</i> é necessário ter o Sistema instalado em sua máquina. Em distribuições GNU/Linux uma versão do
+                    PostgreSQL provavelmente estará disponível em seu Gerenciador de Pacotes. Usuários de Windows, infelizmente terão que usar seu mecanismo de busca favorito para descobrir como instalar.
+                    Para instalar o pacote <bold>psql</bold> em distribuições baseadas em Debian (Ubuntu, Linux Mint etc):
+</p>
+<p align="justify"> <code>sudo apt install postgresql-client-common</code> </p>
+<p align="justify">E o tutorial acaba aqui porque eu sou uma derrota.</p>
+
 <br> 
 <h1> Parágrafos</h1>
 <h2> Sobre a Licença GPL2: </h2>
