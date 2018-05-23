@@ -248,8 +248,21 @@
 
   <tr>
     <td>5</td>
-    <td>Antes de commitar, verifique seu branch com: <code> git fetch && git pull origin XtremeGoHorse </code> </td>
+    <td>Antes de commitar : </td>
   </tr>
+
+
+ <tr>
+    <td> 5.1 </td>
+    <td>Verifique seu branch com : <code> git fetch && git pull origin XtremeGoHorse </code> </td>
+  </tr>
+
+ <tr>
+    <td> 5.2 </td>
+    <td>E retire o arquivo de configuração do projeto do NetBeans : <code> git checkout -- Merenda/nbproject/private/private.properties </code> </td>
+  </tr>
+
+
 
   <tr>
     <td>6</td>
