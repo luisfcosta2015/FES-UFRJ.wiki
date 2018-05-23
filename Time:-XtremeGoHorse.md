@@ -259,8 +259,7 @@
 
  <tr>
     <td> 5.2 </td>
-    <td>E retire o arquivo de configuração do projeto do NetBeans : <code> git checkout -- Merenda/nbproject/private/private.properties </code> </td>
-    <td>E retire o arquivo de configuração do projeto do NetBeans : <code> git checkout -- Merenda/nbproject/private/private.xml </code> </td>
+    <td>E retire o arquivo de configuração do projeto do NetBeans : <code> git checkout -- Merenda/nbproject/private/private.properties </code> </br> <code> git checkout -- Merenda/nbproject/private/private.xml </code> </td>
   </tr>
 
 
