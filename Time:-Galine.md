@@ -35,7 +35,7 @@
 <div align="center">
     <a href="https://imgbb.com/"><img src="https://image.ibb.co/grYwty/chart.png" alt="chart" border="0"></a>
 </div>
-<p align="justify">      </p>
+<p align="justify">O gráfico indica a quantidade de horas estimadas que deveriam ser trabalhadas durante a sprint (em rosa) e quanto realmente foi trabalhado (em verde). As datas indicam o início de cada sprint.</p>
 
 <h2> Dficuldades </h2>
 <ul><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-github-"> GitHub </a></ul>
