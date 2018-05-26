@@ -162,8 +162,14 @@
   <tr>
     <td> Reação 10</td>
     <td> Parágrafo em relação ao que aconteceu na aula de 21/05-23/05 </td>
-    <td> 28/ 05 </td>
+    <td> 28/05 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-rea%C3%A7%C3%A3o-da-semana-2105---2305-">Link</a> </td>
+  </tr>
+  <tr>
+    <td> Reação 11</td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 28/05-30/05 </td>
+    <td> 04/06 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-rea%C3%A7%C3%A3o-da-semana-2805---3005-">Link</a> </td>
   </tr>
 </table> 
 <br>
@@ -311,7 +317,18 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <p align="justify">
 A licença GNU/GPL 2 é uma versão de 1991 da Licença Pública Geral do GNU. Essa é uma licença  de software que oferece proteção dos direitos autorais ao autor do programa além de garantir as liberdades do usuário de executar o programa para qualquer propósito; de estudar o funcionamento do programa e alterá-lo como bem entender (acesso ao código-fonte é um pré-requisito para tanto); de redistribuir cópias do programa em qualquer meio ou mídia (inclusive cobrando um valor por esse ato) & a liberdade de distribuir cópias de suas versões modificadas para outros. Entretanto, qualquer cópia do programa ou obra baseada no programa programa deve também ser licenciada nos termos da GNU/GPL e conter avisos da modificação dos arquivos e datas das modificações. Além disso, é importante destacar que a licença GPL não provê garantia de qualquer tipo ao programa, sendo os riscos quanto à qualidade e desempenho do programa assumidos pelo usuário.
 </p>
+<h2> Reação da semana 28/05 - 30/05 </h2>
+<p align="justify"></p>
+
 <h2> Reação da semana 21/05 - 23/05 </h2>
+<p align="justify">Na aula de segunda-feira, 21/05, o foco maior foi no entendimento de verificação caixa branca. Com isso, nos foi introduzido os diferentes tipos que o teste caixa branca possui:</p>
+<li>Cobertura de Comandos</li>
+<li>Caminho básico</li>
+<li>Fluxo de dados</li>
+<li>Loops</li>
+<p align="justify">Entretanto, devido ao tempo curto, na aula nos aprofundamos em Cobertura de Comandos e Caminho básico. Assim, a partir da exposição do professor Eber pode-se concluir que a Cobertura de Comandos não é nada efetiva, dado que é testado se o comando foi executado pelo menos uma vez; e o Teste do caminho básico, onde foram apresentados alguns conceitos: Grafo de Controle, Caminho independente, Complexidade Ciclomática. E além disso, foi nos dado um roteiro de como derivar os casos de de teste.</p>
+<p align="justify">Em complemento a isso, no início da aula, o Professor Eber deu uma breve explicação sobre a diferença entre o teste de Regressão o teste de Fumaça, dado que o de regressão era demorado e custoso computacionalmente, surgiu, então, o teste de Fumaça que pode ser feito diariamente para checar se tudo que foi feito no dia anterior continua funcionando.</p>
+<p align="justify">Já na aula de quarta foram feita as três etapas da Sprint a retrospectiva, revisão, e planejamento, que pode ser acompanhado com mais detalhe no <a href="https://github.com/luisfcosta2015/FES-UFRJ/tree/Galine/Sprint">repositório da equipe</a>. Porém, devido a greve dos caminhoneiros, alguns membros da equipe não puderam estar presente e a revisão com o cliente fora comprometida.  </p>
 
 <h2> Reação da semana 14/05 - 16/05 </h2>
 <h3 align="center">Sobre Teste</h3>
