@@ -166,6 +166,14 @@
 			<td>Relatório 7: Aula 07/05 e Sprint 4</td>
 			<td><a href="https://www.canva.com/design/DAC3b3Txf6Q/kQPEczfDkOBVNbG_GlRtUg/view?utm_content=DAC3b3Txf6Q&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
+                 <tr>
+			<td>Relatório 8: Aula 14/05 e Sprint 5</td>
+			<td><a href="https://www.canva.com/design/DAC49p1dWf4/xEm9S1ep3yysXfF5AGSkog/view?utm_content=DAC49p1dWf4&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+		</tr>
+                 <tr>
+			<td>Relatório 9: Aula 21/05 e Sprint 6</td>
+			<td><a href="https://www.canva.com/design/DAC49sqqGaE/dkwczyO-CvUKJXjLaOtp0Q/view?utm_content=DAC49sqqGaE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+		</tr>
 	</table>
 
 <a href="#contents">Back</a>
