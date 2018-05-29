@@ -251,3 +251,65 @@ Um programa é software livre se os usuários possuem as quatro liberdades essen
 (6) https://www.gnu.org/philosophy/free-sw.pt-br.html  
 
 Com estes elementos, todos os times já podem colocar como tarefa em seu backlog uma estimativa de tempo de 1 hora para pesquisar e inserir os direitos autorais e a licença de toda a produção desenvolvidas por vocês.
+
+## HackComb - Hackeando o combustível - 29 de maio de 2018
+
+****Aviso inicial urgente********
+
+Eu consegui com um amigo - Que é o dono da empresa de desenvolvimento de softwares Helabs - o uso do espaço inteiro da empresa de 9h as 17h para realizarmos nossa atividade. A Helabs é uma empresa grande que só trabalha com desenvolvimento de softwares usando métodos ágeis e trabalho remoto na maior parte do tempo. A empresa antende grandes clientes como Espn, tem uma sede totalmente inovadora(salas abertas, vista para o mar, freezer de cerveja, cafeteria, piscina de bolas e um ambiente totalmente decorado. 
+
+Eu acho que vale muito a pena todos vocês avaliarem a possibilidade de ir trabalhar junto comigo lá amanhã. Seria uma experiência incrível para vocês conhecerem a empresa e ainda realizar nossa atividade por lá. Eu pago a pizza na hora do almoço. Vou entender se alguém tiver dificuldades para ir, mas é uma oportunidade única.
+
+Informações da empresa e endereço: https://helabs.com/
+
+Fotos: encurtador.com.br/eCHK0
+
+HackComb - Hackeando o combustível
+
+O nome deste evento é uma adaptação em um formato bem menor de dois conceitos: Hackathon[1] e Game Jam[2]. É também uma brincadeira com relação a falta de combustíveis em nosso páis. O fato de não existir combustível nos postos, gerou uma greve da faculdade e nos possibilitou usar combustível novo em nosso projeto da disciplina. O que era uma âncora, virou vento favorável e agora é o momento de aplicarmos de forma intensa nossa energia usando o tempo em nosso favor.
+
+Para isso, vamos usar a técnica "pomodoro"[3] para separar atividades em 15min ou 30min. A proposta da nossa atividade é assim planejada(mas que pode mudar):
+
+9:00h as 9:30h - Hangout de abertura, com instruções sobre como vamos trabalhar como um "come come de tarefas"
+
+9:30h as 10:00h - Organização das tarefas: wiki, reações, formatação, visualização de issues, use de pull request, uso do projeto integrado com Git
+
+10:00h as 10:15h - Hangout sobre como andam os trabalhos
+
+10:15h as 10:30h - Usar a wiki para documentar a atividade dos pomodoros
+
+10:30h as 10:45h - Intervalo
+
+10:45h as 11:15h - Executar tarefas Issues
+
+11:15h as 11:30h - Hangout sobre como andam os trabalhos
+
+11:30h as 12:00h - Preparar prioridades times(Sprint Backlog atual)
+
+12:00h as 14:00h - almoço
+
+14:00h as 14:30h - Executar backlog
+
+14:30h as 14:45h - Hangout sobre como andam os trabalhos
+
+14:45h as 15:00 - Hangout entre times - Assunto testes: um time vai ajudar ao outro como executar testes
+
+15:00h as 15:30h - Executar backlog
+
+15:30h as 15:45 - Hangout entre times - Assunto Livre: aqui um time ajuda o outro com qualquer assunto
+
+15:45h as 16:00h - Hangout de encerramento e balanço da operação "Hackeando o combustível"      
+
+Em nossa adaptação não será possível ter como produto final o software desenvolvido. Mas vamos poder evoluir bastante, ter contato com uma experiência de trabalho remoto, pair programing, trabalho remoto, trabalho em equipes, gerenciamento de issues no GitHub, tirar o atraso e ainda ganhar 1 ponto extra na matéria. 
+
+Para ganhar o ponto, os participantes devem participar em tempo integral das atividades. Aqueles que não ficarem desde o início até o final, podem participar mas não ganham o ponto ao final da atividade.
+
+Avisem aos pais, irmãos namorado(a)s, amigo(a)s que você estarão ocupados durante este tempo com uma atividade extra curricular não menos importante do que um dia de aula normal
+
+[1]https://www.significados.com.br/hackathon/
+
+[2]http://www.redebrasilatual.com.br/saude/2018/04/women-game-jam-traz-visibilidade-das-mulheres-no-desenvolvimento-de-jogos
+
+[2]https://www.sympla.com.br/epic-game-jam---rio-de-janeiro__127048
+
+[3]https://pt.wikipedia.org/wiki/T%C3%A9cnica_pomodoro
