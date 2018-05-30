@@ -176,3 +176,11 @@ Novamente, nossa âncora permanece fincada ao solo dos problemas. Embora tenha t
 Embora tenhamos *commitado* a base do nosso projeto em Spring, não desenvolvemos nenhuma interface e nenhuma linha de código próprio, conjunto a isso não trouxemos nada que pode ser considerado entregável para a aula. Aqui, hoje, utilizamos o tempo para tentar tirar um pouco do atraso passado, acrescentando alguns textos que estavam pendentes e montando nosso *Sailboat*. Nosso planejamento para a Sprint #3 é conseguir alcançar os grupos mais adiantados e tentar, no mínimo, compensar de alguma forma todo o nosso atraso nos *Deliverables*, concluindo algumas de nossas histórias e subindo nosso banco de dados.
 
 -Daniel.
+
+### HackComb 30/05
+Hackeando o combustível
+
+* Organização das tarefas: Leitura de issues e Pesquisa sobre Pull Request : https://www.atlassian.com/git/tutorials/making-a-pull-request<br>
+Através de uma visão geral das issues propostas para o HackComb traz-se um plano para o trabalho do dia, uma noção da figura do trabalho. Depois, sobre o PullRequest fez-se uma pesquisa sobre a possibilidade de uso desta ferramenta para o trabalho do dia.<br>
+Como foi usado desde o início um modelo onde os alunos tem acesso completo ao serviço do github, não faz sentido partir para PullRequest, já que essa estratégia define fluxos de trabalho separados entre a comunidade. Mas é importante ler as páginas de tutorial do Atlassian, exemplificadas pela página acima.
+* Usar a Wiki para documentar as tarefas: A Wiki serve como ferramenta de documentação e organização das tarefas, logo será usada para registrar o backlog do dia, também servindo como um meio de passagem das tarefas para leituras posteriores.
