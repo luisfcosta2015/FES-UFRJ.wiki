@@ -348,6 +348,44 @@ Faz e não faz.Por um lado se temos algo público, fica explicito que tem que se
 Existem coisas que são públicas mas não devem ser divulgadas para todos, o video pega exemplos que realmente poderiam ser estudados, com um software livre, todos poderiam saber exatamente o que o governo está fazendo, mas realmente queremos que todos, inclusive outros países, saibam tudo sobre nossos softwares?<br>
 Talvez um solução que foi implementada em praticamente todos os outros setores seria uma agência reguladora, que controle a produção e utilização dos sistemas, que ajude nos contratos e previna qualquer exigência absurda ao adquirirem uma licença de uso.
      </ul>
-     
+     <ul>
+<li>HackComb - Hackeando o combustível - 30/05/2018 </li>
+
+O nome deste evento é uma adaptação em um formato bem menor de dois conceitos: Hackathon e Game Jam. É também uma brincadeira com relação a falta de combustíveis em nosso páis. O fato de não existir combustível nos postos, gerou uma greve da faculdade e nos possibilitou usar combustível novo em nosso projeto da disciplina. O que era uma âncora, virou vento favorável e agora é o momento de aplicarmos de forma intensa nossa energia usando o tempo em nosso favor.
+
+Através desse evento, realizamos a sprint 7, com reuniões via hangout e, aos que conseguiram se locomover, reuniões com o Luis na empresa <a href = "https://helabs.com/">HELabs</a>
+Essa sprint foi um pouco diferente pois estamos realizando ela usando a técnica pomodoro. A técnica consiste na utilização de um cronômetro para dividir o trabalho em períodos de 25 minutos(no caso, usaremos de 15min ou 30min), separados por breves intervalos.
+
+<b>9:00h - 9:30h</b> - Hangout de abertura, com instruções sobre como vamos trabalhar como um "come come de tarefas"
+
+<b>9:30h - 10:00h</b> - Organização das tarefas: wiki, reações, formatação, visualização de issues, use de pull request, uso do projeto integrado com Git
+
+<b>10:00h - 10:15h</b> - Hangout sobre como andam os trabalhos
+
+<b>10:15h - 10:30h</b> - Usar a wiki para documentar a atividade dos pomodoros
+
+<b>10:30h - 10:45h</b> - Intervalo
+
+<b>10:45h - 11:15h</b> - Executar tarefas Issues
+
+<b>11:15h - 11:30h</b> - Hangout sobre como andam os trabalhos
+
+<b>11:30h - 12:00h</b> - Preparar prioridades times(Sprint Backlog atual)
+
+<b>12:00h - 14:00h</b> - Almoço
+
+<b>14:00h - 14:30h</b> - Executar backlog
+
+<b>14:30h - 14:45h</b> - Hangout sobre como andam os trabalhos
+
+<b>14:45h - 15:00</b> - Hangout entre times - Assunto testes: um time vai ajudar ao outro como executar testes
+
+<b>15:00h - 15:30h</b> - Executar backlog
+
+<b>15:30h - 15:45</b> - Hangout entre times - Assunto Livre: aqui um time ajuda o outro com qualquer assunto
+
+<b>15:45h - 16:00h</b> - Hangout de encerramento e balanço da operação "Hackeando o combustível"
+
+     </ul>
 <a href="#contents">Back</a>
 </div>
