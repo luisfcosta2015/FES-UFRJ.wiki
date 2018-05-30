@@ -173,6 +173,12 @@
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-hackcomb-">Link</a> </td>
   </tr>
   <tr>
+    <td> Técnica Pomodoro </td>
+    <td> Seção com a lista de tarefas que o grupo irá usar na técnica Pomodoro </td>
+    <td> 30/05 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-pomodoro-">Link</a> </td>
+  </tr>
+  <tr>
     <td> Reação 11</td>
     <td> Parágrafo em relação ao que aconteceu na aula de 28/05-30/05 </td>
     <td> 04/06 </td>
@@ -244,6 +250,7 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 </div>
 
 <h2> Pomodoro </h2>
+<p align="justify"><a href="https://pt.wikipedia.org/wiki/T%C3%A9cnica_pomodoro">Pomodoro</a> é uma técnica de Gestão de tempo que consiste em cronometrar as atividades realizadas afim de aumentar a produtividade. A seguir temos a lista de atividades que o grupo pretende fazer ao longo do HACKCOMB, seguindo o passo a passo da técnica.</p>
 <table style="width:100%">
   <tr>
     <th>Atividade</th>
