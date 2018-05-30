@@ -141,3 +141,5 @@ Com o início da Sprint o grupo encontrou dificuldades em achar seu ritmo e dedi
 Método utilizado para dividir tarefas em parcelas pequenas de tempo, aumentando produtividade entre períodos de trabalho com intervalos de descanso.
 
 Para tarefa a ser realizada com o pomodoro, será realizado a Database, que tem sido um obstaculo para o resto do desenvolvimento para conseguir aliviar esta parte que tem sido mais difícil para o grupo.
+
+começar o uso do dos frameworks de teste testng ou JUnit.
