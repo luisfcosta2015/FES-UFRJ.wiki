@@ -386,6 +386,5 @@ Essa sprint foi um pouco diferente pois estamos realizando ela usando a técnica
 
 <b>15:45h - 16:00h</b> - Hangout de encerramento e balanço da operação "Hackeando o combustível"
 
-     </ul>
 <a href="#contents">Back</a>
 </div>
