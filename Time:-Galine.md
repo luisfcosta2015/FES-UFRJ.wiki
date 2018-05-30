@@ -166,6 +166,12 @@
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-rea%C3%A7%C3%A3o-da-semana-2105---2305-">Link</a> </td>
   </tr>
   <tr>
+    <td> HACKCOMB </td>
+    <td> Espaço para documentar o ocorrido durante o evento de HackComb </td>
+    <td> 30/05 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-hackcomb-">Link</a> </td>
+  </tr>
+  <tr>
     <td> Reação 11</td>
     <td> Parágrafo em relação ao que aconteceu na aula de 28/05-30/05 </td>
     <td> 04/06 </td>
@@ -316,13 +322,14 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <br> 
 
 <h1> Parágrafos</h1>
+
+<h2> HACKCOMB </h2>
+<p align="justify"></p>
+
 <h2> Sobre a Licença GPL2: </h2>
 <p align="justify">
 A licença GNU/GPL 2 é uma versão de 1991 da Licença Pública Geral do GNU. Essa é uma licença  de software que oferece proteção dos direitos autorais ao autor do programa além de garantir as liberdades do usuário de executar o programa para qualquer propósito; de estudar o funcionamento do programa e alterá-lo como bem entender (acesso ao código-fonte é um pré-requisito para tanto); de redistribuir cópias do programa em qualquer meio ou mídia (inclusive cobrando um valor por esse ato) & a liberdade de distribuir cópias de suas versões modificadas para outros. Entretanto, qualquer cópia do programa ou obra baseada no programa programa deve também ser licenciada nos termos da GNU/GPL e conter avisos da modificação dos arquivos e datas das modificações. Além disso, é importante destacar que a licença GPL não provê garantia de qualquer tipo ao programa, sendo os riscos quanto à qualidade e desempenho do programa assumidos pelo usuário.
 </p>
-
-<h2> HACKCOMB </h2>
-<p align="justify"></p>
 
 <h2> Reação da semana 28/05 - 30/05 </h2>
 <p align="justify"></p>
