@@ -447,11 +447,14 @@ http://www.desenvolvimentoagil.com.br/scrum
 <h3> Sprint #5 </h3>
 <h3> Sprint #6 </h3>
 <h3> Sprint #7 </h3>
-Esse Sprint foi realizado no dia 30/05/2018. Ela foi realizada via hangout. Essa sprint foi um pouco diferente pois realizando elas usando a técnica pomodoro. A técnica consiste na utilização de um cronômetro para dividir o trabalho em períodos de 25 minutos(no caso, usaremos de 15min ou 30min), separados por breves intervalos.
+
+Esse Sprint foi realizado no dia 30/05/2018. Ela foi realizada via hangout porém ouve reuniões na empresa <a href="https://helabs.com/">HELabs</a> com o Luís para os que não tiveram problema para se locomover. 
 
 HackComb - Hackeando o combustível
 
 O nome deste evento é uma adaptação em um formato bem menor de dois conceitos: Hackathon e Game Jam. É também uma brincadeira com relação a falta de combustíveis em nosso páis. O fato de não existir combustível nos postos, gerou uma greve da faculdade e nos possibilitou usar combustível novo em nosso projeto da disciplina. O que era uma âncora, virou vento favorável e agora é o momento de aplicarmos de forma intensa nossa energia usando o tempo em nosso favor.
+
+Essa sprint foi um pouco diferente pois realizando elas usando a técnica pomodoro. A técnica consiste na utilização de um cronômetro para dividir o trabalho em períodos de 25 minutos(no caso, usaremos de 15min ou 30min), separados por breves intervalos.
 
 <b>9:00h - 9:30h</b> - Hangout de abertura, com instruções sobre como vamos trabalhar como um "come come de tarefas"
 
