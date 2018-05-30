@@ -163,9 +163,9 @@ Este é o documento principal do projeto, nomeado openReport, que descreve seus 
 
 Tarefa | Tempo | Feita
 ----|-----|-----
-Sprite.java (Implementar)|30|
-Text.java (Bug)|30|
-Table.java (Bug)|30|
+Sprite.java (Implementar)|30|X
+Text.java (Bug)|30|X
+Table.java (Bug)|30|X
 Esquematizar Design das telas|30|
 Revisão na Sprint Selecionada|30|
 Querie: Enumerar Professor por Turma|30|
