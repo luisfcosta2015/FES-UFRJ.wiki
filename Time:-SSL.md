@@ -138,3 +138,10 @@ where Lower(t.nome_turma) like Lower('%{filtroNomeTurma}%')
 
 ## Diagrama de funcionamento
 [Acesse o diagrama interativo](https://realtimeboard.com/app/board/o9J_kz18Bac=/)
+
+## Links para reações
+
+ * SSL : https://drive.google.com/open?id=1yUChthOPbwxyO9OUv4GfvkpYo_udPsmz
+ * Canvas, GitHub e Trello : https://drive.google.com/open?id=1XzYt4g5k0Bq7I5qItOW3xaVmJsW-KUSx
+ * Métodos Ágeis : https://drive.google.com/open?id=1K-yI59eH8BABLswNHZjO0mM-Js-NFFVy
+ * Testes unitários : https://drive.google.com/file/d/1q0ExklgBgaI_c3QFjfdzfAbcoPhYJ7aF/view?usp=sharing
