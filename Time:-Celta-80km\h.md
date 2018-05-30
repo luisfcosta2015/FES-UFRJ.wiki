@@ -53,7 +53,11 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 * Backlog: Configurar o banco no pc, Configurar os botões da tela Principal para só aparecer as opções permitidas ao usuario, Conectar todas as partes do codigo no BdManager, conseguir gerar o Relatorio nos formatos de texto, Terminar de colocar as informações da capa relatorio
 * Conversa entre times: foi de muita utilidade a conversa entre times, pois pudemos ver como outros times estavam tratando a ideia dos testes unitários usando junit e mockito.
 Fotos:
-![](https://imgur.com/a/27Nen0v)
+![](https://i.imgur.com/QXDHCwx.jpg)
+![](https://i.imgur.com/6uUcFWv.jpg)
+![](https://i.imgur.com/lPb0b9u.jpg)
+![](https://i.imgur.com/mpuOG6O.jpg)
+![](https://i.imgur.com/ynpyOBl.jpg)
 
 ##  Resumo I - Manifesto Ágil e Scrum
 
