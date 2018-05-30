@@ -328,7 +328,8 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <p align="justify">Dado a âncora que surgiu de última hora, a falta de combustível de última hora, o professor Luis conseguiu bolar uma forma de transformar essa âncora em um vento, surgindo com a ideia do HACKCOMB. A ideia é funcionar como uma espécie de Hackaton, um vez que as aulas foram suspensas por conta da greve era uma boa oportunidade de fazer com que os alunos se juntassem afim de dar uma avançada com o projeto por meio de colaboração com outros times, seja presencial ou remotamente (que é o caso da nossa equipe).</p>
 <p align="justify">O dia foi separado em atividades, tendo um Hangout de abertura e a primeira atividade sendo para "ajeitar a casa", ou seja, checar a wiki e entender melhor a integração da plataforma git com o projeto, depois disso será realizada outra reunião afim de prosseguir com as próximas atividades.</p>
 <p align="justify">Pesquisando sobre git e sua integração com o projeto:
-<li> Pull Request: </li>
+<li> Pull Request: Como o git é uma ferramenta de versionamento de código, ou seja, um grupo de pessoas trabalhando simultaneamente em um projeto a funcionalidade Pull Request da Ferramenta funciona como uma forma de um dos programadores avisarem ao resto da equipe que ele acabou ao trabalho e que gostaria de integra-lo na master. A funcionalidade também mostra as diferenças entre a versão que está na master e a versão que está "em pull request"</li>
+<li> Issues: A funcionalidade de "Issues" da ferramenta funciona, basicamente, como uma checklist. O objetivo principal dela seria colocar Bugs e ir marcando a medida que forem consertados, porém seu uso pode ir muito além disso. No HACKCOMB o professor usou tal funcionalidade para colocar as tarefas que seriam realizadas ao longo do dia, de forma a organizar entre os grupos o que seria feito.</li>
 </p>
 <h2> Sobre a Licença GPL2: </h2>
 <p align="justify">
