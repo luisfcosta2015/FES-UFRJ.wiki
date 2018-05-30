@@ -117,7 +117,7 @@
 
 <div>
      <h3 id="burndown">&emsp;&emsp; BurnDown Chart</h3>
-         <p><em>Clique para vizualizar a tabela completa</em></p><br>
+         <p><em>Clique para visualizar a tabela completa</em></p><br>
          <a href="https://docs.google.com/spreadsheets/d/1qHERlrdXrByCH25PdKjknQy37PKATHYalJK6WGseLI8/edit?usp=sharing"><img src="https://imgur.com/fVBOrcW.png"/></a> <br>
      <a href="#contents">Back</a>
 </div>
@@ -125,7 +125,7 @@
 
 <div>
      <h3 id="prototipo">&emsp;&emsp; Protótipo Ilusório</h3>
-         <p><em>Clique para vizualizar a apresentação completa</em></p><br>
+         <p><em>Clique para visualizar a apresentação completa</em></p><br>
          <a href="https://drive.google.com/file/d/1LJOYClI0TpvOgBCHBc0zdv2a0-NqpprY/view"><img src="https://imgur.com/t3qqYRk.png"/></a>
      <a href="#contents">Back</a>
 </div>
@@ -452,6 +452,8 @@ http://www.desenvolvimentoagil.com.br/scrum
    <h2 align = "center", id ="extra"> Extras: </h2>
      <ul>
           <li>Desenvolvimento de Software explicado com carros por <a href="https://toggl.com/developer-methods-infographic">Toggl</a></li>
+
      </ul>
+     
 <a href="#contents">Back</a>
 </div>
