@@ -48,10 +48,12 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 
 ## Tomate - 30/05/2018
 * Organização de tarefas - Descobrimos para que serve o pull request e sua importância no uso do git para integração, como nosso projeto ja estava integrado no git, não precisamos fazer esta etapa.
-A organização de pomodoro ajuda a separar as tarefas de forma coesa e simples :), contudo limita o tempo o que pressiona a finalização das tarefas.
+* A organização de pomodoro ajuda a separar as tarefas de forma coesa e simples :), contudo limita o tempo o que pressiona a finalização das tarefas.
 * Após o intervalo a issue a ser feita era Executar tarefas, que nós interpretamos como sendo terminar as tarefas da sprint anterior ou fazer o sprint planning. Optamos por fazer o sprint planning.
-* Backlog: Configurar o banco no pc, (15)Configurar os botões da tela Principal para só aparecer as opções permitidas ao usuario, (1)Conectar todas as partes do codigo no BdManager, conseguir gerar o Relatorio nos formatos de texto, Terminar de colocar as informações da capa relatorio
-* Conversa entre times: foi de muita utilidade a conversa entre times, pois pudemos ver como outros times estavam tratando a ideia dos testes unitários.
+* Backlog: Configurar o banco no pc, Configurar os botões da tela Principal para só aparecer as opções permitidas ao usuario, Conectar todas as partes do codigo no BdManager, conseguir gerar o Relatorio nos formatos de texto, Terminar de colocar as informações da capa relatorio
+* Conversa entre times: foi de muita utilidade a conversa entre times, pois pudemos ver como outros times estavam tratando a ideia dos testes unitários usando junit e mockito.
+Fotos:
+![](https://imgur.com/a/27Nen0v)
 
 ##  Resumo I - Manifesto Ágil e Scrum
 
