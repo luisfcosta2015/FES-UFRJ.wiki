@@ -43,6 +43,9 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 |BurnDown Chart | Gráfico burndown chart do desenvolvimento por membro | [18/mai](https://docs.google.com/spreadsheets/d/1XckWGeMYwbk0-hYd4vym7nBgzqN-ujzYC66CRhhmoDU/edit?usp=sharing) |
 |Resumo IV | Resume as aulas dos dias 14/05 e 16/05, cujo tema foi testes | [22/mai](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Rea%C3%A7%C3%B5es/C%C3%B3pia%20de%20aula%2014%252F05.pdf) |
 
+## BackLog
+|Eu como diretor quero gerar relatórios nos formatos pdf, excel e odt para me adequar a qualquer situação.|em andamento|
+
 ##  Resumo I - Manifesto Ágil e Scrum
 
 Metodologia ágil é um modelo de esquematização e execução de projetos de maneira muito mais eficiente e comunicativa do que as clássicas. Uma das maneiras de executar o projeto por esta metodologia é utilizando o scrum, que em reuniões periódicas, normalmente semanais, mas com prazo máximo de um mês (não mais que isso), decide uma sequência de tarefas a serem executadas (sprints) além de estabelecer de maneira mais ampla tudo que deve ser executado pensando em seus prazos de entrega, a fim de cumprir com os requisitos dentro de seus prazos. 
@@ -80,3 +83,4 @@ Para desenvolver o projeto será utilizada a linguagem java, por isto, durante u
 ![](https://i.imgur.com/EjZZ5OP.png)
 
 ## Atividade HackComb
+Organização do MarkDown
