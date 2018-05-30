@@ -170,4 +170,6 @@ Querie: Enumerar Turmas por Série|10|X
 Querie: Enumerar Alunos por Turma|10|X
 Querie: Enumerar Disciplinas por Turma|10|X
 Listagem de todos os Queries que serão necessários|30|
+Implementação das funções de criação de componente|30|
+Estruturação do Backlog no Trello|20|
 Esquematizar Design das telas|30|
