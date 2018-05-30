@@ -143,3 +143,8 @@ Método utilizado para dividir tarefas em parcelas pequenas de tempo, aumentando
 Para tarefa a ser realizada com o pomodoro, será realizado a Database, que tem sido um obstaculo para o resto do desenvolvimento para conseguir aliviar esta parte que tem sido mais difícil para o grupo.
 
 começar o uso do dos frameworks de teste testng ou JUnit.
+
+5\30
+
+conseguimos avançar com o projeto e principalmente resolver dificuldades com o banco de dados para começar na proxima sprint com as implementaçao e iniciar os testes.
+A confraternização dos grupos foi beneficial para todos. Minha impresão hoje foi que tivemos um nivel maior de produtividade com a divisão do trabalho em pequenos periodos com o metodo pomodoro e com a ajuda de outros grupos.
