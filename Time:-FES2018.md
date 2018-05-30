@@ -313,3 +313,15 @@ Avisem aos pais, irmãos namorado(a)s, amigo(a)s que você estarão ocupados dur
 [2]https://www.sympla.com.br/epic-game-jam---rio-de-janeiro__127048
 
 [3]https://pt.wikipedia.org/wiki/T%C3%A9cnica_pomodoro
+
+
+## HackComb
+
+(Foto)
+
+-Primeiramente os membros de reuniram na sala presencialmente e online, o professor começou a explicar como seria feita a dinamica do dia, explicou sobre o hangout, sobre o método do pomodoro, que basicamente teremos o tempo dividido entre, horario de trabalho, de reunião e descanço.
+-Após o primeiro Hangout trabalhamos na wiki, escrevendo sobre o pomodoro e sua utilização, descançamos e começamos a executar as tarefas do issues.
+-Aconteceram outros Hangouts que foram feitos com o feedback dos alunos que não estavam na sala e sim que estava online, para o professor poder saber como está a situação de todos os aluno.
+-A partir dos feedbacks foi relatado que houve "coisas" positivas e negativas.
+-Os alunos retornaram que estavam conseguindo recuperar atrasos e resolver os problemas que estavam sendo propostos.
+-Entre os feedbacks negativos foi relatado dificuldade com administração com o tempo e saber exatamente o que deveria fazer.
