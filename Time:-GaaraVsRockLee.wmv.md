@@ -159,17 +159,21 @@ Este é o documento principal do projeto, nomeado openReport, que descreve seus 
 ### *AVISO* - Sessão descontinuada e movida para [repositório próprio do grupo](https://github.com/TanookiVerde/OpenReport)!
 
 ## HackComb - 30/05/2018
-### Pomodoro Backlog
+Três membros do grupo participaram da HackComb remotamente. Dois tiveram problemas técnicos e não puderam ficar até o final, mas mesmo assim foi bem produtivo. Ao longo do Evento foi possível produzir pequenas partes do produto que antes eram deixadas para o futuro. Por conta do limite de 30 minutos foi possível corrigir Bugs, implementar Queries no BD, etc. 
+
+Foi utilizada a técnica Pomodoro para separar as mini-tarefas. "A técnica consiste na utilização de um cronômetro para dividir o trabalho em períodos de 25 minutos, separados por breves intervalos" (Fonte: Wikipedia).
+
+### [Pomodoro Backlog](https://pt.wikipedia.org/wiki/T%C3%A9cnica_pomodoro)
 Tarefa | Tempo | Feita?
 ----|-----|-----
-Sprite.java (Implementar)|10|X
-Text.java (Bug)|10|X
-Table.java (Bug)|10|X
-Querie: Enumerar Professor por Turma|10|X
-Querie: Enumerar Turmas por Série|10|X
-Querie: Enumerar Alunos por Turma|10|X
-Querie: Enumerar Disciplinas por Turma|10|X
-Listagem de todos os Queries que serão necessários|30|X
-Implementação das funções de criação de componente|30|X
-Estruturação do Backlog no Trello|20|
-Esquematizar Design das telas|30|
+Sprite.java (Implementar)|10|YEP
+Text.java (Bug)|10|YEP
+Table.java (Bug)|10|YEP
+Listagem de todos os Queries que serão necessários|30|YEP
+Querie: Enumerar Professor por Turma|10|YEP
+Querie: Enumerar Turmas por Série|10|YEP
+Querie: Enumerar Alunos por Turma|10|YEP
+Querie: Enumerar Disciplinas por Turma|10|YEP
+Implementação das funções de criação de componente|30|YEP
+Estruturação do Backlog no Trello|20|YEP
+Esquematizar Novo Design das telas|30|NOPE
