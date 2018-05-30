@@ -375,7 +375,14 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <p align="justify">E o tutorial acaba aqui porque eu sou uma derrota.</p>
 
 <h2> Burndown Chart </h2>
-<p align="justify"></p>
+<p align="justify">O gráfico burndown é uma representação do trabalho a ser feito versus o tempo estimado/gasto, ou seja, é uma representação do melhor jeito possível de executar as tarefas. Ele é útil para estimarmos em quanto tempo o trabalho será concluído e é uma ferramenta muito utilizada no desenvolvimento ágil.<br>
+Várias aplicações de planilha diferentes têm a função de criar um gráfico, mas nós utilizamos o Google Spreadsheet. Basta criar uma tabela organizada por uma coluna com as datas de cada sprint e mais duas colunas para o tempo estimado e o tempo de fato utilizado. Selecionamos a tabela inteira e, pelo menu “inserir”, clicamos em gráfico, e a aplicação nos dá o gráfico pronto, com opções de customização.
+<br>
+Fontes:<br>
+https://www.guiadoexcel.com.br/grafico-burndown-scrum-excel/;<br>
+http://blog.nexportengineering.com/2013/07/using-google-spreadsheet-as-burndown.html#.WwWdv0gvzIV;<br>
+https://pt.wikipedia.org/wiki/Scrum_(desenvolvimento_de_software)#Burndown_Chart;<br>
+https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 <br> 
 
 <h1> Parágrafos</h1>
