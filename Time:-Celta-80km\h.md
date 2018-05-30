@@ -78,3 +78,5 @@ Para desenvolver o projeto será utilizada a linguagem java, por isto, durante u
 ## Sprint 2
 
 ![](https://i.imgur.com/EjZZ5OP.png)
+
+## Atividade HackComb
