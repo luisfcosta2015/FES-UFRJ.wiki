@@ -325,8 +325,11 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <h1> Parágrafos</h1>
 
 <h2> HACKCOMB </h2>
-<p align="justify"></p>
-
+<p align="justify">Dado a âncora que surgiu de última hora, a falta de combustível de última hora, o professor Luis conseguiu bolar uma forma de transformar essa âncora em um vento, surgindo com a ideia do HACKCOMB. A ideia é funcionar como uma espécie de Hackaton, um vez que as aulas foram suspensas por conta da greve era uma boa oportunidade de fazer com que os alunos se juntassem afim de dar uma avançada com o projeto por meio de colaboração com outros times, seja presencial ou remotamente (que é o caso da nossa equipe).</p>
+<p align="justify">O dia foi separado em atividades, tendo um Hangout de abertura e a primeira atividade sendo para "ajeitar a casa", ou seja, checar a wiki e entender melhor a integração da plataforma git com o projeto, depois disso será realizada outra reunião afim de prosseguir com as próximas atividades.</p>
+<p align="justify">Pesquisando sobre git e sua integração com o projeto:
+<li> Pull Request: </li>
+</p>
 <h2> Sobre a Licença GPL2: </h2>
 <p align="justify">
 A licença GNU/GPL 2 é uma versão de 1991 da Licença Pública Geral do GNU. Essa é uma licença  de software que oferece proteção dos direitos autorais ao autor do programa além de garantir as liberdades do usuário de executar o programa para qualquer propósito; de estudar o funcionamento do programa e alterá-lo como bem entender (acesso ao código-fonte é um pré-requisito para tanto); de redistribuir cópias do programa em qualquer meio ou mídia (inclusive cobrando um valor por esse ato) & a liberdade de distribuir cópias de suas versões modificadas para outros. Entretanto, qualquer cópia do programa ou obra baseada no programa programa deve também ser licenciada nos termos da GNU/GPL e conter avisos da modificação dos arquivos e datas das modificações. Além disso, é importante destacar que a licença GPL não provê garantia de qualquer tipo ao programa, sendo os riscos quanto à qualidade e desempenho do programa assumidos pelo usuário.
