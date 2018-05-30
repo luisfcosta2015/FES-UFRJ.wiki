@@ -168,6 +168,6 @@ Text.java (Bug)|30|X
 Table.java (Bug)|30|X
 Esquematizar Design das telas|30|
 Revisão na Sprint Selecionada|30|
-Querie: Enumerar Professor por Turma|30|
-Querie: Enumerar Turmas por Série|30|
-Querie: Enumerar Alunos por Turma|30|
+Querie: Enumerar Professor por Turma|30|X
+Querie: Enumerar Turmas por Série|30|X
+Querie: Enumerar Alunos por Turma|30|X
