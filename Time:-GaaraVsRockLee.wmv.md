@@ -157,3 +157,17 @@ Este é o documento principal do projeto, nomeado openReport, que descreve seus 
 
 ## Relatórios
 ### *AVISO* - Sessão descontinuada e movida para [repositório próprio do grupo](https://github.com/TanookiVerde/OpenReport)!
+
+## HackComb
+### Pomodoro
+
+Tarefa | Tempo | Feita
+----|-----|-----
+Sprite.java (Implementar)|30|
+Text.java (Bug)|30|
+Table.java (Bug)|30|
+Esquematizar Design das telas|30|
+Revisão na Sprint Selecionada|30|
+Querie: Enumerar Professor por Turma|30|
+Querie: Enumerar Turmas por Série|30|
+Querie: Enumerar Alunos por Turma|30|
