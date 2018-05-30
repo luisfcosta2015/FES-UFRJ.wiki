@@ -311,12 +311,19 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 <p align="justify"> <code>sudo apt install postgresql-client-common</code> </p>
 <p align="justify">E o tutorial acaba aqui porque eu sou uma derrota.</p>
 
+<h2> Burndown Chart </h2>
+<p align="justify"></p>
 <br> 
+
 <h1> Parágrafos</h1>
 <h2> Sobre a Licença GPL2: </h2>
 <p align="justify">
 A licença GNU/GPL 2 é uma versão de 1991 da Licença Pública Geral do GNU. Essa é uma licença  de software que oferece proteção dos direitos autorais ao autor do programa além de garantir as liberdades do usuário de executar o programa para qualquer propósito; de estudar o funcionamento do programa e alterá-lo como bem entender (acesso ao código-fonte é um pré-requisito para tanto); de redistribuir cópias do programa em qualquer meio ou mídia (inclusive cobrando um valor por esse ato) & a liberdade de distribuir cópias de suas versões modificadas para outros. Entretanto, qualquer cópia do programa ou obra baseada no programa programa deve também ser licenciada nos termos da GNU/GPL e conter avisos da modificação dos arquivos e datas das modificações. Além disso, é importante destacar que a licença GPL não provê garantia de qualquer tipo ao programa, sendo os riscos quanto à qualidade e desempenho do programa assumidos pelo usuário.
 </p>
+
+<h2> HACKCOMB </h2>
+<p align="justify"></p>
+
 <h2> Reação da semana 28/05 - 30/05 </h2>
 <p align="justify"></p>
 
