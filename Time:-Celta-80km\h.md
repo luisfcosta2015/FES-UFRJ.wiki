@@ -49,6 +49,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 ## Tomate - 30/05/2018
 * Organização de tarefas - Descobrimos para que serve o pull request e sua importância no uso do git para integração, como nosso projeto ja estava integrado no git, não precisamos fazer esta etapa.
 A organização de pomodoro ajuda a separar as tarefas de forma coesa e simples :), contudo limita o tempo o que pressiona a finalização das tarefas.
+* Após o intervalo a issue a ser feita era Executar tarefas, que nós interpretamos como sendo terminar as tarefas da sprint anterior ou fazer o sprint planning. Optamos por fazer o sprint planning.
 
 ##  Resumo I - Manifesto Ágil e Scrum
 
