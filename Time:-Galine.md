@@ -247,11 +247,13 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 <table style="width:100%">
   <tr>
     <th>Atividade</th>
-    <th>Tempo</th> 
+    <th>Tempo</th>
+    <th>Feito?</th> 
   </tr>
   <tr>
-    <td>Jill</td>
-    <td>Smith</td> 
+    <td>Atividade 1</td>
+    <td>25 min</td>
+    <td> X </td> 
   </tr>
 </table>
 
