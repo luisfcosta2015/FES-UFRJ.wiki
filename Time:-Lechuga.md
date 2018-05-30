@@ -174,6 +174,10 @@
 			<td>Relatório 9: Aula 21/05 e Sprint 6</td>
 			<td><a href="https://www.canva.com/design/DAC49sqqGaE/dkwczyO-CvUKJXjLaOtp0Q/view?utm_content=DAC49sqqGaE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
+                 <tr>
+			<td>Relatório 10: Hackeando o Combustível (Sprint 7)</td>
+			<td><a href="https://www.canva.com/design/DAC5O46IwuE/o6Hn77b4N-oQTwalY9tB1A/view?utm_content=DAC5O46IwuE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
+		</tr>
 	</table>
 
 <a href="#contents">Back</a>
