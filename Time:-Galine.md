@@ -262,6 +262,11 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
     <td></td> 
   </tr>
   <tr>
+    <td>Separar os alunos entre série certa e errada</td>
+    <td>25 min</td>
+    <td></td> 
+  </tr>
+  <tr>
     <td>Entender Testes em funções void</td>
     <td>25 min</td>
     <td></td> 
@@ -356,11 +361,12 @@ Importante para o primeiro contato e para aprender a estilizar, mostra como func
 
 <h2> HACKCOMB (30/05)</h2>
 <p align="justify">Dado a âncora que surgiu de última hora, a falta de combustível de última hora, o professor Luis conseguiu bolar uma forma de transformar essa âncora em um vento, surgindo com a ideia do HACKCOMB. A ideia é funcionar como uma espécie de Hackaton, um vez que as aulas foram suspensas por conta da greve era uma boa oportunidade de fazer com que os alunos se juntassem afim de dar uma avançada com o projeto por meio de colaboração com outros times, seja presencial ou remotamente (que é o caso da nossa equipe).</p>
-<p align="justify">O dia foi separado em atividades, tendo um Hangout de abertura e a primeira atividade sendo para "ajeitar a casa", ou seja, checar a wiki e entender melhor a integração da plataforma git com o projeto, depois disso será realizada outra reunião afim de prosseguir com as próximas atividades. Após essa reunião prosseguimos para atividade de documentar o Pomodoro na wiki, que pode ser visto <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-pomodoro-">aqui</a>. Com isso seguimos para um intervalo de 15 min. </p>
+<p align="justify">O dia foi separado em atividades, tendo um Hangout de abertura e a primeira atividade sendo para "ajeitar a casa", ou seja, checar a wiki e entender melhor a integração da plataforma git com o projeto, depois disso será realizada outra reunião afim de prosseguir com as próximas atividades. Após essa reunião prosseguimos para atividade de documentar o Pomodoro na wiki, que pode ser visto <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-pomodoro-">aqui</a>. Com isso seguimos para um intervalo de 15 min. Assim seguimos para a tarefa de "Executar Tarefas Issues", que foi interpretada da seguinte forma: executar as tarefas chaves e problemas do projeto, ou seja, pontos chaves de desenvolvimento que atrapalham o projeto, essas tarefas foram: completar o Pomodoro com as atividades e começar a pesquisar como as tarefas que estão no Pomodoro podem ser realizadas.</p>
 <p align="justify">Pesquisando sobre git e sua integração com o projeto:
 <li>Pull Request: <p align="justify">Como o git é uma ferramenta de versionamento de código, ou seja, um grupo de pessoas trabalhando simultaneamente em um projeto a funcionalidade Pull Request da Ferramenta funciona como uma forma de um dos programadores avisarem ao resto da equipe que ele acabou ao trabalho e que gostaria de integra-lo na master. A funcionalidade também mostra as diferenças entre a versão que está na master e a versão que está "em pull request"</p></li>
 <li>Issues: <p align="justify">A funcionalidade de "Issues" da ferramenta funciona, basicamente, como uma checklist. O objetivo principal dela seria colocar Bugs e ir marcando a medida que forem consertados, porém seu uso pode ir muito além disso. No HACKCOMB o professor usou tal funcionalidade para colocar as tarefas que seriam realizadas ao longo do dia, de forma a organizar entre os grupos o que seria feito.</p></li>
 </p>
+
 <h2> Sobre a Licença GPL2: </h2>
 <p align="justify">
 A licença GNU/GPL 2 é uma versão de 1991 da Licença Pública Geral do GNU. Essa é uma licença  de software que oferece proteção dos direitos autorais ao autor do programa além de garantir as liberdades do usuário de executar o programa para qualquer propósito; de estudar o funcionamento do programa e alterá-lo como bem entender (acesso ao código-fonte é um pré-requisito para tanto); de redistribuir cópias do programa em qualquer meio ou mídia (inclusive cobrando um valor por esse ato) & a liberdade de distribuir cópias de suas versões modificadas para outros. Entretanto, qualquer cópia do programa ou obra baseada no programa programa deve também ser licenciada nos termos da GNU/GPL e conter avisos da modificação dos arquivos e datas das modificações. Além disso, é importante destacar que a licença GPL não provê garantia de qualquer tipo ao programa, sendo os riscos quanto à qualidade e desempenho do programa assumidos pelo usuário.
