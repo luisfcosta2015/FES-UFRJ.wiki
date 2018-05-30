@@ -245,38 +245,59 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 
 <h2> Pomodoro </h2>
 <p align="justify"><a href="https://pt.wikipedia.org/wiki/T%C3%A9cnica_pomodoro">Pomodoro</a> é uma técnica de Gestão de tempo que consiste em cronometrar as atividades realizadas afim de aumentar a produtividade. A seguir temos a lista de atividades que o grupo pretende fazer ao longo do HACKCOMB, seguindo o passo a passo da técnica.</p>
-<table style="width:100%">
-  <tr>
-    <th>Atividade</th>
-    <th>Tempo</th>
-    <th>Feito?</th> 
-  </tr>
-  <tr>
-    <td>Estruturar gráfico de Barra no Relatório</td>
-    <td>25 min</td>
+<div align="center">
+  <h4> Sprint#pomodoro (7) </h4>
+  <table style="width:100%">
+    <tr>
+      <th>Prioridade</th>
+      <th>Atividade</th>
+      <th>Tempo</th>
+      <th>Feito?</th> 
+    </tr>
+    <tr>
+      <td> 1 </td>
+      <td>Estruturar gráfico de Barra no Relatório no relatório de Teste</td>
+      <td>25 min</td>
+      <td></td> 
+    </tr>
+    <tr>
+      <td> 5 </td>
+      <td>Estruturar gráfico de Pizza no Relatório de teste</td>
+      <td>25 min</td>
+      <td></td> 
+    </tr>
+    <tr>
+      <td> 4 </td>
+      <td>Separar os alunos entre série certa e errada</td>
+      <td>25 min</td>
     <td></td> 
-  </tr>
-  <tr>
-    <td>Estruturar gráfico de Pizza no Relatório</td>
-    <td>25 min</td>
+    </tr>
+    <tr>
+      <td> 6 </td>
+      <td>Entender Testes em funções void</td>
+      <td>25 min</td>
+      <td></td> 
+    </tr>
+    <tr>
+      <td> 7 </td>
+      <td>Entender Testes em JavaFX</td>
+      <td>25 min</td>
     <td></td> 
-  </tr>
-  <tr>
-    <td>Separar os alunos entre série certa e errada</td>
-    <td>25 min</td>
-    <td></td> 
-  </tr>
-  <tr>
-    <td>Entender Testes em funções void</td>
-    <td>25 min</td>
-    <td></td> 
-  </tr>
-  <tr>
-    <td>Entender Testes em JavaFX</td>
-    <td>25 min</td>
-    <td></td> 
-  </tr>
-</table>
+    </tr>
+    <tr>
+      <td> 2 </td>
+      <td>Criar Layout final do Relatório</td>
+      <td>25 min</td>
+      <td></td> 
+    </tr>
+    <tr>
+      <td> 3 </td>
+      <td>Estruturar gráfico de Barra no Relatório no relatório de Final</td>
+      <td>25 min</td>
+      <td></td> 
+    </tr>
+  </table>
+</div>
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
