@@ -170,7 +170,7 @@
     <td> HACKCOMB / Reação 11 </td>
     <td> Espaço para documentar o ocorrido durante o evento de HackComb (Reação 11)</td>
     <td> 30/05 </td>
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-hackcomb-">Link</a> </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-hackcomb-3005">Link</a> </td>
   </tr>
   <tr>
     <td> Técnica Pomodoro </td>
