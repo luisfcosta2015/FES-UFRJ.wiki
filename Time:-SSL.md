@@ -153,3 +153,22 @@ where Lower(t.nome_turma) like Lower('%{filtroNomeTurma}%')
 
   10:00 - 10:30 - 
 
+
+
+## JUNIT
+
+<p> A utilização do JUnit pode ser compreendida de maneira simples, e a sua utilização vai se aperfeiçoando conforme o domínio do desenvolvedor. Utilizarei um caso de exemplo para que o entendimento se dê de maneira simples.
+
+
+* Classe a ser testada:
+No nosso exemplo, a classe a ser testada soma dois números.
+<img src="https://i.imgur.com/CfnkqsO.png">
+
+<p> Para realizar um teste dessa classe, o que vamos fazer consiste em chamar a função numa nova classe, teste. Criamos uma nova classe, e extendemos "testcase", que vem da biblioteca "junit.framework.testcase".
+
+* Classe teste:
+<img src="https://i.imgur.com/4wPzyoq.png">
+
+<p> Depois disso, apenas rodamos a classe teste, que chamará a função de calculo e retornará o valor, que será comparado ao esperado.
+<img src="https://i.imgur.com/CQJR6nt.png">
+<img src="https://i.imgur.com/LBaudrt.png">
