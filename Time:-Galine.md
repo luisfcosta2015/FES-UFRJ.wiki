@@ -258,7 +258,7 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
       <td> 0 </td>
       <td>Deixar bem documentado as atividades</td>
       <td>5 min</td>
-      <td></td> 
+      <td> X </td> 
     </tr>
     <tr>
     <tr>
