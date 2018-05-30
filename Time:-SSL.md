@@ -145,3 +145,11 @@ where Lower(t.nome_turma) like Lower('%{filtroNomeTurma}%')
  * Canvas, GitHub e Trello : https://drive.google.com/open?id=1XzYt4g5k0Bq7I5qItOW3xaVmJsW-KUSx
  * Métodos Ágeis : https://drive.google.com/open?id=1K-yI59eH8BABLswNHZjO0mM-Js-NFFVy
  * Testes unitários : https://drive.google.com/file/d/1q0ExklgBgaI_c3QFjfdzfAbcoPhYJ7aF/view?usp=sharing
+
+### Pomodoro - Progressos e avaliações:
+  9:15 - 9:45 - * Prós : Situação do repositório analisada; Verificadas as atividades de modo geral e feitas alterações na 
+                 wiki.
+                * Cotras : O tempo não permitiu mais avanços e alterações.
+
+10:00 - 10:30 - 
+
