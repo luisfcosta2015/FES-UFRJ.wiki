@@ -152,9 +152,19 @@ where Lower(t.nome_turma) like Lower('%{filtroNomeTurma}%')
                 <p> * Contras : O tempo não permitiu mais avanços e alterações.
 
   10:00 - 10:30 - 
+                <p> * Prós : Nova Sprint organizada; Levantamento e discussão sobre os próximos conteúdos
+  
+  14:30 - 14:45 -
+                <p> * Prós : Reparo de um erro simples; Análise breve do código.
+                <p> * Contras : Alguns problemas de comunicação.
 
+  15:00 - 15:30 -
+                <p> * Prós : Debate sobre os testes e dúvidas sobre o mesmo.
+                <p> * Contras : Não tínhamos algo pronto para ter maior base.
 
-
+  15:30 - 15:45 -
+                <p> * Prós : Conseguimos maior contato com outros times.
+                <p> * Contras : Alguns problemas técnicos impediram maior aproveitamento.
 ## JUNIT
 
 <p> A utilização do JUnit pode ser compreendida de maneira simples, e a sua utilização vai se aperfeiçoando conforme o domínio do desenvolvedor. Utilizarei um caso de exemplo para que o entendimento se dê de maneira simples.
