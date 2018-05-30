@@ -147,9 +147,9 @@ where Lower(t.nome_turma) like Lower('%{filtroNomeTurma}%')
  * Testes unitários : https://drive.google.com/file/d/1q0ExklgBgaI_c3QFjfdzfAbcoPhYJ7aF/view?usp=sharing
 
 ### Pomodoro - Progressos e avaliações:
-  9:15 - 9:45 - * Prós : Situação do repositório analisada; Verificadas as atividades de modo geral e feitas alterações na 
-                 wiki.
-                * Cotras : O tempo não permitiu mais avanços e alterações.
+  9:15 - 9:45 - 
+                <p> * Prós : Situação do repositório analisada; Verificadas as atividades de modo geral e feitas alterações na wiki.
+                <p> * Contras : O tempo não permitiu mais avanços e alterações.
 
-10:00 - 10:30 - 
+  10:00 - 10:30 - 
 
