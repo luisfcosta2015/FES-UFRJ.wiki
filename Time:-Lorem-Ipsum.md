@@ -137,3 +137,7 @@ Outro ponto importante que foi passado durante esse período foram as instruçõ
 Com o início da Sprint o grupo encontrou dificuldades em achar seu ritmo e dedicar o tempo necessário à realização das tarefas iniciais. Parte disso ocorreu por causa de tentativas mal sucedidas de instalação e configuração do ambiente de desenvolvimento. Isso também ocorreu por conta da má distribuição de tarefas. No começo da sprint não foram definidas quais tarefas seriam realizadas por quais membros e isso prejudicou a produtividade da equipe. Assim, as tarefas não foram executadas até o momento e não há mais o tempo necessário para a realização de todas elas.
 
 ## Pomodoro
+
+Método utilizado para dividir tarefas em parcelas pequenas de tempo, aumentando produtividade entre períodos de trabalho com intervalos de descanso.
+
+Para tarefa a ser realizada com o pomodoro, será realizado a Database, que tem sido um obstaculo para o resto do desenvolvimento para conseguir aliviar esta parte que tem sido mais difícil para o grupo.
