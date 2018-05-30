@@ -46,6 +46,10 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 ## BackLog
 |Eu como diretor quero gerar relatórios nos formatos pdf, excel e odt para me adequar a qualquer situação.|em andamento|
 
+## Tomate - 30/05/2018
+* Organização de tarefas - Descobrimos para que serve o pull request e sua importância no uso do git para integração, como nosso projeto ja estava integrado no git, não precisamos fazer esta etapa.
+A organização de pomodoro ajuda a separar as tarefas de forma coesa e simples :), contudo limita o tempo o que pressiona a finalização das tarefas.
+
 ##  Resumo I - Manifesto Ágil e Scrum
 
 Metodologia ágil é um modelo de esquematização e execução de projetos de maneira muito mais eficiente e comunicativa do que as clássicas. Uma das maneiras de executar o projeto por esta metodologia é utilizando o scrum, que em reuniões periódicas, normalmente semanais, mas com prazo máximo de um mês (não mais que isso), decide uma sequência de tarefas a serem executadas (sprints) além de estabelecer de maneira mais ampla tudo que deve ser executado pensando em seus prazos de entrega, a fim de cumprir com os requisitos dentro de seus prazos. 
@@ -81,6 +85,3 @@ Para desenvolver o projeto será utilizada a linguagem java, por isto, durante u
 ## Sprint 2
 
 ![](https://i.imgur.com/EjZZ5OP.png)
-
-## Atividade HackComb
-Organização do MarkDown
