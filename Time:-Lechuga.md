@@ -389,6 +389,17 @@ Essa sprint foi um pouco diferente pois estamos realizando ela usando a técnica
 <b>15:30h - 15:45</b> - Hangout entre times - Assunto Livre: aqui um time ajuda o outro com qualquer assunto
 
 <b>15:45h - 16:00h</b> - Hangout de encerramento e balanço da operação "Hackeando o combustível"
+&emsp;&emsp;<h3>Fotos: </h3> <br>
+<img src="https://imgur.com/0EW3y37.jpg"/>
+<img src="https://imgur.com/CBvVjCe.jpg"/>
+<img src="https://imgur.com/BMgaQLh.jpg"/>
+<img src="https://imgur.com/dDOyJba.jpg"/>
+<img src="https://imgur.com/uFjFCWb.jpg"/>
+<img src="https://imgur.com/EMbNZZc.jpg"/>
+<img src="https://imgur.com/rJ7EggY.jpg"/>
+<img src="https://imgur.com/DXDzHZ1.jpg"/>
+<img src="https://imgur.com/YxDXpw8.jpg"/>
+<img src="https://imgur.com/4HOlpUi.jpg"/>
 
 <a href="#contents">Back</a>
 </div>
