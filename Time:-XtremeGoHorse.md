@@ -194,9 +194,6 @@
   </tr>
   <tr>
     <td>5</td>
-
-  <tr>
-    <td>4</td>
     <td>A secretaria de educação deve acompanhar a situação das escolas, sem modificar os dados.</td>
   </tr>
   <tr>
