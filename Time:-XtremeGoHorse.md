@@ -108,9 +108,36 @@
     <td>Em sala foi continuada a visão sobre a importancia dos testes durante a criação de softwares. Falamos sobre os testes experimentais e emṕíricos, casos de teste (caixas pretas e brancas), particionamento e análise do valor limite. Continuamos o desenvolvimento do software merenda,  mantendo os encontros de domingo e a análise semanal. Para um grupo que os membros não se conheciam no início da matéria, o grupo tem conseguido manter bem a comunicação e o senso de divisão das tarefas.</td>
     <td> 20/05 </td>
     <td>  -  </td>
+  <tr>
+  <tr>
+    <td> Reação 10</td>
+    <td>Tivemos a continuação da matéria de testes. Na semana seguinte, não tivemos aula devido a greve dos caminhoneiros. Por conta disso, a matéria teve um dia de GoHorse com via hangouts e presencial. Tivemos uma sequência de interação muito positiva com os outros grupos nesse dia, bem como uma intensa troca de experiências.</td>
+    <td> 1/06 </td>
+    <td>  -  </td>
   <tr>    
   </tr></table>
 
+<h2> Sail Boat </h2>
+Ancora
+
+-Ociosidade dos alunos na sala de aula.
+-Utilização incorreta dos métodos ageis
+-Conflito de horário entre os membros
+
+Rochas
+
+-Feriados e greves atrapalhando as aulas
+-Provas e trabalhos tirando o foco do trabalho
+
+Ventos
+-Auxilio do professor e dos especialistas no projeto
+-Apoio de outros grupos
+-Feriados e greves disponibilizando horário para focar no trabalho
+
+Objetivo
+-Criar um software que atenda as necessidades das escolas de Duque de Caxias
+-Aprender na prática as metodologias ageis
+-Ter todo projeto documentado de forma bem esclarecida
 
 <h2> Lista de Power Ups! </h2>
 <table style="width:100%">
@@ -164,14 +191,7 @@
   </tr>
   <tr>
     <td>5</td>
-    <td>Os itens que sobrarem do mês, devem ser incluidos na tabela de alimentos do mês seguinte.</td>
- </table>
-  <tr>
-    <td> Reação 9</td>
-    <td>Em sala foi continuada a visão sobre a importancia dos testes durante a criação de softwares. Falamos sobre os testes experimentais e emṕíricos, casos de teste (caixas pretas e brancas), particionamento e análise do valor limite. Continuamos o desenvolvimento do software merenda,  mantendo os encontros de domingo e a análise semanal. Para um grupo que os membros não se conheciam no início da matéria, o grupo tem conseguido manter bem a comunicação e o senso de divisão das tarefas.</td>
-    <td> 20/05 </td>
-    <td>  -  </td>
-  <tr>    
+
   <tr>
     <td>4</td>
     <td>A secretaria de educação deve acompanhar a situação das escolas, sem modificar os dados.</td>
@@ -179,7 +199,9 @@
   <tr>
     <td>6</td>
     <td>Os itens que sobrarem do mês, devem ser incluidos na tabela de alimentos do mês seguinte.</td>
-  </tr> 
+  </tr>
+ </table>
+ 
  <h2>Tutorial de instação</h2>
 <table style="width:100%">
   <tr>
