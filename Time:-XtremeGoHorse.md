@@ -31,7 +31,7 @@
     <td>9</td>
     <td>9</td>
     <td>8</td>
-    <td>X</td>
+    <td> </td>
   </tr>
   <tr>
     <td>Gabriel</td>
@@ -55,7 +55,7 @@
     <td>9</td>
     <td>9</td>
     <td>9</td>
-    <td> </td>
+    <td>X</td>
   </tr>
 </table>
 
