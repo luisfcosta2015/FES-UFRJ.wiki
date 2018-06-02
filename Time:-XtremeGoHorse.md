@@ -118,23 +118,26 @@
   </tr></table>
 
 <h2> Sail Boat </h2>
-Ancora
+
+<b>Ancora</b>
 
 -Ociosidade dos alunos na sala de aula.
 -Utilização incorreta dos métodos ageis
 -Conflito de horário entre os membros
 
-Rochas
+<b>Rochas</b>
 
 -Feriados e greves atrapalhando as aulas
 -Provas e trabalhos tirando o foco do trabalho
 
-Ventos
+<b>Ventos</b>
+
 -Auxilio do professor e dos especialistas no projeto
 -Apoio de outros grupos
 -Feriados e greves disponibilizando horário para focar no trabalho
 
-Objetivo
+<b>Objetivo</b>
+
 -Criar um software que atenda as necessidades das escolas de Duque de Caxias
 -Aprender na prática as metodologias ageis
 -Ter todo projeto documentado de forma bem esclarecida
