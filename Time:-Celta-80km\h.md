@@ -52,6 +52,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 * Após o intervalo a issue a ser feita era Executar tarefas, que nós interpretamos como sendo terminar as tarefas da sprint anterior ou fazer o sprint planning. Optamos por fazer o sprint planning.
 * Backlog: Configurar o banco no pc, Configurar os botões da tela Principal para só aparecer as opções permitidas ao usuario, Conectar todas as partes do codigo no BdManager, conseguir gerar o Relatorio nos formatos de texto, Terminar de colocar as informações da capa relatorio
 * Conversa entre times: foi de muita utilidade a conversa entre times, pois pudemos ver como outros times estavam tratando a ideia dos testes unitários usando junit e mockito.
+* Testes: estávamos muito perdidos sobre como faríamos para automatizar os testes de interface, mas não tínhamos percebido que já podíamos ter começado com os testes de unidade, utilizando o JUnit e o Mockito. Como estamos usando a IDE Netbeans e a mesma possui integração com JUnit, criar os testes de unidade acabou se tornando uma tarefa muito menos complicada do que parecia a princípio. Nos testes de unidade, testaríamos método por método de cada classe.
 Fotos:
 ![](https://i.imgur.com/QXDHCwx.jpg)
 ![](https://i.imgur.com/6uUcFWv.jpg)
