@@ -48,7 +48,13 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | ------------- | ------------- |
 | Eu como diretor quero gerar relatórios nos formatos pdf, excel e odt para me adequar a qualquer situação  | To do |
 | Eu como diretor quero gerar o relatório de maneira sequencial para ter mais praticidade  | Done |
-| Eu como diretor quero gerar o relatório de maneira sequencial para ter mais praticidade  | Done |
+| Eu como diretor quero poder lançar atualizações diárias para poder não ter todo o trabalho de uma vez  | Done |
+| Eu como diretor quero poder lançar atualizações diárias para poder não ter todo o trabalho de uma vez  | Done |
+| Eu como diretor quero poder lançar atualizações diárias para poder não ter todo o trabalho de uma vez  | Done |
+| Eu como diretor quero poder lançar atualizações diárias para poder não ter todo o trabalho de uma vez  | Done |
+| Eu como diretor quero poder lançar atualizações diárias para poder não ter todo o trabalho de uma vez  | Done |
+| Eu como diretor quero poder lançar atualizações diárias para poder não ter todo o trabalho de uma vez  | Done |
+| Eu como diretor quero poder lançar atualizações diárias para poder não ter todo o trabalho de uma vez  | Done |
 
 ## Tomate - 30/05/2018
 * Organização de tarefas - Descobrimos para que serve o pull request e sua importância no uso do git para integração, como nosso projeto ja estava integrado no git, não precisamos fazer esta etapa.
