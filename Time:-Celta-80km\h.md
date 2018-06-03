@@ -44,7 +44,9 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 |Resumo IV | Resume as aulas dos dias 14/05 e 16/05, cujo tema foi testes | [22/mai](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Rea%C3%A7%C3%B5es/C%C3%B3pia%20de%20aula%2014%252F05.pdf) |
 
 ## BackLog
-|Eu como diretor quero gerar relatórios nos formatos pdf, excel e odt para me adequar a qualquer situação.|em andamento|
+| Eu como diretor quero gerar relatórios nos formatos pdf, excel e odt para me adequar a qualquer situação  | To do |
+| Eu como diretor quero gerar o relatório de maneira sequencial para ter mais praticidade  | Done |
+| Eu como diretor quero gerar o relatório de maneira sequencial para ter mais praticidade  | Done |
 
 ## Tomate - 30/05/2018
 * Organização de tarefas - Descobrimos para que serve o pull request e sua importância no uso do git para integração, como nosso projeto ja estava integrado no git, não precisamos fazer esta etapa.
