@@ -44,6 +44,8 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 |Resumo IV | Resume as aulas dos dias 14/05 e 16/05, cujo tema foi testes | [22/mai](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Rea%C3%A7%C3%B5es/C%C3%B3pia%20de%20aula%2014%252F05.pdf) |
 
 ## BackLog
+| História | Status |
+| ------------- | ------------- |
 | Eu como diretor quero gerar relatórios nos formatos pdf, excel e odt para me adequar a qualquer situação  | To do |
 | Eu como diretor quero gerar o relatório de maneira sequencial para ter mais praticidade  | Done |
 | Eu como diretor quero gerar o relatório de maneira sequencial para ter mais praticidade  | Done |
