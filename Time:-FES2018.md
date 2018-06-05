@@ -317,17 +317,23 @@ Avisem aos pais, irmãos namorado(a)s, amigo(a)s que você estarão ocupados dur
 
 <h1>## HackComb</h1>
 
+
 (Foto)
 
-<p> - Primeiramente os membros se reuniram na sala presencialmente e online, o professor começou a explicar como seria feita a dinamica do dia, explicou sobre o hangout, sobre o método do pomodoro, que basicamente teremos o tempo dividido entre, horario de trabalho, de reunião e descanço.</p>
-<p> - Após o primeiro Hangout trabalhamos na wiki, escrevendo sobre o pomodoro e sua utilização, descansamos e começamos a executar as tarefas do issues.</p>
-<p> - Aconteceram outros Hangouts que foram feitos com o feedback dos alunos que não estavam na sala e sim que estavam online, para o professor poder saber como está a situação de todos os alunos.</p>
-<p> - A partir dos feedbacks foi relatado que houveram resultados positivos e negativos.</p>
-<p> - Entre os feedbacks positivos os alunos retornaram que estavam conseguindo recuperar atrasos e resolver os problemas que estavam sendo propostos.</p>
-<p> - Entre os feedbacks negativos foi relatado dificuldade com administração com o tempo e saber exatamente o que deveria fazer.</p>
-<p> - O professor diferenciou entre "Pega peso" e "como tarefas"</p>
-<p> - Nos últimos Hangouts foram feitas: </p>
-<ul> 
-  <li>Avaliações sobre o dia;</li>
-  <li>Uma apresentação curta sobre como é a estrutura dos testes automatizados em Java (frameworks como JUnit e Mockito), incluindo demonstração de código através de compartilhamento de tela. E como estes testes podem ajudar na produção do software;</li>
-  <li>E uma reflexão sobre como foi o trabalho organizado em pomodoro e como o descanso é importante em grandes produções e como ele pode ser usado a favor da produtividade;</li></ul>
+<p align="justify">Primeiramente os membros se reuniram na sala presencialmente e online, o professor começou a explicar como seria feita a dinamica do dia, explicou sobre o hangout, sobre o método do pomodoro, que basicamente teremos o tempo dividido entre, horário de trabalho, de reunião e descanço.</p>
+
+<p align="justify">Após o primeiro Hangout trabalhamos na wiki, escrevendo sobre o pomodoro e sua utilização, descansamos e começamos a executar as tarefas das issues.</p>
+
+<p align="justify">Aconteceram outros Hangouts que foram feitos com o feedback dos alunos que não estavam na sala e sim que estavam online, para o professor poder saber como está a situação de todos os alunos.</p>
+
+<p align="justify">A partir dos feedbacks foi relatado que houveram resultados positivos e negativos.</p>
+
+<p align="justify">Entre os feedbacks positivos os alunos retornaram que estavam conseguindo recuperar atrasos e resolver os problemas que estavam sendo propostos.</p>
+
+<p align="justify">Entre os feedbacks negativos foi relatado dificuldade com administração com o tempo e saber exatamente o que deveria fazer.</p>
+
+<p align="justify">O professor diferenciou entre "Pega peso" e "come tarefas"</p>
+Nos últimos Hangouts foram feitas: 
+  - Avaliações sobre o dia;
+  - Uma apresentação curta sobre como é a estrutura dos testes automatizados em Java (frameworks como JUnit e Mockito), incluindo demonstração de código através de compartilhamento de tela. E como estes testes podem ajudar na produção do software;
+  - Uma reflexão sobre como foi o trabalho organizado com o método pomodoro, como o descanso é importante em grandes produções e como ele pode ser usado a favor da produtividade;
