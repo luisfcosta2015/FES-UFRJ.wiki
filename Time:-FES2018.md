@@ -318,7 +318,6 @@ Avisem aos pais, irmãos namorado(a)s, amigo(a)s que você estarão ocupados dur
 <h1>## HackComb</h1>
 
 ![](https://i.imgur.com/Zp4s0FG.jpg)
-(Foto)
 
 <p align="justify">Primeiramente os membros se reuniram na sala presencialmente e online, o professor começou a explicar como seria feita a dinamica do dia, explicou sobre o hangout, sobre o método do pomodoro, que basicamente teremos o tempo dividido entre, horário de trabalho, de reunião e descanço.</p>
 
@@ -335,5 +334,62 @@ Avisem aos pais, irmãos namorado(a)s, amigo(a)s que você estarão ocupados dur
 <p align="justify">O professor diferenciou entre "Pega peso" e "come tarefas"</p>
 Nos últimos Hangouts foram feitas: 
   - Avaliações sobre o dia;
-  - Uma apresentação curta sobre como é a estrutura dos testes automatizados em Java (frameworks como JUnit e Mockito), incluindo demonstração de código através de compartilhamento de tela. E como estes testes podem ajudar na produção do software;
-  - Uma reflexão sobre como foi o trabalho organizado com o método pomodoro, como o descanso é importante em grandes produções e como ele pode ser usado a favor da produtividade;
+  <p align="justify">- Uma apresentação curta sobre como é a estrutura dos testes automatizados em Java (frameworks como JUnit e Mockito), incluindo demonstração de código através de compartilhamento de tela. E como estes testes podem ajudar na produção do software,</p>
+  <p align="justify">- Uma reflexão sobre como foi o trabalho organizado com o método pomodoro, como o descanso é importante em grandes produções e como ele pode ser usado a favor da produtividade</p>
+
+Fotos dos trabalhos:
+
+![](https://i.imgur.com/vwTUyHQ.jp)
+
+![](https://i.imgur.com/AQbcWXt.jpg)
+
+![](https://i.imgur.com/yTLyUdY.jpg)
+
+![](https://i.imgur.com/nNPy8Gc.jpg)
+
+![](https://i.imgur.com/j88XxUG.jpg)
+
+![](https://i.imgur.com/3OimAHB.jpg)
+
+![](https://i.imgur.com/vgLTMPP.jpg)
+
+![](https://i.imgur.com/0PvBQYJ.jpg)
+
+![](https://i.imgur.com/DDdBeRu.jpg)
+
+![](https://i.imgur.com/PgJDw8I.jpg)
+
+![](https://i.imgur.com/Idv9mEx.jpg)
+
+![](https://i.imgur.com/Eq6T4MD.jpg)
+
+![](https://i.imgur.com/lvsaXLr.jpg)
+
+![](https://i.imgur.com/q8Kgfwc.jpg)
+
+![](https://i.imgur.com/cirXFRv.jpg)
+
+![](https://i.imgur.com/Z32XiWN.jpg)
+
+![](https://i.imgur.com/4imkS3w.jpg)
+
+![](https://i.imgur.com/nzZBcXw.jpg)
+
+![](https://i.imgur.com/Qsufh7n.jpg)
+
+![](https://i.imgur.com/r2B7WXS.jpg)
+
+![](https://i.imgur.com/yfRlENk.jpg)
+
+![](https://i.imgur.com/y9TLSPD.jpg)
+
+![](https://i.imgur.com/CAZsBMD.jpg)
+
+![](https://i.imgur.com/SKrYihM.jpg)
+
+![](https://i.imgur.com/AZ9cK44.jpg)
+
+![](https://i.imgur.com/y0qKOkL.jpg)
+
+![](https://i.imgur.com/RAKlmba.jpg)
+
