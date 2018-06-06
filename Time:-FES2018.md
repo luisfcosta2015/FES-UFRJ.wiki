@@ -317,7 +317,7 @@ Avisem aos pais, irmãos namorado(a)s, amigo(a)s que você estarão ocupados dur
 
 <h1>## HackComb</h1>
 
-
+![](https://i.imgur.com/Zp4s0FG.jpg)
 (Foto)
 
 <p align="justify">Primeiramente os membros se reuniram na sala presencialmente e online, o professor começou a explicar como seria feita a dinamica do dia, explicou sobre o hangout, sobre o método do pomodoro, que basicamente teremos o tempo dividido entre, horário de trabalho, de reunião e descanço.</p>
