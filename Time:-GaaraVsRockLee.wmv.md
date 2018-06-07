@@ -176,4 +176,4 @@ Querie: Enumerar Alunos por Turma|10|YEP
 Querie: Enumerar Disciplinas por Turma|10|YEP
 Implementação das funções de criação de componente|30|YEP
 Estruturação do Backlog no Trello|20|YEP
-Esquematizar Novo Design das telas|30|NOPE
+Esquematizar Novo Design das telas|30|YEP
