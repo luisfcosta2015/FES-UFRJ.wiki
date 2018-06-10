@@ -188,7 +188,7 @@
     <td> Atividade Casos de Uso </td>
     <td> Montar o documento de Casos de Uso referente ao Trabalho final da Disciplina </td>
     <td> 11/06 </td>
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0406---0606-">Link</td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-casos-de-uso-">Link</td>
   </tr>
   <tr> 
     <td> Reação 13 </td>
