@@ -185,6 +185,12 @@
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0406---0606-">Link</td>
   </tr>
   <tr> 
+    <td> Atividade Casos de Uso </td>
+    <td> Montar o documento de Casos de Uso referente ao Trabalho final da Disciplina </td>
+    <td> 11/06 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0406---0606-">Link</td>
+  </tr>
+  <tr> 
     <td> Reação 13 </td>
     <td> Parágrafo em relação ao que aconteceu na aula de 11/06-13/06 </td>
     <td> 18/06 </td>
@@ -321,7 +327,69 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 <h5> Larissa: </h5>
 <p align="justify">Como ponto negativo dessa dinâmica é preciso destacar a minha falta de organização, ao pegar mais tarefas do que sozinha conseguia fazer de fato; muitas vezes a questão do tempo, ou seja, quando engajava em uma etapa do projeto era preciso interromper por conta do tempo que havia acabado; e sem contar com o fato de ter participado remotamente, por conta da distância. Já como ponto positivo destaco a atividade como um todo, pois por meio dela pude ter noção e aprendizado de tarefas que a principio não eram para ser realizadas por mim, com isso pude ter uma melhor noção da dimensão do projeto; e, no momento da manhã principalmente, foi muito proveitoso para ter um contato com o repositório do projeto e com a wiki, podendo verificar e corrigir eventuais falhas que tinham na página.</p> 
 <p align="justify">Por mais que a produção de código não tenha sido no nível esperado (podendo marcar somente um dos elementos da lista do Pomodoro) é possível concluir que o dia foi produtivo e bem proveitoso, mesmo tendo esbarrado em diversos erros enquanto tentava executar outras tarefas.</p>
-<p align="justify">É possível ler sobre as atividades ao longo do dia e como isso afetou a equipe na parte de reações (<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-hackcomb-3005">HACKCOMB</a>), onde ao longo do dia fui documentado cada passo, dúvida e resultado de pesquisa.</p>
+<p align="justify">É possível ler sobre as atividades ao longo do dia e como isso afetou a equipe na parte de reações (<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-hackcomb-3005">HACKCOMB</a>), onde ao longo do dia foi documentado cada passo, dúvida e resultado de pesquisa.</p>
+
+<h1> Casos de Uso </h1>
+
+<h3> 1. Objetivo </h3>
+<li> Customizar Relatório </li>
+<h3> 2. Atores </h3>
+<li> Funcionários da Prefeitura de Caxias </li>
+<h3> 3. Pré-condições </h3>
+<li> Ter o software instalado e rodando na máquina </li>
+<h3> 4. Pós-condições </h3>
+<li> Ter o relatório de gráficos gerado </li>
+<h3> 5. Fluxo Básico </h3>
+<table>
+ <tr>
+  <th> Passo </th>
+  <th> Descrição </th>
+ </tr>
+ <tr>
+  <td> 1 </td>
+  <td> O funcionário escolhe o relatório Relação Aluno/Ano escolar</td>
+ </tr>
+ <tr> 
+  <td> 2.1 </td>
+  <td> O funcionário escolhe a Escola </td>
+ </tr>
+ <tr>
+  <td> 2.2 </td>
+  <td> O funcionário escolhe a Turma </td>
+ </tr>
+ <tr> 
+  <td> 2.3 </td>
+  <td> O funcionário escolhe o tipo de Gráfico </td>
+ </tr>
+ <tr>
+  <td> 2.4 </td>
+  <td> O funcionário aperta no botão para gerar o relatório </td>
+ </tr>
+ <tr>
+  <td> 3 </td>
+  <td> O sistema apresenta uma prévia do relatório em Jasper Viewer </td>
+ </tr>
+ <tr>
+  <td> 4 </td>
+  <td> O usuário salva o relatório em .odt </td>
+ </tr>
+</table>
+<h3> Fluxo alternativo </h3>
+<li> Nome: o sistema não gerar o relatório </li>
+<table>
+ <tr>
+  <th> Passo </th>
+  <th> Descrição </th>
+ </tr>
+ <tr>
+  <td> 1 </td>
+  <td> O sistema apresenta uma mensagem de erro </td>
+ </tr>
+ <tr> 
+  <td> 2 </td>
+  <td> O caso de uso encerra </td>
+ </tr>
+</table>
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
 <p align="center"> Tutorial de Git rápido: </p>
