@@ -178,6 +178,18 @@
     <td> 30/05 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-pomodoro-">Link</a> </td>
   </tr>
+  <tr> 
+    <td> Reação 12 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 04/06-16/06 </td>
+    <td> 11/06 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0406---0606-">Link</td>
+  </tr>
+  <tr> 
+    <td> Reação 13 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 11/06-13/06 </td>
+    <td> 18/06 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-1106---1306-">Link</td>
+  </tr>
 </table> 
 <br>
 <br>
@@ -397,6 +409,35 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 <br> 
 
 <h1> Parágrafos</h1>
+
+<h2> Reação da semana 11/06 - 13/06 </h2>
+<p align="justify">
+
+</p>
+
+<h2> Reação da semana 04/06 - 06/06 </h2>
+<p align="justify">
+Na aula de segunda-feira, dado que havia um tempo que não tinha aula, o professor Eber iniciou revisando os métodos para gerar casos de teste e suas definições, ou seja, o método da Caixa Preta em que o teste é feito pela especificação e o da Caixa Branca que o teste é feito a partir do código fonte. Prosseguindo com o conteúdo novo, o professor fez o questionamento de “Como especificar o Software?” dando várias explicações de se pode facilitar o processo de especificação:</p>
+<li> Nome do método; Parâmetros; saída. </li>
+<li>Um comentário explicando o que a função faz.</li>
+<li>Sugeriu a ferramenta OCL.</li>
+<li>E explicou também que poderia ser feito em português normal também.</li>
+<br>
+<p align="justify">
+Dessa forma prosseguiu para para o Casos de uso que é um tipo de especificação que funciona como uma “História arrumada”, como o próprio professor disse.O relatório de Casos de é dividido em diferentes partes:</p>
+<li> Pré condição - Em que estado o sistema precisa estar para rodar </li>
+<li>Pós condição - O que eu espero quando o sistema termina </li>
+<li> Fluxo de sucesso - Caso de sucesso (não tem nenhum jump) </li>
+<li> Caso de utilização - O que o usuário pode fazer no Software </li>
+<li> Fluxo Alternativo - Condicional e repetição </li>
+<br>
+<p align="justify">
+Assim, prosseguimos a aula com um esboço do que seria o caso de uso do nosso Software que estamos produzindo na matéria:</p>
+<div align="center"><a href="https://ibb.co/fYnra8"><img src="https://preview.ibb.co/mL0Ba8/photo4965538530336024546.jpg" alt="photo4965538530336024546" border="0"></a></div>
+
+<p align="justify">
+Já na quarta-feira (06/06), seguimos com o Sprint Review da sprint#7 que foi a sprint do HackComb, os detalhes podem ser vistos <a href=”https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Sprint/sprint%237.md”aqui</a>. E assim, demos início a sprint#8.
+</p>
 
 <h2> HACKCOMB (30/05)</h2>
 <p align="justify">Dado a âncora que surgiu de última hora, a falta de combustível de última hora, o professor Luis conseguiu bolar uma forma de transformar essa âncora em um vento, surgindo com a ideia do HACKCOMB. A ideia é funcionar como uma espécie de Hackaton, um vez que as aulas foram suspensas por conta da greve era uma boa oportunidade de fazer com que os alunos se juntassem afim de dar uma avançada com o projeto por meio de colaboração com outros times, seja presencial ou remotamente (que é o caso da nossa equipe).</p>
