@@ -121,26 +121,36 @@
 
 <b>Ancora</b>
 
--Ociosidade dos alunos na sala de aula.
--Utilização incorreta dos métodos ageis
--Conflito de horário entre os membros
+<p>-Ociosidade dos alunos na sala de aula.</p>
+<p>-Utilização incorreta dos métodos ageis</p>
+<p>-Conflito de horário entre os membros</p>
 
 <b>Rochas</b>
 
--Feriados e greves atrapalhando as aulas
--Provas e trabalhos tirando o foco do trabalho
+<p>-Feriados e greves atrapalhando as aulas</p>
+<p>-Provas e trabalhos tirando o foco do trabalho</p>
 
 <b>Ventos</b>
 
--Auxilio do professor e dos especialistas no projeto
--Apoio de outros grupos
--Feriados e greves disponibilizando horário para focar no trabalho
+<p>-Auxilio do professor e dos especialistas no projeto</p>
+<p>-Apoio de outros grupos</p>
+<p>-Feriados e greves disponibilizando horário para focar no trabalho</p>
 
 <b>Objetivo</b>
 
--Criar um software que atenda as necessidades das escolas de Duque de Caxias
--Aprender na prática as metodologias ageis
--Ter todo projeto documentado de forma bem esclarecida
+<p>-Criar um software que atenda as necessidades das escolas de Duque de Caxias</p>
+<p>-Aprender na prática as metodologias ageis</p>
+<p>-Ter todo projeto documentado de forma bem esclarecida</p>
+
+<h2>Pomodoro</h2>
+
+<p>Pomodoro é um método de gerenciamento de tempo que utiliza os momentos de alta produtividade da pessoa, para que ela tenha um alto desempenho em suas atividades. A técnica utiliza a ideia de 25/5, trabalhe por 25 minutos e descanse 5, assim você sempre utilizará seu potencial máximo.</p>
+
+<p>No HackComb utilizamos o pomodoro para nos auxiliar com o tempo, fazíamos atividades de meia hora e hangouts de 15 minutos para conversar com os outros times e com o professor sobre a atividade, Quando não fazíamos hangouts descansávamos por 15 minutos.</p>
+
+<p>Foi um dia muito bom para conhecer uma empresa de desenvolvimento ágil e para conversar com os times sobre o projeto.</p>
+
+
 
 <h2> Lista de Power Ups! </h2>
 <table style="width:100%">
