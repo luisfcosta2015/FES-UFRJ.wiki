@@ -56,11 +56,11 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como diretor gostaria que cálculos usando dados pré-inseridos fossem feitos pelo sistema para que eu tenha mais praticidade. | To do |
 | Eu como diretor gostaria de lançar diretamente os itens usados no cardápio para que não gaste tempo procurando um a um na tabela. | Done |
 | Eu como administrador quero poder mudar aspectos do modelo de relatório a fim de que todos os computadores utilizem o novo modelo | To do |
-| Eu como leitor quero poder filtrar os relatórios por escola para facilitar minha busca | To do |
+| Eu como leitor quero poder filtrar os relatórios por escola para facilitar minha busca | Done |
 | Eu como leitor quero poder filtrar os relatórios por mês de referência para facilitar minha busca | To do |
-| Eu como usuário do sistema gostaria de poder ter acesso ao sistema através de um login e senha a fim de que possa trabalhar efetivamente. | To do |
+| Eu como usuário do sistema gostaria de poder ter acesso ao sistema através de um login e senha a fim de que possa trabalhar efetivamente. | Done |
 | Eu como administrador quero poder gerar novos perfis a fim de que possa dar acesso a outras pessoas de acordo com seu nível de acesso. | Done |
-| Eu como usuário gostaria que todos os arquivos fossem salvos em um banco de dados para centralizar a informação. | To do |
+| Eu como usuário gostaria que todos os arquivos fossem salvos em um banco de dados para centralizar a informação. | Done |
 | Eu como usuário quero poder interagir com uma tela de login a fim de que a aplicação fique mais intuitiva e organizada | Done |
 | Eu como administrador quero adicionar e modificar permissões por tipo de usuário para que tenha mais liberdade de modificar futuramente. | Done |
 
