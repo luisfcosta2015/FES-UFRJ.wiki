@@ -332,7 +332,7 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 <h1> Casos de Uso </h1>
 <h2> NOME: Gerar Relatório Gráfico </h2> 
 <h3> 1. Objetivo </h3>
-<li> Customizar Relatório </li>
+<li> Gerar um relatório com Gráficos de Pizza e Barra </li>
 <h3> 2. Atores </h3>
 <li> Funcionários da Prefeitura de Caxias </li>
 <h3> 3. Pré-condições </h3>
