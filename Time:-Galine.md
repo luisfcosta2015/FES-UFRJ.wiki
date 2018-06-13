@@ -330,13 +330,13 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 <p align="justify">É possível ler sobre as atividades ao longo do dia e como isso afetou a equipe na parte de reações (<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-hackcomb-3005">HACKCOMB</a>), onde ao longo do dia foi documentado cada passo, dúvida e resultado de pesquisa.</p>
 
 <h1> Casos de Uso </h1>
-
+<h2> NOME: Gerar Relatório Gráfico </h2> 
 <h3> 1. Objetivo </h3>
 <li> Customizar Relatório </li>
 <h3> 2. Atores </h3>
 <li> Funcionários da Prefeitura de Caxias </li>
 <h3> 3. Pré-condições </h3>
-<li> Ter o software instalado e rodando na máquina </li>
+<li> Ter selecionado a opção correta de Relatório “Relação Aluno/Ano escolar” </li>
 <h3> 4. Pós-condições </h3>
 <li> Ter o relatório de gráficos gerado </li>
 <h3> 5. Fluxo Básico </h3>
@@ -374,22 +374,7 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
   <td> O usuário salva o relatório em .odt </td>
  </tr>
 </table>
-<h3> Fluxo alternativo </h3>
-<li> Nome: o sistema não gerar o relatório </li>
-<table>
- <tr>
-  <th> Passo </th>
-  <th> Descrição </th>
- </tr>
- <tr>
-  <td> 1 </td>
-  <td> O sistema apresenta uma mensagem de erro </td>
- </tr>
- <tr> 
-  <td> 2 </td>
-  <td> O caso de uso encerra </td>
- </tr>
-</table>
+
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
 <p align="center"> Tutorial de Git rápido: </p>
