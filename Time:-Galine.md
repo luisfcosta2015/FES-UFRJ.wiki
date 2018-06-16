@@ -196,6 +196,12 @@
     <td> 18/06 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-1106---1306-">Link</td>
   </tr>
+  <tr> 
+    <td> Reação 14 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 18/06-20/06 </td>
+    <td> 25/06 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-1806---2006-">Link</td>
+  </tr>
 </table> 
 <br>
 <br>
@@ -463,9 +469,17 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 
 <h1> Parágrafos</h1>
 
-<h2> Reação da semana 11/06 - 13/06 </h2>
+<h2> Reação da semana 18/06 - 20/06 </h2>
 <p align="justify">
 
+</p>
+
+<h2> Reação da semana 11/06 - 13/06 </h2>
+<p align="justify">
+Na aula de segunda-feira, devido a greve dos rodoviários, a presença na aula foi baixíssima, por conta disso o professor Eber fez a escolha de cancelar a aula, porém, para os presente, ele falou sobre como o levantamento e  documentação de requisitos representa 20% do custo da produção de um Software. Em seguida, falou sobre os Requisitos funcionais que são as iterações do usuário com a aplicação (feito por meio de Casos de uso) e dos Requisitos não funcionais que são as restrições no projeto ou na implementação. E assim, aproveitou para se aprofundar um pouco mais nos casos de uso funcionais, explicando que o Diagrama de Casos de uso é uma das melhores formas para ter uma visão global do sistema por dar um panorama visual. Dessa forma, explicou sobre o UML, que é uma linguagem para diagramas. Assim, para concluir, revisou sobre os tópicos que são vistos como testes no Casos de uso, a pré condição (uma expressão lógica, logo se falhar não pode ocorrer) e a pós condição (uma expressão lógica que se tornará verdadeira depois).
+</p>
+<p align="justify">
+Já na aula de quarta, de laboratório, o professor Luis pediu para que os grupos compartilhassem alguns do problema e tentassem se ajudar. No caso, nossa equipe conversou com a o time SSL, onde podemos conversar mais sobre o JUnit, recomendando esse <a href=”https://www.youtube.com/watch?v=Bld3644bIAo”>tutorial</a> para preparar o ambiente de teste na IDE que estamos usando. E na hora da volta, eles conversaram sobre como estão trabalhando com o banco de dados, explicando que, na verdade, não estão usando o Dump do Banco de dados, e sim o próprio iEducar, tendo que instalar o sistema para conseguir usar o banco, com isso eles nos recomendaram o seguinte <a href=”https://softwarepublico.gov.br/gitlab/i-educar/i-educar/wikis/instalando-ieducar-com-docker”>tutorial</a>, caso fossemos usar a mesma estratégia que eles. Por fim, seguimos com a retrospectiva da <a href=”https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Sprint/sprint%238.md”>Sprint#8</a> e a revisão do <a href=”href=”https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-casos-de-uso-””>Casos de uso</a> com a cliente.
 </p>
 
 <h2> Reação da semana 04/06 - 06/06 </h2>
