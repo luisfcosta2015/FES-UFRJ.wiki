@@ -33,7 +33,7 @@
 
 <h1> Andamento das Sprints - Gráfico Burndown</h1>
 <div align="center">
-    <a href="https://imgbb.com/"><img src="https://image.ibb.co/e7zcvy/chart.png" alt="chart" border="0"></a>
+    <a href="https://imgbb.com/"><img src="https://image.ibb.co/i3XAV8/chart.png" alt="chart" border="0"></a>
 </div>
 <p align="justify">O gráfico indica a quantidade de horas estimadas que deveriam ser trabalhadas durante a sprint (em rosa) e quanto realmente foi trabalhado (em verde). As datas indicam o início de cada sprint.</p>
 
@@ -178,6 +178,30 @@
     <td> 30/05 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-pomodoro-">Link</a> </td>
   </tr>
+  <tr> 
+    <td> Reação 12 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 04/06-16/06 </td>
+    <td> 11/06 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0406---0606-">Link</td>
+  </tr>
+  <tr> 
+    <td> Atividade Casos de Uso </td>
+    <td> Montar o documento de Casos de Uso referente ao Trabalho final da Disciplina </td>
+    <td> 11/06 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-casos-de-uso-">Link</td>
+  </tr>
+  <tr> 
+    <td> Reação 13 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 11/06-13/06 </td>
+    <td> 18/06 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-1106---1306-">Link</td>
+  </tr>
+  <tr> 
+    <td> Reação 14 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 18/06-20/06 </td>
+    <td> 25/06 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-1806---2006-">Link</td>
+  </tr>
 </table> 
 <br>
 <br>
@@ -309,7 +333,54 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
 <h5> Larissa: </h5>
 <p align="justify">Como ponto negativo dessa dinâmica é preciso destacar a minha falta de organização, ao pegar mais tarefas do que sozinha conseguia fazer de fato; muitas vezes a questão do tempo, ou seja, quando engajava em uma etapa do projeto era preciso interromper por conta do tempo que havia acabado; e sem contar com o fato de ter participado remotamente, por conta da distância. Já como ponto positivo destaco a atividade como um todo, pois por meio dela pude ter noção e aprendizado de tarefas que a principio não eram para ser realizadas por mim, com isso pude ter uma melhor noção da dimensão do projeto; e, no momento da manhã principalmente, foi muito proveitoso para ter um contato com o repositório do projeto e com a wiki, podendo verificar e corrigir eventuais falhas que tinham na página.</p> 
 <p align="justify">Por mais que a produção de código não tenha sido no nível esperado (podendo marcar somente um dos elementos da lista do Pomodoro) é possível concluir que o dia foi produtivo e bem proveitoso, mesmo tendo esbarrado em diversos erros enquanto tentava executar outras tarefas.</p>
-<p align="justify">É possível ler sobre as atividades ao longo do dia e como isso afetou a equipe na parte de reações (<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-hackcomb-3005">HACKCOMB</a>), onde ao longo do dia fui documentado cada passo, dúvida e resultado de pesquisa.</p>
+<p align="justify">É possível ler sobre as atividades ao longo do dia e como isso afetou a equipe na parte de reações (<a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine#-hackcomb-3005">HACKCOMB</a>), onde ao longo do dia foi documentado cada passo, dúvida e resultado de pesquisa.</p>
+
+<h1> Casos de Uso </h1>
+<h2> NOME: Gerar Relatório Gráfico </h2> 
+<h3> 1. Objetivo </h3>
+<li> Gerar um relatório com Gráficos de Pizza e Barra </li>
+<h3> 2. Atores </h3>
+<li> Funcionários da Prefeitura de Caxias </li>
+<h3> 3. Pré-condições </h3>
+<li> Ter selecionado a opção correta de Relatório “Relação Aluno/Ano escolar” </li>
+<h3> 4. Pós-condições </h3>
+<li> Ter o relatório de gráficos gerado </li>
+<h3> 5. Fluxo Básico </h3>
+<table>
+ <tr>
+  <th> Passo </th>
+  <th> Descrição </th>
+ </tr>
+ <tr>
+  <td> 1 </td>
+  <td> O funcionário escolhe o relatório Relação Aluno/Ano escolar</td>
+ </tr>
+ <tr> 
+  <td> 2.1 </td>
+  <td> O funcionário escolhe a Escola </td>
+ </tr>
+ <tr>
+  <td> 2.2 </td>
+  <td> O funcionário escolhe a Turma </td>
+ </tr>
+ <tr> 
+  <td> 2.3 </td>
+  <td> O funcionário escolhe o tipo de Gráfico </td>
+ </tr>
+ <tr>
+  <td> 2.4 </td>
+  <td> O funcionário aperta no botão para gerar o relatório </td>
+ </tr>
+ <tr>
+  <td> 3 </td>
+  <td> O sistema apresenta uma prévia do relatório em Jasper Viewer </td>
+ </tr>
+ <tr>
+  <td> 4 </td>
+  <td> O usuário salva o relatório em .odt </td>
+ </tr>
+</table>
+
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
 <p align="center"> Tutorial de Git rápido: </p>
@@ -397,6 +468,43 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 <br> 
 
 <h1> Parágrafos</h1>
+
+<h2> Reação da semana 18/06 - 20/06 </h2>
+<p align="justify">
+
+</p>
+
+<h2> Reação da semana 11/06 - 13/06 </h2>
+<p align="justify">
+Na aula de segunda-feira, devido a greve dos rodoviários, a presença na aula foi baixíssima, por conta disso o professor Eber fez a escolha de cancelar a aula, porém, para os presente, ele falou sobre como o levantamento e  documentação de requisitos representa 20% do custo da produção de um Software. Em seguida, falou sobre os Requisitos funcionais que são as iterações do usuário com a aplicação (feito por meio de Casos de uso) e dos Requisitos não funcionais que são as restrições no projeto ou na implementação. E assim, aproveitou para se aprofundar um pouco mais nos casos de uso funcionais, explicando que o Diagrama de Casos de uso é uma das melhores formas para ter uma visão global do sistema por dar um panorama visual. Dessa forma, explicou sobre o UML, que é uma linguagem para diagramas. Assim, para concluir, revisou sobre os tópicos que são vistos como testes no Casos de uso, a pré condição (uma expressão lógica, logo se falhar não pode ocorrer) e a pós condição (uma expressão lógica que se tornará verdadeira depois).
+</p>
+<p align="justify">
+Já na aula de quarta, de laboratório, o professor Luis pediu para que os grupos compartilhassem alguns do problema e tentassem se ajudar. No caso, nossa equipe conversou com a o time SSL, onde podemos conversar mais sobre o JUnit, recomendando esse <a href=”https://www.youtube.com/watch?v=Bld3644bIAo”>tutorial</a> para preparar o ambiente de teste na IDE que estamos usando. E na hora da volta, eles conversaram sobre como estão trabalhando com o banco de dados, explicando que, na verdade, não estão usando o Dump do Banco de dados, e sim o próprio iEducar, tendo que instalar o sistema para conseguir usar o banco, com isso eles nos recomendaram o seguinte <a href=”https://softwarepublico.gov.br/gitlab/i-educar/i-educar/wikis/instalando-ieducar-com-docker”>tutorial</a>, caso fossemos usar a mesma estratégia que eles. Por fim, seguimos com a retrospectiva da <a href=”https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Sprint/sprint%238.md”>Sprint#8</a> e a revisão do <a href=”href=”https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-casos-de-uso-””>Casos de uso</a> com a cliente.
+</p>
+
+<h2> Reação da semana 04/06 - 06/06 </h2>
+<p align="justify">
+Na aula de segunda-feira, dado que havia um tempo que não tinha aula, o professor Eber iniciou revisando os métodos para gerar casos de teste e suas definições, ou seja, o método da Caixa Preta em que o teste é feito pela especificação e o da Caixa Branca que o teste é feito a partir do código fonte. Prosseguindo com o conteúdo novo, o professor fez o questionamento de “Como especificar o Software?” dando várias explicações de se pode facilitar o processo de especificação:</p>
+<li> Nome do método; Parâmetros; saída. </li>
+<li>Um comentário explicando o que a função faz.</li>
+<li>Sugeriu a ferramenta OCL.</li>
+<li>E explicou também que poderia ser feito em português normal também.</li>
+<br>
+<p align="justify">
+Dessa forma prosseguiu para para o Casos de uso que é um tipo de especificação que funciona como uma “História arrumada”, como o próprio professor disse.O relatório de Casos de é dividido em diferentes partes:</p>
+<li> Pré condição - Em que estado o sistema precisa estar para rodar </li>
+<li>Pós condição - O que eu espero quando o sistema termina </li>
+<li> Fluxo de sucesso - Caso de sucesso (não tem nenhum jump) </li>
+<li> Caso de utilização - O que o usuário pode fazer no Software </li>
+<li> Fluxo Alternativo - Condicional e repetição </li>
+<br>
+<p align="justify">
+Assim, prosseguimos a aula com um esboço do que seria o caso de uso do nosso Software que estamos produzindo na matéria:</p>
+<div align="center"><a href="https://ibb.co/fYnra8"><img src="https://preview.ibb.co/mL0Ba8/photo4965538530336024546.jpg" alt="photo4965538530336024546" border="0"></a></div>
+
+<p align="justify">
+Já na quarta-feira (06/06), seguimos com o Sprint Review da sprint#7 que foi a sprint do HackComb, os detalhes podem ser vistos <a href=”https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Sprint/sprint%237.md”aqui</a>. E assim, demos início a sprint#8.
+</p>
 
 <h2> HACKCOMB (30/05)</h2>
 <p align="justify">Dado a âncora que surgiu de última hora, a falta de combustível de última hora, o professor Luis conseguiu bolar uma forma de transformar essa âncora em um vento, surgindo com a ideia do HACKCOMB. A ideia é funcionar como uma espécie de Hackaton, um vez que as aulas foram suspensas por conta da greve era uma boa oportunidade de fazer com que os alunos se juntassem afim de dar uma avançada com o projeto por meio de colaboração com outros times, seja presencial ou remotamente (que é o caso da nossa equipe).</p>
