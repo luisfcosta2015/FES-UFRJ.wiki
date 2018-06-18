@@ -179,6 +179,12 @@
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-pomodoro-">Link</a> </td>
   </tr>
   <tr> 
+    <td> Reunião com o Daniel </td>
+    <td> Reunião com o Daniel, da comunidade Sou Java, para auxiliar com alguns problemas de testes </td>
+    <td> 09/06 </td>
+    <td><a href="">Link</td>
+  </tr>
+  <tr> 
     <td> Reação 12 </td>
     <td> Parágrafo em relação ao que aconteceu na aula de 04/06-16/06 </td>
     <td> 11/06 </td>
@@ -380,6 +386,15 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
   <td> O usuário salva o relatório em .odt </td>
  </tr>
 </table>
+
+<h1> Reunião com o Daniel </h1>
+<p align="justify">
+Dado que o grupo vinha apresentando uma certa dificuldade em conseguir manejar e projetar os testes para o nosso Software, dado que a maioria das funções não possui ou retorno, ou então, aquela que possui o tipo de retorno é complexo e difícil de ser trabalhado. O grupo, então, ao conversar com o professor Luis foi sugerido que colocássemos retornos simbólicos para as funções, para ao menos conseguirmos usar o <code> assert </code> do JUnit, além disso o professor conseguiu que a equipe se reunisse com o Daniel, para que ele pudesse dar ideias e bolar estratégias conosco e como resolver o problema. Dessa forma no sábado, dia 09, na parte da tarde a integrante Larissa se reuniu com o Daniel da reunião conseguiu aproveitar algumas dicas e conselhos:
+<li> Na parte em que estava com dificuldade por conta do retorno não ser algo fixo, mesmo sendo passado os mesmos parâmetros, ele nos deu a dica de usar o assertNotNull </li>
+<li> Reforçou a dica do professor Luis de algumas funções, principalmente aquelas ligadas ao front-end, colocar retornos simbólicos </li>
+<li> E no fim, sugeriu para que montasse um banco fictício, enquanto o grupo tentava resolver esse grande problema </li>
+Por fim, a reunião foi muito proveitosa, podendo esclarecer algumas dúvidas e ajudar a equipe de forma geral.
+</p>
 
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
