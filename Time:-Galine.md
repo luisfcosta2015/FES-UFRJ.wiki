@@ -182,7 +182,7 @@
     <td> Reunião com o Daniel </td>
     <td> Reunião com o Daniel, da comunidade Sou Java, para auxiliar com alguns problemas de testes </td>
     <td> 09/06 </td>
-    <td><a href="">Link</td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-reuni%C3%A3o-com-o-daniel-">Link</td>
   </tr>
   <tr> 
     <td> Reação 12 </td>
