@@ -114,6 +114,12 @@
     <td>Tivemos a continuação da matéria de testes. Na semana seguinte, não tivemos aula devido a greve dos caminhoneiros. Por conta disso, a matéria teve um dia de GoHorse com via hangouts e presencial. Tivemos uma sequência de interação muito positiva com os outros grupos nesse dia, bem como uma intensa troca de experiências.</td>
     <td> 1/06 </td>
     <td>  -  </td>
+  <tr>
+  <tr>
+    <td> Reação 11</td>
+    <td>Não ouve aula na segunda feira por conta da greve de ônibus. Na quarta feira ouve a divisão da aula por tempo para se dedicar ao projeto. O problema das aulas de quarta para essa finalidade é que os computadores da sala não apresentam todos os softwares necessários para a tarefa.</td>
+    <td> 14/06 </td>
+    <td>  -  </td>
   <tr>    
   </tr></table>
 
