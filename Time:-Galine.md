@@ -496,13 +496,13 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 
 <h2> Reação da semana 18/06 - 20/06 </h2>
 <p align="justify">
-Na aula do Professor Eber de segunda-feira, primeiramente, fomos relembrados sobre como a especificação forma auxilia na produção de casos de teste. Ou seja, de que maneira o relatório de Casos de uso pode auxiliar na geração de casos de Teste. A partir disso, é possível fazer um documento com casos de teste funcionais, que, assim como os Casos de uso, é dividido em algumas partes:
+Na aula do Professor Eber de segunda-feira, primeiramente, fomos relembrados sobre como a especificação forma auxilia na produção de casos de teste. Ou seja, de que maneira o relatório de Casos de uso pode auxiliar na geração de casos de Teste. A partir disso, é possível fazer um documento com casos de teste funcionais, que, assim como os Casos de uso, é dividido em algumas partes:</p>
 <li> Pré-memória (Depois que a pré-condição do Casos de uso foi satisfeita, que casos posso ter) </li>
 <li> Pós-memória </li>
 <li> Entrada e Saída esperafa </li>
-<br>
+<p align="justify">
 Desa forma, ao fim da aula, nos foi mostrado um exemplo desse documento e solicitado que tentássemos produzir o mesmo documento, porém tendo em vista o nosso projeto.
-</p><br>
+</p>
 <p align="justify">
 Já na aula de laboratório de quarta-feira, conseguimos fazer a Retrospectiva da <a href="https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Sprint/sprint%239.md">Sprint#9</a> e o planejamento para a Sprint#10, além disso, ao fazer a revisão com a Cliente conseguimos mostrar a atualização do Software (o fato de agora estar sendo produzido relatório com gráficos de pizza) e acordamos com ela que tentaríamos produzir um novo tipo de relatório, no caso, que mostre a comparação de Meninos e Meninos por série. Também, é importante frisar que ao longo da semana foram encontrados alguns elementos externos que complicam a produção do projeto, porém que tentaremos contorna-los ao longo da sprint#10.
 </p>
