@@ -58,8 +58,8 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :memo: [Resenha - Semana 5](#semana-5---2304-2504)
 - [ ] :zap: Sprint **#2**: apresentação de modelos de interfaces e primeiros entregáveis
 - [x] :memo: [Resenha - Semana 6](#semana-6---0205)
-- [ ] :zap: Sprint **#3**: 
-- [ ] :zap: Sprint **#4**: 
+- [ ] :zap: Sprint **#3**: Entrega da Tela de Login com ajustes de Segurança e modelagem de perfil de usuários
+- [ ] :zap: Sprint **#4**: Cadastro de usuários e escolas
 - [ ] :zap: Sprint **#5**: 
 - [ ] :zap: Sprint **#6**: 
 - [ ] :zap: Sprint **#7**: 
