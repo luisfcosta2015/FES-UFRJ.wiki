@@ -208,6 +208,12 @@
     <td> 25/06 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-1806---2006-">Link</td>
   </tr>
+  <tr> 
+    <td> Reação 15 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 25/06-27/06 </td>
+    <td> 02/07 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-2506---2706-">Link</td>
+  </tr>
 </table> 
 <br>
 <br>
@@ -484,9 +490,20 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 
 <h1> Parágrafos</h1>
 
+<h2> Reação da semana 25/06 - 27/06 </h2>
+<p align="justify">
+</p>
+
 <h2> Reação da semana 18/06 - 20/06 </h2>
 <p align="justify">
-
+Na aula do Professor Eber de segunda-feira, primeiramente, fomos relembrados sobre como a especificação forma auxilia na produção de casos de teste. Ou seja, de que maneira o relatório de Casos de uso pode auxiliar na geração de casos de Teste. A partir disso, é possível fazer um documento com casos de teste funcionais, que, assim como os Casos de uso, é dividido em algumas partes:
+<li> Pré-memória (Depois que a pré-condição do Casos de uso foi satisfeita, que casos posso ter) </li>
+<li> Pós-memória </li>
+<li> Entrada e Saída esperafa </li>
+Desa forma, ao fim da aula, nos foi mostrado um exemplo desse documento e solicitado que tentássemos produzir o mesmo documento, porém tendo em vista o nosso projeto.
+</p>
+<p align="justify">
+Já na aula de laboratório de quarta-feira, conseguimos fazer a Retrospectiva da <a href="https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Sprint/sprint%239.md">Sprint#9</a> e o planejamento para a Sprint#10, além disso, ao fazer a revisão com a Cliente conseguimos mostrar a atualização do Software (o fato de agora estar sendo produzido relatório com gráficos de pizza) e acordamos com ela que tentaríamos produzir um novo tipo de relatório, no caso, que mostre a comparação de Meninos e Meninos por série. Também, é importante frisar que ao longo da semana foram encontrados alguns elementos externos que complicam a produção do projeto, porém que tentaremos contorna-los ao longo da sprint#10.
 </p>
 
 <h2> Reação da semana 11/06 - 13/06 </h2>
