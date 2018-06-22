@@ -65,7 +65,7 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [ ] :zap: Sprint **#7**: 
 - [ ] :memo: Problemas enfrentados pelo time durante o decorrer do período
 - [ ] :zap: Opinião: Como foi aplicar metologia ágil como universitário
-- [ ] :boat: Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas
+- [x] :boat: Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas
 - [ ] :o: Casos de Teste e Casos de uso 
 
 ***
@@ -197,3 +197,10 @@ Como foi usado desde o início um modelo onde os alunos tem acesso completo ao s
 * Hangouts: Foram feitos hangouts para reunir os times sobre o que foi feito à distancia e o que foi feito na HE:labs, geralmente descrevendo o que foi feito em cada pomodoro (intervalo de 30min)
 * Executar Backlog: À tarde, depois do almoço foi descoberto o problema. Com este resolvido, foi decidido que era mais importante conversar sobre teste com os outros times que estavam na sala, e assim foi feito até o fim do dia.
 * Hangout Entre Times - Assunto Livre: Neste hangout em específico foi feita uma apresentação com demonstração em tela, por mais rápido que tiver sido, de exemplos de testes automatizados em spring e também algo de JUnit.
+
+
+***
+
+## Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas
+
+![](https://i.imgur.com/bpoYCGe.jpg)
