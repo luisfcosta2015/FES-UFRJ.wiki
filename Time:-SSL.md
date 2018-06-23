@@ -182,3 +182,136 @@ No nosso exemplo, a classe a ser testada soma dois números.
 <p> Depois disso, apenas rodamos a classe teste, que chamará a função de calculo e retornará o valor, que será comparado ao esperado.
 <img src="https://i.imgur.com/CQJR6nt.png">
 <img src="https://i.imgur.com/LBaudrt.png">
+
+## Como instalamos o I-Educar
+### Pre-requisitos:
+* Docker instalado ([https://docs.docker.com/install/#server](https://docs.docker.com/install/#server));
+* docker-compose instalado ([https://docs.docker.com/compose/install/](https://docs.docker.com/compose/install/));
+* Dump do banco fornecido pelo professor;
+* hash da senha padrão do usuário administrador (**21232f297a57a5a743894a0e4a801fc3**);
+* Software PgAdmin3;
+```sh
+sudo apt-get install postgresql pgadmin3
+```
+
+### Passo a passo:
+* Baixe o ieducar ( [https://github.com/portabilis/i-educar/tree/version-1/ieducar](https://github.com/portabilis/i-educar/tree/version-1/ieducar) ) e descompacte-o em alguma pasta de seu computador (exemplo: na pasta documentos)
+
+* Vá até a pasta do i-Educar em sua máquina (exemplo abaixo no terminal do linux);
+    
+`cd ~/Documents/i-educar`
+
+* Abra o arquivo phinx.yml e garanta que ele contenha o conteúdo abaixo.
+
+```yml
+paths:
+    migrations: %%PHINX_CONFIG_DIR%%/ieducar/misc/database/migrations
+
+environments:
+    default_migration_table: phinxlog
+    default_database: development
+    development:
+        adapter: pgsql
+        host: localhost
+        name: ieducar
+        user: ieducar
+        pass: 'ieducar'
+        port: 5430
+        charset: utf8
+```
+
+* Configurar ieducar.ini:
+  * Supondo que você já esteja na pasta raíz do projeto, entre na pasta configuration pelo comando abaixo.
+
+   `cd ieducar/configuration`
+
+  * Abra o arquivo ieducar.ini e garanta que o seguinte conteúdo esteja configurado como abaixo no seu arquivo;
+```ini
+[production]
+; Configurações de banco de dados
+app.database.dbname   = ieducar
+app.database.username = ieducar
+app.database.hostname = postgres95
+app.database.password = ieducar
+app.database.port     = 5432
+```
+* Depois de salvar o arquivo ieducar.ini, volte para a pasta raíz do projeto
+
+`cd ../../`
+
+* Rodar o comando para baixar as dependencias do projeto;
+
+    `sudo docker-compose build`
+
+* Subir os containers
+
+    `sudo docker-compose up`
+
+* Abra o PgAdmin (usando seu menu iniciar por exemplo), e crie uma nova conexão com o banco como na imagem abaixo (**Password: postgres**). 
+
+![Conexão com o banco PGAdmin](https://softwarepublico.gov.br/gitlab/uploads/i-educar/i-educar/40593019c8/conexao_banco_docker.png)
+
+* Após conectar no banco, acesse a base padrão do postgres chamada "postgres" e clique no botão para abrir o console SQL, conforme imagem abaixo:
+
+![Criando base](https://softwarepublico.gov.br/gitlab/uploads/i-educar/i-educar/8338aa4deb/criando_nova_base_ieducar.png)
+
+* depois de Abrir o console SQL do PGAdmin, execute separadamente os comandos abaixo:
+  * Criar o usuário ieducar:
+
+    ```sql
+     CREATE ROLE ieducar 
+       LOGIN ENCRYPTED PASSWORD 'md5d2db8ddcfc6534176fdd0d01ac5cee01'
+       SUPERUSER INHERIT NOCREATEDB NOCREATEROLE;
+    ```
+  * Criar Base de dados do I-Educar:
+    
+    ```sql
+     CREATE DATABASE ieducar
+       WITH OWNER = ieducar;
+    ```
+  * Setar os esquemas:
+    ```sql
+     ALTER DATABASE ieducar
+       SET search_path = "$user", public, portal, cadastro, acesso, alimentos, consistenciacao, historico, pmiacoes, pmicontrolesis, pmidrh, pmieducar, pmiotopic, urbano, modules;
+    ```
+* Depois de terminado os comandos acima, clique uma vez no nome da Base do ieducar(como na figura abaixo) e depois, no menu superior, clique em plugins e depois em "PSQL Console". Deverá abrir um terminal.
+
+![I-educar-selecionado](https://imgur.com/a/cguytu2)
+
+* No terminal do PSQL execute o comando abaixo (supondo que seu arquivo ieducar.dump esteja na pasta Downloads) e aguarde o término da execução;
+
+   ```psql
+   \i /home/<<SuaPastaDeUsuario>>/Downloads/ieducar.dump
+   ```
+* Depois que o dump terminar, feche o terminal do PSQL e volte para o PGAdmin.
+
+* Selecione Novamente a base de dados ieducar, abra novamente o console SQL, cole o comando abaixo e execute.
+
+   ```sql
+   UPDATE portal.funcionario 
+	SET senha='21232f297a57a5a743894a0e4a801fc3'
+	WHERE matricula='admin'
+   ```
+
+* Após instalar a base, você pode acessar o i-Educar através da porta 8080 (conforme abaixo), com usuário "admin" e senha "admin";
+    ```
+    http://localhost:8080
+    ```
+* Para subir o docker-compose você pode usar o comando:
+    ```
+    sudo docker-compose start
+    ```
+* Para parar o docker-compose você pode usar o comando:
+    ```
+    sudo docker-compose stop
+    ```
+* Para reiniciar o docker-compose você pode usar o comando:
+    ```
+    sudo docker-compose restart
+    ```
+### Observações sobre a instalação do i-educar
+
+* Geralmente dá erro ao iniciar o docker do ieducar (por motivos que desconheço), eu geralmente faço mais de uma tentativa desligando o meu apache (sudo service apache2 stop) e depois realizando os comandos do docker-compose em sequencia: build, up e start.
+* Quando eu dou o "up" do docker-compose, ele inicializa mas não finaliza o comando. Se o I-Educar **não** iniciar quando um "up" for executado, dê um ctrl+c no terminal. Caso contrário não dê ctrl-c, ao invés disso, apenas feche o terminal e abra outro para realizar os próximos comandos.
+* Eu, além do docker-compose stop, também dou um ´sudo docker-compose kill´ para garantir.
+* A não ser que você queira apagar tudo o que você fez até aqui, **não execute** o comando ´sudo docker-compose down´.
