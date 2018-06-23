@@ -317,6 +317,9 @@ app.database.port     = 5432
 * A não ser que você queira apagar tudo o que você fez até aqui, **não execute** o comando ´sudo docker-compose down´.
 
 ### Referência para construção desse passo-a-passo.
+
 [https://softwarepublico.gov.br/gitlab/i-educar/i-educar/wikis/instalando-ieducar-com-docker](https://softwarepublico.gov.br/gitlab/i-educar/i-educar/wikis/instalando-ieducar-com-docker)
+
 [https://www.docker.com/](https://www.docker.com/)
+
 [https://www.postgresql.org/docs/9.2/static/sql-syntax.html](https://www.postgresql.org/docs/9.2/static/sql-syntax.html)
