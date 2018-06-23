@@ -276,7 +276,7 @@ app.database.port     = 5432
     ```
 * Depois de terminado os comandos acima, clique uma vez no nome da Base do ieducar(como na figura abaixo) e depois, no menu superior, clique em plugins e depois em "PSQL Console". Deverá abrir um terminal.
 
-![I-educar-selecionado](https://imgur.com/a/cguytu2)
+![I-educar-selecionado](https://i.imgur.com/ZlQUW1k.png)
 
 * No terminal do PSQL execute o comando abaixo (supondo que seu arquivo ieducar.dump esteja na pasta Downloads) e aguarde o término da execução;
 
