@@ -313,8 +313,8 @@ app.database.port     = 5432
 
 * Geralmente dá erro ao iniciar o docker do ieducar (por motivos que desconheço), eu geralmente faço mais de uma tentativa desligando o meu apache (sudo service apache2 stop) e depois realizando os comandos do docker-compose em sequencia: build, up e start.
 * Quando eu dou o "up" do docker-compose, ele inicializa mas não finaliza o comando. Se o I-Educar **não** iniciar quando um "up" for executado, dê um ctrl+c no terminal. Caso contrário não dê ctrl-c, ao invés disso, apenas feche o terminal e abra outro para realizar os próximos comandos.
-* Eu, além do docker-compose stop, também dou um ´sudo docker-compose kill´ para garantir.
-* A não ser que você queira apagar tudo o que você fez até aqui, **não execute** o comando ´sudo docker-compose down´.
+* Eu, além do docker-compose stop, também dou um `sudo docker-compose kill` para garantir.
+* A não ser que você queira apagar tudo o que você fez até aqui, **não execute** o comando `sudo docker-compose down`.
 
 ### Referência para construção desse passo-a-passo.
 
