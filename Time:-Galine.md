@@ -393,6 +393,51 @@ Visualmente, uma tarefa é considerada pronta quando seu cartão está na lista 
  </tr>
 </table>
 
+<h2> NOME: Gerar relatório Gênero/Ano escolar </h2> 
+<h3> 1. Objetivo </h3>
+<li> Gerar um gráfico que identifica a quantidade de rapazes e moças em um ano escolar. </li>
+<h3> 2. Atores </h3>
+<li> Funcionários da Prefeitura de Caxias. </li>
+<h3> 3. Pré-condições </h3>
+<li> Ter selecionado a opção correta de Relatório “Gênero/Ano escolar”. </li>
+<h3> 4. Pós-condições </h3>
+<li> Ter o relatório de gênero/ano escolar gerado. </li>
+<h3> 5. Fluxo Básico </h3>
+<table>
+ <tr>
+  <th> Passo </th>
+  <th> Descrição </th>
+ </tr>
+ <tr>
+  <td> 1 </td>
+  <td> O funcionário escolhe o relatório Gênero/Ano escolar</td>
+ </tr>
+ <tr> 
+  <td> 2.1 </td>
+  <td> O funcionário escolhe a Escola </td>
+ </tr>
+ <tr>
+  <td> 2.2 </td>
+  <td> O funcionário escolhe a Turma </td>
+ </tr>
+ <tr> 
+  <td> 2.3 </td>
+  <td> O funcionário escolhe o tipo de Gráfico </td>
+ </tr>
+ <tr>
+  <td> 2.4 </td>
+  <td> O funcionário aperta no botão para gerar o relatório </td>
+ </tr>
+ <tr>
+  <td> 3 </td>
+  <td> O sistema apresenta uma prévia do relatório em Jasper Viewer </td>
+ </tr>
+ <tr>
+  <td> 4 </td>
+  <td> O usuário salva o relatório em .odt </td>
+ </tr>
+</table>
+
 <h1> Reunião com o Daniel </h1>
 <p align="justify">
 Dado que o grupo vinha apresentando uma certa dificuldade em conseguir manejar e projetar os testes para o nosso Software, dado que a maioria das funções não possui ou retorno, ou então, aquela que possui o tipo de retorno é complexo e difícil de ser trabalhado. O grupo, então, ao conversar com o professor Luis foi sugerido que colocássemos retornos simbólicos para as funções, para ao menos conseguirmos usar o <code> assert </code> do JUnit, além disso o professor conseguiu que a equipe se reunisse com o Daniel, para que ele pudesse dar ideias e bolar estratégias conosco e como resolver o problema. Dessa forma no sábado, dia 09, na parte da tarde a integrante Larissa se reuniu com o Daniel da reunião conseguiu aproveitar algumas dicas e conselhos:
