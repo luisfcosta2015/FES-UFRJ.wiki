@@ -148,3 +148,8 @@ começar o uso do dos frameworks de teste testng ou JUnit.
 
 conseguimos avançar com o projeto e principalmente resolver dificuldades com o banco de dados para começar na proxima sprint com as implementaçao e iniciar os testes.
 A confraternização dos grupos foi beneficial para todos. Minha impresão hoje foi que tivemos um nivel maior de produtividade com a divisão do trabalho em pequenos periodos com o metodo pomodoro e com a ajuda de outros grupos.
+
+
+##Relatório sobre sprints finais do trabalho
+
+Com duas semanas para fechar o projeto, falta a integração do banco de dados ao sistema do cardápio, seguido pela implementação de todas as chamadas de funções no código que utilizam o banco. Por ultimo falta a documentação do código, junto com os testes a serem aplicados assim como os casos de usos.
