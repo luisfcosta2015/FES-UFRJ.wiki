@@ -56,16 +56,16 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :memo: [Resenha - Semana 4](#semana-4---1604-1804)
 - [x] :zap: Sprint **#1**: apresentação das histórias
 - [x] :memo: [Resenha - Semana 5](#semana-5---2304-2504)
-- [ ] :zap: Sprint **#2**: apresentação de modelos de interfaces e primeiros entregáveis
+- [x] :zap: Sprint **#2**: apresentação de modelos de interfaces e primeiros entregáveis
 - [x] :memo: [Resenha - Semana 6](#semana-6---0205)
-- [ ] :zap: Sprint **#3**: Entrega da Tela de Login com ajustes de Segurança e modelagem de perfil de usuários
-- [ ] :zap: Sprint **#4**: Usuário capaz de logar no sistema e modelagem de perfis de usuários
+- [x] :zap: Sprint **#3**: Entrega da Tela de Login com ajustes de Segurança e modelagem de perfil de usuários
+- [x] :zap: Sprint **#4**: Usuário capaz de logar no sistema e modelagem de perfis de usuários
 - [ ] :zap: ~~Sprint **#5**: Páginas de cadastro de usuários e escolas~~
-- [x] :memo: Opinião: Como foi aplicar _Scrum_ no ambiente universitário 
+- [x] :memo: (Opinião: Como foi aplicar _Scrum_ no ambiente universitário)[#como-foi-utilizar-a-medodologia-scrum-no-ambiente-universitario]
 - [ ] :zap: Sprint **#6**: Páginas de cadastro de usuários e escolas
-- [x] :boat: Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas
+- [x] :boat: (Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas)[#sail-boat-ventos-em-falta-água-a-baixos-níveis-como-lidar-com-a-frustração-e-barreiras-enfrentadas]
 - [ ] :zap: Sprint **#7**: 
-- [x] :o: Casos de Teste e **Casos de uso**: Resta escrever os casos de teste 
+- [x] :o: Casos de Teste e **Casos de uso**: Publicado na pasta _Deliverables_ da branch **TEDD**. Resta escrever os casos de teste
 
 ***
 
@@ -203,3 +203,22 @@ Como foi usado desde o início um modelo onde os alunos tem acesso completo ao s
 ## Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas
 
 ![](https://i.imgur.com/bpoYCGe.jpg)
+
+
+# Opinião: Como foi utilizar a metologia Scrum no ambiente universitário
+
+Passados pouco mais de três meses de estudos na disciplina de Fundamentos de Engenharia de Software e um pouco menos que isso desenvolvendo o projeto próprio da disciplina, descrevo aqui uma análise e uma opinião inteiramente pessoal sobre como foi, para mim, aplicar a metodologia ágil (mais especificamente o Scrum) para desenvolver esse projeto como universitário. 
+
+Voltando ao início, é possível relembrar o quanto foi animador. O fato de estarmos sendo inseridos de uma forma bem bacana no meio de um projeto real, que acrescentaria bastante no desenvolvimento individual e coletivo de todos os alunos que estavam cursando a disciplina, foi um dos grandes motivadores primários. A forma com que o Luis conduzia as aulas e incentivava a interação entre os grupos foi algo incomum comparado ao que estou habituado na faculdade e foi um dos grandes pontos positivos da disciplina. Geralmente há certo receio por parte dos professores quanto a 'cola', mas o voto de confiança do Luis e incentivo ao trabalho coletivo indo além dos membros do próprio grupo foi a chave para que, independente dos problemas com os projetos até aqui, a disciplina tenha sido um sucesso para os que souberam aproveitá-la. 
+
+Quando começamos a nossa primeira tentativa de desenvolvimento, batemos nossas cabeças por não enxergar uma maneira muito clara de como seria criar um componente externo para o _iEducar_. Parecia que estávamos fazendo um curativo para um problema na geração de relatórios que não é nem por 'culpa' do _iReport_, e víamos como inviável construir um software com nível próximo do mesmo. Tivemos uma conversa acalorada em uma aula de laboratório, onde a turma levantou os pontos positivos ou negativos que encontraram, além de comentarem sobre o que estavam achando em relação a ideia do projeto. Lá foi levantada uma nova possibilidade pelo professor, que seria a criação de um software para funcionar como solução à utilização de planilhas no _Google Docs_ para gerência de merenda escolar no município de Caxias. Alguns grupos preferiram permanecer com o _iEducar_, outros gostaram da nova ideia e mudaram de projeto, como o meu caso.
+
+Partindo daí, o meu grupo iniciou motivado a entregar O software. Víamos não como uma tarefa simples, mas enxergávamo-nos como completamente capazes de desenvolver algo de ótima qualidade, mas a partir da segunda/terceira semana as coisas começaram a mudar. A motivação inicial deu lugar a desinteresse, falta de comunicação, falta de compromisso e dificuldade contínua de retomar o desenvolvimento do projeto. Não conseguíamos realizar reuniões diárias, quiçá semanais. O único momento que tínhamos juntos eram nas aulas de segunda ou quarta-feira e, ainda assim, nem sempre estavam todos presentes. Por que será que, após um início tão animado, as coisas desandaram de tal forma?
+
+Comecei a olhar pelo meu lado, inicialmente, e percebi que a preocupação com as outras disciplinas acabava me fazendo atrasar as resenhas semanais. Essas que fiz apenas até a sexta semana, se não me engano. A preocupação com provas e listas de exercícios que precisava entregar para disciplinas mais "rígidas" me fez relaxar a cobrança sobre mim mesmo quanto a manter o ritmo de escrita. Hoje, 25 de Junho, na início da aula do Éber, conversávamos quanto ao andamento dos projetos e foi possível notar que um dos problemas que mais atrapalharam foi, também, a comunicação. Fiquei um pouco mais tranquilo em ver que esse problema não era exclusividade do meu grupo, mas confirmou um pensamento que eu já havia tendo há alguns dias: é relativamente complicado aplicar o _scrum_ de forma tão eficaz quando um grupo possui uma rotina tão diferente. 
+
+Tomando como exemplo o meu grupo, que é o que eu conheço, temos rotinas que divergem em todos os sentidos: metade está livre durante o fim de semana, outra metade não. Um está livre todas as tardes, outros não. Alguns estão livres durante a noite, os outros estão trabalhando. Não é simples manter o ritmo de desenvolvimento diário do projeto tendo tantas atribuições (seja lá outras disciplinas ou estágio, por exemplo), então uma reunião diária como seria o ideal não é eficaz e, antes mesmo disso, não é fácil de ser realizada (presencialmente é praticamente impossível). Tenho a percepção de que a utilização do _Scrum_ dentro de um ambiente profissional de trabalho, onde uma equipe entra e sai, todos no mesmo horário, focados no projeto, é uma experiência absolutamente superior ao que é possível de se experimentar estando na faculdade com as dificuldades citadas. 
+
+Concluindo, para não me estender excessivamente, no início do período eu comecei a leitura de um livro em que o autor explicava até mesmo como aplicar a metodologia de _Scrum_ para realizar um casamento e me convenceu de que era eficaz. Entretanto, pelas dificuldades enfrentadas no decorrer do período, me questiono não quanto a efetividade do método, mas o quão bom é aplicá-lo ao pé da letra nas condições de um grupo de estudantes universitários com rotinas divergentes e, ao mesmo tempo, se fui eu, como _Scrum Master_, incapaz de aplicar o método da maneira correta e, assim, torná-lo inefetivo em tais condições.
+
+Daniel.
