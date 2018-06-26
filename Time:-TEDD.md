@@ -59,14 +59,13 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [ ] :zap: Sprint **#2**: apresentação de modelos de interfaces e primeiros entregáveis
 - [x] :memo: [Resenha - Semana 6](#semana-6---0205)
 - [ ] :zap: Sprint **#3**: Entrega da Tela de Login com ajustes de Segurança e modelagem de perfil de usuários
-- [ ] :zap: Sprint **#4**: Cadastro de usuários e escolas
-- [ ] :zap: Sprint **#5**: 
-- [ ] :zap: Sprint **#6**: 
-- [ ] :zap: Sprint **#7**: 
-- [ ] :memo: Problemas enfrentados pelo time durante o decorrer do período
-- [ ] :zap: Opinião: Como foi aplicar metologia ágil como universitário
+- [ ] :zap: Sprint **#4**: Usuário capaz de logar no sistema e modelagem de perfis de usuários
+- [ ] :zap: ~~Sprint **#5**: Páginas de cadastro de usuários e escolas~~
+- [x] :memo: Opinião: Como foi aplicar _Scrum_ no ambiente universitário 
+- [ ] :zap: Sprint **#6**: Páginas de cadastro de usuários e escolas
 - [x] :boat: Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas
-- [ ] :o: Casos de Teste e Casos de uso 
+- [ ] :zap: Sprint **#7**: 
+- [x] :o: Casos de Teste e **Casos de uso**: Resta escrever os casos de teste 
 
 ***
 
