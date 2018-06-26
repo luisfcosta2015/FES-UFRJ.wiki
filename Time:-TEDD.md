@@ -61,7 +61,7 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :zap: Sprint **#3**: Entrega da Tela de Login com ajustes de Segurança e modelagem de perfil de usuários
 - [x] :zap: Sprint **#4**: Usuário capaz de logar no sistema e modelagem de perfis de usuários
 - [ ] :zap: ~~Sprint **#5**: Páginas de cadastro de usuários e escolas~~
-- [x] :memo: [Opinião: Como foi aplicar _Scrum_ no ambiente universitário](#como-foi-utilizar-a-medodologia-scrum-no-ambiente-universitario)
+- [x] :memo: [Opinião: Como foi aplicar _Scrum_ no ambiente universitário](#opinião-como-foi-utilizar-a-metologia-scrum-no-ambiente-universitário)
 - [ ] :zap: Sprint **#6**: Páginas de cadastro de usuários e escolas
 - [x] :boat: [Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas](#sail-boat-ventos-em-falta-água-a-baixos-níveis-como-lidar-com-a-frustração-e-barreiras-enfrentadas)
 - [ ] :zap: Sprint **#7**: 
