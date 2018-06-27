@@ -224,3 +224,13 @@ Tomando como exemplo o meu grupo, que é o que eu conheço, temos rotinas que di
 Concluindo, para não me estender excessivamente, no início do período eu comecei a leitura de um livro em que o autor explicava até mesmo como aplicar a metodologia de _Scrum_ para realizar um casamento e me convenceu de que era eficaz. Entretanto, pelas dificuldades enfrentadas no decorrer do período, me questiono não quanto a efetividade do método, mas o quão bom é aplicá-lo ao pé da letra nas condições de um grupo de estudantes universitários com rotinas divergentes e, ao mesmo tempo, se fui eu, como _Scrum Master_, incapaz de aplicar o método da maneira correta e, assim, torná-lo inefetivo em tais condições.
 
 Daniel.
+
+***
+
+# Resenha - Discussão na aula do dia 26/06
+
+Acordos:
+
+* Pelo menos fazer o básico de testes
+* No mínimo 1 caso de uso, recomendavelmente 3
+* Apresentação do projeto dia 11/07
