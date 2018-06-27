@@ -234,3 +234,11 @@ Acordos:
 * Pelo menos fazer o básico de testes
 * No mínimo 1 caso de uso, recomendavelmente 3
 * Apresentação do projeto dia 11/07
+* Sobre a apresentação: 
+   * Apresentar algo visualmente bonito porque agrega valor
+   * Falar sobre como é feita a utilização do software
+   * Explicar parte da documentação, como foram realizados os testes e mostrar alguns prints da Wiki
+   * Verificar a possibilidade de explicar alguns dos conceitos aprendidos
+* Possibilidade de vinda da mídia para registrar a apresentação dos trabalhos, visto que os projetos possuem um caráter social, já que fornecemos software para a prefeitura de Caxias
+* Teste será dia 02/07 (como dito pelo Éber) ou talvez dia 09/07, ainda será decidido
+* A segunda chamada, caso o teste seja dia 09/07, ocorrerá no dia das apresentações (**11/07**). Os grupos que contiverem pessoas que não fizeram o teste apresentarão primeiro para que os membros que precisem realizar o teste possam fazê-lo durante a apresentação
