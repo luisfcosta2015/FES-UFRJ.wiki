@@ -198,6 +198,7 @@ Como foi usado desde o início um modelo onde os alunos tem acesso completo ao s
 * Executar Backlog: À tarde, depois do almoço foi descoberto o problema. Com este resolvido, foi decidido que era mais importante conversar sobre teste com os outros times que estavam na sala, e assim foi feito até o fim do dia.
 * Hangout Entre Times - Assunto Livre: Neste hangout em específico foi feita uma apresentação com demonstração em tela, por mais rápido que tiver sido, de exemplos de testes automatizados em spring e também algo de JUnit.
 
+- Elvis.
 
 ***
 
