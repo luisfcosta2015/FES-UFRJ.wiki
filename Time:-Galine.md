@@ -214,6 +214,18 @@
     <td> 02/07 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-2506---2706-">Link</td>
   </tr>
+  <tr>
+    <td> Reação 16 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 02/07-04/07 </td>
+    <td> 02/07 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0207---0407-">Link</td>
+  </tr>
+  <tr>
+    <td> Reação 17 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 09/07-11/07, última semana </td>
+    <td> 02/07 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0907---1107-">Link</td>
+  </tr>
 </table> 
 <br>
 <br>
@@ -534,6 +546,14 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 <br> 
 
 <h1> Parágrafos</h1>
+
+<h2> Reação da semana 09/07 - 11/07 - Última Semana </h2>
+<p align="justify">
+</p>
+
+<h2> Reação da semana 02/07 - 04/07 </h2>
+<p align="justify">
+</p>
 
 <h2> Reação da semana 25/06 - 27/06 </h2>
 <p align="justify">
