@@ -537,6 +537,7 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 
 <h2> Reação da semana 25/06 - 27/06 </h2>
 <p align="justify">
+A aula de segunda-feira do professor Eber começou com seguinte questionamento: "O que vale mais a pena, investir em uma arquitetura de Software ou seguir o método do Constroi e derruba?". Dessa forma, o professor introduziu o tema da aula, arquitetura de Software, fazendo um paralelo com projetos da Engenharia Civil, que antes de construir um prédio de fato é preciso fazer uma planta. Seguindo, para o conteúdo de arquitetura de Software é, basicamente, definir como o Software vai funcionar e que, apesar de ser mais caro fazer estar projeção depois fica mais barato para manter. E em seguida, o professor apresentou como montar a visão lógica da arquitetura a partir de diagramas, como: diagrama de classes, digrama de transição e diagrama de sequência. Já na aula de quarta-feira, dado que era dia de jogo do Brasil, a dinâmica foi um pouco diferente. O professor Luis conversou conosco a respeito do projeto e do caminho feito até o dia 27 e depois cada grupo expôs o andamento do trabalho, colocando quanto achava que tinha feito e quanto ainda poderia ser feito. E depois foi feita a dinâmica de troca de times e, novamente, tivemos a chance de conversar com o time SSL falando sobre nossos problemas com testes e para isso eles nos recomendaram o Mockito. E assim, também,iniciada a sprint#11.
 </p>
 
 <h2> Reação da semana 18/06 - 20/06 </h2>
