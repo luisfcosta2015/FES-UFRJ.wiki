@@ -217,13 +217,13 @@
   <tr>
     <td> Reação 16 </td>
     <td> Parágrafo em relação ao que aconteceu na aula de 02/07-04/07 </td>
-    <td> 02/07 </td>
+    <td> 09/07 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0207---0407-">Link</td>
   </tr>
   <tr>
     <td> Reação 17 </td>
     <td> Parágrafo em relação ao que aconteceu na aula de 09/07-11/07, última semana </td>
-    <td> 02/07 </td>
+    <td> 11/07 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0907---1107-">Link</td>
   </tr>
 </table> 
