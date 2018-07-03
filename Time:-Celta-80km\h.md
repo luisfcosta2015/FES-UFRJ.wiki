@@ -53,7 +53,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como diretor quero poder editar dados já lançados para que não tenha que gerar um novo relatório do zero em caso de erro. | Done |
 | Eu como diretor quero poder me referenciar apenas ao mês e ano para gerar a página do cardápio para que não tenha que olhar no calendário.  | Done |
 | Eu como diretor quero cadastrar os dados da minha escola de forma a não ter que ficar repetindo-os em todos os relatórios. | Done |
-| Eu como diretor gostaria que cálculos usando dados pré-inseridos fossem feitos pelo sistema para que eu tenha mais praticidade. | To do |
+| Eu como diretor gostaria que cálculos usando dados pré-inseridos fossem feitos pelo sistema para que eu tenha mais praticidade. | Done |
 | Eu como diretor gostaria de lançar diretamente os itens usados no cardápio para que não gaste tempo procurando um a um na tabela. | Done |
 | Eu como administrador quero poder mudar aspectos do modelo de relatório a fim de que todos os computadores utilizem o novo modelo | To do |
 | Eu como leitor quero poder filtrar os relatórios por escola para facilitar minha busca | Done |
