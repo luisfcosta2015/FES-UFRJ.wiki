@@ -225,6 +225,11 @@
     <td> Parágrafo em relação ao que aconteceu na aula de 09/07-11/07, última semana </td>
     <td> 11/07 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0907---1107-">Link</td>
+  <tr>
+    <td> Tutorial </td>
+    <td> Tutorial para o usuário sobre como usar o nosso plugin </td>
+    <td> 04/07 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-tutorial-">Link</td>
   </tr>
 </table> 
 <br>
