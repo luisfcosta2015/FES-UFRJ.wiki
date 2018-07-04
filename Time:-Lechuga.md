@@ -202,8 +202,6 @@
 			<td>Relatório 16: Aula 09/07 e Sprint 11</td>
 			<td><a href="https://www.canva.com/design/DAC5O46IwuE/o6Hn77b4N-oQTwalY9tB1A/view?utm_content=DAC5O46IwuE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
-
-
 	</table>
 
 <a href="#contents">Back</a>
