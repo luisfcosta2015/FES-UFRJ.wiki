@@ -65,9 +65,9 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como usuário quero poder interagir com uma tela de login a fim de que a aplicação fique mais intuitiva e organizada | Done |
 | Eu como administrador quero adicionar e modificar permissões por tipo de usuário para que tenha mais liberdade de modificar futuramente. | Done |
 
-##Testes
-| Tipo de teste | Classe/Caso | Resultado |
-| ------------- | ------------- | ------------- |
+## Testes
+| Tipo de teste | Classe/Caso | Resultado | 
+| ------------- | ------------- | ------------- | 
 
 ## Tomate - 30/05/2018
 * Organização de tarefas - Descobrimos para que serve o pull request e sua importância no uso do git para integração, como nosso projeto ja estava integrado no git, não precisamos fazer esta etapa.
