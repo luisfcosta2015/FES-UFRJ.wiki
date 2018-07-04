@@ -120,7 +120,13 @@
     <td>Não ouve aula na segunda feira por conta da greve de ônibus. Na quarta feira ouve a divisão da aula por tempo para se dedicar ao projeto. O problema das aulas de quarta para essa finalidade é que os computadores da sala não apresentam todos os softwares necessários para a tarefa.</td>
     <td> 14/06 </td>
     <td>  -  </td>
-  <tr>    
+  <tr>
+    <tr>
+    <td> Reação 12</td>
+    <td>O grupo se reuniu na quinta para fazer um encontro que mostrava detalhes do projeto e se organizava para a sprint final. Os tópicos que faltam para o término da matéria são: Cadastro de turmas, relatórios, montar apresentação, testes, estoque, book, meta e casos. para ajudar na parte de relatórios, vamos usar como referência a parte do Celta, uma vez que as tecnologias usadas no projeto são parecidas na sua totalidade.</td>
+    <td> 1/04 </td>
+    <td>  -  </td>
+  <tr>     
   </tr></table>
 
 <h2> Sail Boat </h2>
