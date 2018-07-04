@@ -307,7 +307,7 @@
 
 <tr>
     <td>7</td>
-    <td>É necessário editar o arquivo de configuração para a conexão com o banco de dados; Tal arquivo deve estar no diretório corrente da execução do "Merenda.jar"; Deve também ter o nome de bd.cfg; <code>
+    <td>É necessário editar o arquivo de configuração para a conexão com o banco de dados; Tal arquivo deve estar no diretório corrente da execução do "Merenda.jar"; Deve também ter o nome de bd.cfg; Abaixo está um exemplo de como o arquivo deve estar, atentando que o usuário e senha são de acesso ao MySQL : <code>
 
 link_do_banco = 'jdbc:mysql://localhost:3306/merenda?useSSL=false&useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC'
 
