@@ -43,6 +43,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 |BurnDown Chart | Gráfico burndown chart do desenvolvimento por membro | [18/mai](https://docs.google.com/spreadsheets/d/1XckWGeMYwbk0-hYd4vym7nBgzqN-ujzYC66CRhhmoDU/edit?usp=sharing) |
 |Resumo IV | Resume as aulas dos dias 14/05 e 16/05, cujo tema foi testes | [22/mai](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Rea%C3%A7%C3%B5es/C%C3%B3pia%20de%20aula%2014%252F05.pdf) |
 | Casos de uso | Casos de uso desenvolvidos para o dia 10/06 | [10/jun](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Casos%20de%20uso/casos%20de%20uso%2010-06.docx.pdf) |
+| Casos de teste | Caso de teste desenvolvido para o dia 03/07 | [03/jul](https://github.com/luisfcosta2015/FES-UFRJ/blob/Celta-80km/h/docs/Casos%20de%20teste/Caso-de-teste-UC001.pdf) |
 
 ## BackLog
 | História | Status |
@@ -53,7 +54,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como diretor quero poder editar dados já lançados para que não tenha que gerar um novo relatório do zero em caso de erro. | Done |
 | Eu como diretor quero poder me referenciar apenas ao mês e ano para gerar a página do cardápio para que não tenha que olhar no calendário.  | Done |
 | Eu como diretor quero cadastrar os dados da minha escola de forma a não ter que ficar repetindo-os em todos os relatórios. | Done |
-| Eu como diretor gostaria que cálculos usando dados pré-inseridos fossem feitos pelo sistema para que eu tenha mais praticidade. | To do |
+| Eu como diretor gostaria que cálculos usando dados pré-inseridos fossem feitos pelo sistema para que eu tenha mais praticidade. | Done |
 | Eu como diretor gostaria de lançar diretamente os itens usados no cardápio para que não gaste tempo procurando um a um na tabela. | Done |
 | Eu como administrador quero poder mudar aspectos do modelo de relatório a fim de que todos os computadores utilizem o novo modelo | To do |
 | Eu como leitor quero poder filtrar os relatórios por escola para facilitar minha busca | Done |
@@ -63,6 +64,10 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como usuário gostaria que todos os arquivos fossem salvos em um banco de dados para centralizar a informação. | Done |
 | Eu como usuário quero poder interagir com uma tela de login a fim de que a aplicação fique mais intuitiva e organizada | Done |
 | Eu como administrador quero adicionar e modificar permissões por tipo de usuário para que tenha mais liberdade de modificar futuramente. | Done |
+
+## Testes
+| Tipo de teste | Classe/Caso | Resultado | 
+| ------------- | ------------- | ------------- | 
 
 ## Tomate - 30/05/2018
 * Organização de tarefas - Descobrimos para que serve o pull request e sua importância no uso do git para integração, como nosso projeto ja estava integrado no git, não precisamos fazer esta etapa.

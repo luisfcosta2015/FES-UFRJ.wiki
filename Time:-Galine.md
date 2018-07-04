@@ -33,7 +33,7 @@
 
 <h1> Andamento das Sprints - Gráfico Burndown</h1>
 <div align="center">
-    <a href="https://imgbb.com/"><img src="https://image.ibb.co/gRW5VT/chart.png" alt="chart" border="0"></a>
+    <a href="https://imgbb.com/"><img src="https://image.ibb.co/kvZW7J/chart.png" alt="chart" border="0"></a>
 </div>
 <p align="justify">O gráfico indica a quantidade de horas estimadas que deveriam ser trabalhadas durante a sprint (em rosa) e quanto realmente foi trabalhado (em verde). As datas indicam o início de cada sprint.</p>
 
@@ -213,6 +213,23 @@
     <td> Parágrafo em relação ao que aconteceu na aula de 25/06-27/06 </td>
     <td> 02/07 </td>
     <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-2506---2706-">Link</td>
+  </tr>
+  <tr>
+    <td> Reação 16 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 02/07-04/07 </td>
+    <td> 09/07 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0207---0407-">Link</td>
+  </tr>
+  <tr>
+    <td> Reação 17 </td>
+    <td> Parágrafo em relação ao que aconteceu na aula de 09/07-11/07, última semana </td>
+    <td> 11/07 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0907---1107-">Link</td>
+  <tr>
+    <td> Tutorial </td>
+    <td> Tutorial para o usuário sobre como usar o nosso plugin </td>
+    <td> 04/07 </td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-tutorial-">Link</td>
   </tr>
 </table> 
 <br>
@@ -447,6 +464,51 @@ Dado que o grupo vinha apresentando uma certa dificuldade em conseguir manejar e
 Por fim, a reunião foi muito proveitosa, podendo esclarecer algumas dúvidas e ajudar a equipe de forma geral.
 </p>
 
+<h1> Tutorial </h1>
+<p align="justify">Este tutorial tem o intuito de explicar as funções básicas do plugin de gerar relatório customizável para um cliente, no nosso caso, um funcionário da prefeitura de Duque de Caxias.<br/>
+Ao abrir o programa, o usuário tem a possibilidade de escolher duas opções: “Relação Aluno/Ano Escolar” ou “Relação Gênero/Ano Escolar” conforme é mostrado na imagem a seguir:
+<div align="center">
+<a href="https://ibb.co/c2KwsJ"><img src="https://preview.ibb.co/dpchXJ/00.png" alt="00" border="0"></a></p>
+</div>
+<p align="justify"> Caso seja escolhida a primeira opção, o botão em questão ficará verde. Veja:
+<div align="center">
+<a href="https://ibb.co/hpzwsJ"><img src="https://preview.ibb.co/n5LQmd/01.png" alt="01" border="0"></a></p>
+</div>
+<p align="justify"> E caso seja a segunda:
+<div align="center">
+<a href="https://ibb.co/hZj7zy"><img src="https://preview.ibb.co/cAffKy/02.png" alt="02" border="0"></a></p>
+</div>
+<p align="justify"> Quando é selecionada a primeira opção, a seguinte página é aberta:
+<div align="center">
+<a href="https://ibb.co/g2vrRd"><img src="https://preview.ibb.co/mZhGsJ/03.png" alt="03" border="0"></a></p>
+</div>
+<p align="justify"> Nela, o usuário pode selecionar a escola desejada, seja ela uma específica ou todas as disponíveis, pode escolher a turma da mesma forma; e ainda pode selecionar se deseja um gráfico de pizza ou de barras.</p>
+<p align="justify">Ao selecionar uma opção de gráfico, o plugin abre um visualizador do relatório, onde no canto superior esquerdo se localiza o ícone de um disquete:
+<div align="center">
+<a href="https://ibb.co/mxRLKy"><img src="https://preview.ibb.co/c52uey/04.png" alt="04" border="0"></a></p>
+</div>
+<p align="justify">Ao clicar alí, a janela de “Salvar arquivo como” aparece. Para salvá-lo em .odt basta clicar na aba “Files of Type”, selecionar a opção “ODT” e clicar em “Save”:
+<div align="center">
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/hTL2XJ/05.png" alt="05" border="0"></a></p>
+</div>
+<p align="justify">Se for selecionado o de barra, o relatório gerado será semelhante a este:
+<div align="center">
+<a href="https://ibb.co/e1Yd6d"><img src="https://preview.ibb.co/dFFrRd/06.png" alt="06" border="0"></a></p>
+</div>
+<p align="justify">Se for de pizza:
+<div align="center">
+<a href="https://ibb.co/eYBnzy"><img src="https://preview.ibb.co/dtsGsJ/07.png" alt="07" border="0"></a></p>
+</div>
+<p align="justify">Acontece de forma análoga no caso de “Relação Gênero/Ano Escolar”, veja:
+<div align="center">
+<a href="https://ibb.co/jE39ey"><img src="https://preview.ibb.co/cmWHXJ/08.png" alt="08" border="0"></a></p>
+</div>
+<p align="justify">E os relatórios:
+<div align="center">
+<a href="https://ibb.co/dArnzy"><img src="https://preview.ibb.co/jhdBRd/09.png" alt="09" border="0"></a>
+<a href="https://ibb.co/i5OmRd"><img src="https://preview.ibb.co/j76Uey/10.png" alt="10" border="0"></a></p>
+</div>
+
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
 <p align="center"> Tutorial de Git rápido: </p>
@@ -535,8 +597,17 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 
 <h1> Parágrafos</h1>
 
+<h2> Reação da semana 09/07 - 11/07 - Última Semana </h2>
+<p align="justify">
+</p>
+
+<h2> Reação da semana 02/07 - 04/07 </h2>
+<p align="justify">
+</p>
+
 <h2> Reação da semana 25/06 - 27/06 </h2>
 <p align="justify">
+A aula de segunda-feira do professor Eber começou com seguinte questionamento: "O que vale mais a pena, investir em uma arquitetura de Software ou seguir o método do Constroi e derruba?". Dessa forma, o professor introduziu o tema da aula, arquitetura de Software, fazendo um paralelo com projetos da Engenharia Civil, que antes de construir um prédio de fato é preciso fazer uma planta. Seguindo, para o conteúdo de arquitetura de Software é, basicamente, definir como o Software vai funcionar e que, apesar de ser mais caro fazer estar projeção depois fica mais barato para manter. E em seguida, o professor apresentou como montar a visão lógica da arquitetura a partir de diagramas, como: diagrama de classes, digrama de transição e diagrama de sequência. Já na aula de quarta-feira, dado que era dia de jogo do Brasil, a dinâmica foi um pouco diferente. O professor Luis conversou conosco a respeito do projeto e do caminho feito até o dia 27 e depois cada grupo expôs o andamento do trabalho, colocando quanto achava que tinha feito e quanto ainda poderia ser feito. E depois foi feita a dinâmica de troca de times e, novamente, tivemos a chance de conversar com o time SSL falando sobre nossos problemas com testes e para isso eles nos recomendaram o Mockito. E assim, também,iniciada a sprint#11.
 </p>
 
 <h2> Reação da semana 18/06 - 20/06 </h2>
