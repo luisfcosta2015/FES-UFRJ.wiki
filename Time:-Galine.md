@@ -224,7 +224,7 @@
     <td> Reação 17 </td>
     <td> Parágrafo em relação ao que aconteceu na aula de 09/07-11/07, última semana </td>
     <td> 11/07 </td>
-    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time%3A-Galine/#-rea%C3%A7%C3%A3o-da-semana-0907---1107-">Link</td>
+    <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-Galine#-rea%C3%A7%C3%A3o-da-semana-0907---1107---%C3%9Altima-semana-">Link</td>
   <tr>
     <td> Tutorial </td>
     <td> Tutorial para o usuário sobre como usar o nosso plugin </td>
@@ -603,6 +603,7 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 
 <h2> Reação da semana 02/07 - 04/07 </h2>
 <p align="justify">
+Devido ao jogo do Brasil na segunda-feira, 02/07, não foi possível ter a aula do professor Eber. Porém, na aula de quarta-feira, seguimos com o ritmo normal, fazendo a <a href="https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Sprint/sprint%2311.md#-retrospectiva-">Retrospectiva da sprint#11</a> e o <a href="https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Sprint/sprint%2312.md#-sprint-backlog-"> Planejamento da sprint#12</a>, a última sprint. Infelizmente, não foi possível fazer a revisão do produto com o cliente, dado que para o nosso grupo e questão era importante por termos feitos algumas mudanças solicitadas anteriormente. Além disso, o professor Luis separou um momento da aula para nos dar dicas e instruir em como devemos e podemos montar a apresentação do time. Falando, também, sobre um "book" para complementar a história e trajetória do time. Algumas dessas dicas foi o arquivo pdf <a href="https://drive.google.com/file/d/1qOU3zKgNR3lZj2wMV9qMMcHopsERFuIg/view?usp=sharing"> Cozinhando seu Conteúdo </a> e as anotações no quadro sobre o que deveria ter: <a href="https://ibb.co/dDOamd"><img src="https://preview.ibb.co/mguRsJ/photo5037287805851641835.jpg" alt="photo5037287805851641835" border="0"></a>
 </p>
 
 <h2> Reação da semana 25/06 - 27/06 </h2>
