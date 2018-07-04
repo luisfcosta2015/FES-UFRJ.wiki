@@ -459,6 +459,51 @@ Dado que o grupo vinha apresentando uma certa dificuldade em conseguir manejar e
 Por fim, a reunião foi muito proveitosa, podendo esclarecer algumas dúvidas e ajudar a equipe de forma geral.
 </p>
 
+<h1> Tutorial </h1>
+<p align="justify">Este tutorial tem o intuito de explicar as funções básicas do plugin de gerar relatório customizável para um cliente, no nosso caso, um funcionário da prefeitura de Duque de Caxias.<br/>
+Ao abrir o programa, o usuário tem a possibilidade de escolher duas opções: “Relação Aluno/Ano Escolar” ou “Relação Gênero/Ano Escolar” conforme é mostrado na imagem a seguir:
+<div align="center">
+<a href="https://ibb.co/c2KwsJ"><img src="https://preview.ibb.co/dpchXJ/00.png" alt="00" border="0"></a></p>
+</div>
+<p align="justify"> Caso seja escolhida a primeira opção, o botão em questão ficará verde. Veja:
+<div align="center">
+<a href="https://ibb.co/hpzwsJ"><img src="https://preview.ibb.co/n5LQmd/01.png" alt="01" border="0"></a></p>
+</div>
+<p align="justify"> E caso seja a segunda:
+<div align="center">
+<a href="https://ibb.co/hZj7zy"><img src="https://preview.ibb.co/cAffKy/02.png" alt="02" border="0"></a></p>
+</div>
+<p align="justify"> Quando é selecionada a primeira opção, a seguinte página é aberta:
+<div align="center">
+<a href="https://ibb.co/g2vrRd"><img src="https://preview.ibb.co/mZhGsJ/03.png" alt="03" border="0"></a></p>
+</div>
+<p align="justify"> Nela, o usuário pode selecionar a escola desejada, seja ela uma específica ou todas as disponíveis, pode escolher a turma da mesma forma; e ainda pode selecionar se deseja um gráfico de pizza ou de barras.</p>
+<p align="justify">Ao selecionar uma opção de gráfico, o plugin abre um visualizador do relatório, onde no canto superior esquerdo se localiza o ícone de um disquete:
+<div align="center">
+<a href="https://ibb.co/mxRLKy"><img src="https://preview.ibb.co/c52uey/04.png" alt="04" border="0"></a></p>
+</div>
+<p align="justify">Ao clicar alí, a janela de “Salvar arquivo como” aparece. Para salvá-lo em .odt basta clicar na aba “Files of Type”, selecionar a opção “ODT” e clicar em “Save”:
+<div align="center">
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/hTL2XJ/05.png" alt="05" border="0"></a></p>
+</div>
+<p align="justify">Se for selecionado o de barra, o relatório gerado será semelhante a este:
+<div align="center">
+<a href="https://ibb.co/e1Yd6d"><img src="https://preview.ibb.co/dFFrRd/06.png" alt="06" border="0"></a></p>
+</div>
+<p align="justify">Se for de pizza:
+<div align="center">
+<a href="https://ibb.co/eYBnzy"><img src="https://preview.ibb.co/dtsGsJ/07.png" alt="07" border="0"></a></p>
+</div>
+<p align="justify">Acontece de forma análoga no caso de “Relação Gênero/Ano Escolar”, veja:
+<div align="center">
+<a href="https://ibb.co/jE39ey"><img src="https://preview.ibb.co/cmWHXJ/08.png" alt="08" border="0"></a></p>
+</div>
+<p align="justify">E os relatórios:
+<div align="center">
+<a href="https://ibb.co/dArnzy"><img src="https://preview.ibb.co/jhdBRd/09.png" alt="09" border="0"></a>
+<a href="https://ibb.co/i5OmRd"><img src="https://preview.ibb.co/j76Uey/10.png" alt="10" border="0"></a></p>
+</div>
+
 <h1> Dificuldades </h1>
 <h2> GitHub </h2>
 <p align="center"> Tutorial de Git rápido: </p>
