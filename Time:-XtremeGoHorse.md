@@ -188,8 +188,14 @@
 	<td>Conectar java ao mysql</td>
 	<td>Link que ajuda a conectar oi java com mysql, para ajudar no desenvolvimento</td>
 	<td>-</td>
-	<td><a href="Como conectar ao BD: https://stackoverflow.com/questions/2839321/connect-java-to-a-mysql-database?noredirect=1&lq=1">Link</a></td>
+	<td><a href="https://stackoverflow.com/questions/2839321/connect-java-to-a-mysql-database?noredirect=1&lq=1">Link</a></td>
   </tr>
+  <tr>
+	<td>BurnDown</td>
+	<td>Link</td>
+	<td>-</td>
+	<td><a href="https://docs.google.com/spreadsheets/d/1F4zg84LUfO0RrQ7r9oebns8DssLGFd2F2MjHl3I0L5Y/edit?usp=sharing">Link</a></td>
+  </tr>  
 </table>
 
 <h2>Lista de histórias</h2>
