@@ -230,7 +230,7 @@
   </tr>
  </table>
  
- <h2>Tutorial de instação</h2>
+ <h2>Tutorial de Instalação</h2>
 <table style="width:100%">
   <tr>
     <th>Passo</th>
