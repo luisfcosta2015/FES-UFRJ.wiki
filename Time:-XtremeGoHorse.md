@@ -170,7 +170,7 @@
     <th>Nome</th>
     <th>Descrição</th>
     <th>Item</th>
-    <th>Link(Se tiver)</th>
+    <th>Link</th>
   <tr>
   <tr>
     <td>Canvas</td>
@@ -200,8 +200,14 @@
     <td>Planilha de Base</td>
     <td>Planilha digital que antes era utilizado para fazer o controle e gerenciamento das merendas escolares pela secretaria de Duque de Caxias. </td>
     <td>-</td>
-    <td><a href="https://docs.google.com/spreadsheets/d/12TbrUhUzpPKff5obZg1oZqPRdYZRtfc6fziNaNZyIGQ/edit#gid=715217942">Planilha</a></td>
-
+    <td><a href="https://docs.google.com/spreadsheets/d/12TbrUhUzpPKff5obZg1oZqPRdYZRtfc6fziNaNZyIGQ/edit#gid=715217942">Link</a></td>
+   </tr>
+  <tr>
+    <td>Modelo atual do Banco de Dados</td>
+    <td> PDF gerado a partir do MySQL Workbench para visualização do modelo do banco de dados implementado no projeto. Importante de certa forma para se ter uma noção geral da base de dados que se sustenta o sistema de merendas.  </td>
+    <td>-</td>
+    <td><a href="https://drive.google.com/open?id=11Y3-vNhr6pUT-jj_u6HgTYziTGvnMKPm">Link</a></td>
+   </tr>
 </table>
 
 <h2>Lista de histórias</h2>
