@@ -6,8 +6,8 @@
 <h2> Sobre o projeto </h2>
 
 <p align="justify"> O grupo XtremeGoHorse, conhecido pela sua sigla XGH foi formado por 4 alunos da disciplina de Fundamentos da Engenharia de Software, do período de 2018.1.</p>
-<p align="justify"> Seus membros tem como meta aprender as tecnologias de desenvolvimento ágil e as usar para desenvolver as tarefas da matéria. Porém, como segunda opção caso a meta de errado, eles podem sempre recorrer ao método XtremeGoHourse de produção, pois nada é mais veloz.</p>
-<p align="justify"> No momento, usamos nosso<a href="https://trello.com/b/Bs6L98UC/xtremegohorse"> Trello</a> como a principalforma de manter o grupo organizado, bem como mantemos o contatopelo Telegram do grupo.</p>
+<p align="justify"> Seus membros tem como meta aprender as tecnologias de desenvolvimento ágil e as usar para desenvolver as tarefas da matéria. Porém, como segunda opção caso a meta não seja atingida, eles podem sempre recorrer ao método XtremeGoHourse de produção, pois nada é mais veloz.</p>
+<p align="justify"> No momento, usamos nosso<a href="https://trello.com/b/Bs6L98UC/xtremegohorse"> Trello</a> como a principalforma de manter o grupo organizado, bem como mantemos o contato pelo Telegram do grupo.</p>
 
 <h2> Equipe XGH </h2>
 <ul> André Cordeiro Santos - <a href="https://github.com/andrecsq"> GitHub </a></ul>
@@ -192,10 +192,16 @@
   </tr>
   <tr>
 	<td>BurnDown</td>
-	<td>Link</td>
+	<td>Gráfico pelo qual mostra o gasto de horas dos membros da equipe relacionado com as atividades de cada sprint.</td>
 	<td>-</td>
 	<td><a href="https://docs.google.com/spreadsheets/d/1F4zg84LUfO0RrQ7r9oebns8DssLGFd2F2MjHl3I0L5Y/edit?usp=sharing">Link</a></td>
   </tr>  
+  <tr>
+    <td>Planilha de Base</td>
+    <td>Planilha digital que antes era utilizado para fazer o controle e gerenciamento das merendas escolares pela secretaria de Duque de Caxias. </td>
+    <td>-</td>
+    <td><a href="https://docs.google.com/spreadsheets/d/12TbrUhUzpPKff5obZg1oZqPRdYZRtfc6fziNaNZyIGQ/edit#gid=715217942">Planilha</a></td>
+
 </table>
 
 <h2>Lista de histórias</h2>
