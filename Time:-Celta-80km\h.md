@@ -64,6 +64,8 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como usuário gostaria que todos os arquivos fossem salvos em um banco de dados para centralizar a informação. | Done |
 | Eu como usuário quero poder interagir com uma tela de login a fim de que a aplicação fique mais intuitiva e organizada | Done |
 | Eu como administrador quero adicionar e modificar permissões por tipo de usuário para que tenha mais liberdade de modificar futuramente. | Done |
+| Eu como administrador quero poder editar os dados de um usuário existente no banco de dados para que não precise excluir em caso de perda de senha. | Done |
+| Eu como administrador quero poder excluir um usuário do banco de dados para que possa remover o acesso ao sistema de alguém | Done |
 
 ## Testes
 | Tipo de teste | Classe/Caso | Resultado | 
