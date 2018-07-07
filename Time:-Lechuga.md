@@ -179,19 +179,19 @@
 			<td><a href="https://www.canva.com/design/DAC5O46IwuE/o6Hn77b4N-oQTwalY9tB1A/view?utm_content=DAC5O46IwuE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                  <tr>
-			<td>Relatório 11: Aula 04/06 e Sprint 9</td>
+			<td>Relatório 11: Aula 04/06 e Sprint 8</td>
 			<td><a href="https://www.canva.com/design/DAC8zF9p7fo/PhW2JZeTZs8u7zTpwoPlvQ/view?utm_content=DAC8zF9p7fo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                  <tr>
-			<td>Relatório 12: Aula 11/06 e Sprint 10</td>
+			<td>Relatório 12: Aula 11/06 e Sprint 9</td>
 			<td><a href="https://www.canva.com/design/DAC8zXLsE4M/9qgtgZwGfGJpONr0hKLCyQ/view?utm_content=DAC8zXLsE4M&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                  <tr>
-			<td>Relatório 13: Aula 18/06 e Sprint 11</td>
+			<td>Relatório 13: Aula 18/06 e Sprint 10</td>
 			<td><a href="https://www.canva.com/design/DAC8zas5O04/_72qp3-P8VdLG8rPnsuliw/view?utm_content=DAC8zas5O04&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                  <tr>
-			<td>Relatório 14: Aula 25/06 e Sprint 12</td>
+			<td>Relatório 14: Aula 25/06 e Sprint 11</td>
 			<td><a href="https://www.canva.com/design/DAC8zSwx90Y/vXEq7rfIaAmH1sUbSTwG9Q/view?utm_content=DAC8zSwx90Y&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton">Link</a></td>
 		</tr>
                  <tr>
