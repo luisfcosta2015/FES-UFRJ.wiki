@@ -225,9 +225,8 @@ Concluindo, para não me estender excessivamente, no início do período eu come
 
 Daniel.
 
-***
 
-# Resenha - Discussão na aula do dia 26/06
+## Resenha - Discussão na aula do dia 26/06
 
 Acordos:
 
@@ -242,3 +241,19 @@ Acordos:
 * Possibilidade de vinda da mídia para registrar a apresentação dos trabalhos, visto que os projetos possuem um caráter social, já que fornecemos software para a prefeitura de Caxias
 * Teste será dia 02/07 (como dito pelo Éber) ou talvez dia 09/07, ainda será decidido
 * A segunda chamada, caso o teste seja dia 09/07, ocorrerá no dia das apresentações (**11/07**). Os grupos que contiverem pessoas que não fizeram o teste apresentarão primeiro para que os membros que precisem realizar o teste possam fazê-lo durante a apresentação
+
+## Detalhes para apresentação e entrega dos projetos 
+
+* Apresentação:
+   * Rodar o software
+   * Mostrar o repositório
+   * Conclusão: Como foi o curso de Fundamentos da Engenharia de Software
+
+* Book do projeto:
+   * Quem é o time?
+   * Os 5 porquês
+   * Processo de construção de software
+   * Reações
+   * Conclusões
+   * Anexos (gráficos, imagens, casos de teste e uso etc)
+
