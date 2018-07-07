@@ -67,7 +67,9 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [ ] :memo: [Resenha - Discussão da aula do dia 27/06](#resenha-aula-27/06)
 - [ ] :zap: Sprint **#7**: 
 - [x] :o: Casos de Teste e **Casos de uso**: Publicado na pasta _Deliverables_ da branch **TEDD**. Resta escrever os casos de teste
+- [x] :fire: Burndown Chart 
 - [ ] :traffic_light: Testes no projeto
+
 ***
 
 ### Mapa Mental
@@ -204,8 +206,12 @@ Como foi usado desde o início um modelo onde os alunos tem acesso completo ao s
 
 ## Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas
 
-![](https://i.imgur.com/bpoYCGe.jpg)
+![](https://i.imgur.com/bpoYCGe.jpg) 
 
+
+## Burndown Chart
+
+![](https://i.imgur.com/IptZ8Jc.jpg)
 
 # Opinião: Como foi utilizar a metologia Scrum no ambiente universitário
 
