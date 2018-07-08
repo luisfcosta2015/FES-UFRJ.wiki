@@ -68,8 +68,17 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como administrador quero poder excluir um usuário do banco de dados para que possa remover o acesso ao sistema de alguém | Done |
 
 ## Testes
-| Tipo de teste | Classe/Caso | Resultado | 
-| ------------- | ------------- | ------------- | 
+| Tipo de teste | Classe | Caso de Uso | Resultado | 
+| --- | Calendario | Criar Relatório | --- |
+| --- | Escola | Cadastrar Escola | --- |
+| --- | MaisEducacao | Criar Relatório | --- |
+| --- | Permissoes | Editar permissões de usuário | --- |
+| --- | RefeicoesDados | Criar Relatório | --- |
+| --- | Relatorio | Ver Relatório | --- |
+| --- | TelaCadastro | Cadastrar usuário | --- |
+| --- | TelaLogin | Acesso ao Sistema | --- |
+| --- | TiposDeUsuario |  Editar Usuário | --- |
+| --- | Usuario | Cadastrar Usuário | --- |
 
 ## Tomate - 30/05/2018
 * Organização de tarefas - Descobrimos para que serve o pull request e sua importância no uso do git para integração, como nosso projeto ja estava integrado no git, não precisamos fazer esta etapa.
