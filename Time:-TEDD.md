@@ -83,6 +83,22 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualizaç�
 ![](https://goo.gl/aBhNWy)
 
 
+## Escopo das Telas
+
+![](https://i.imgur.com/NGp43vJ.jpg)
+
+![](https://i.imgur.com/P3EbCbk.jpg)
+
+![](https://i.imgur.com/aawUOhi.jpg)
+
+![](https://i.imgur.com/ygQ0aR2.jpg)
+
+![](https://i.imgur.com/TQmFeGW.jpg)
+
+![](https://i.imgur.com/5Z3BC4j.jpg)
+
+![](https://i.imgur.com/ksq74eq.jpg)
+
 <br>
 
 ## Reações 
@@ -263,4 +279,3 @@ Acordos:
    * Conclusões
    * Anexos (gráficos, imagens, casos de teste e uso etc)
 
-https://imgur.com/a/I92gCpn
