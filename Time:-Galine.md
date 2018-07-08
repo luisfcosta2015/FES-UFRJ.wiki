@@ -240,7 +240,7 @@
     <td><a href="https://docs.google.com/presentation/d/1ZPWyxtw1FM_19LyKWD_UWkMAdilEn2IK-2teW3U-naE/edit?usp=sharing">Link</td>
   </tr>
   <tr>
-    <td> Book sobre o desenvolvimento do Projeto</td>
+    <td> Book</td>
     <td> Book contando sobre como foi o desenvolvimento, suas dificuldades e os materiais produzidos junto ao Software </td>
     <td> 11/07 </td>
     <td><a href="https://docs.google.com/document/d/1yXLVV20W8HeXfcXDe_Y8JBomZ0NyEmCxLG5llsGGrsA/edit?usp=sharing">Link</td>
