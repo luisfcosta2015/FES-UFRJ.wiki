@@ -23,8 +23,8 @@
 |Banco de dados | :star:        | :star:         | :star:         | :star2:     |
 |Git/Github     | :star:        | :stars:        | :star2:        | :star2:     |
 |Métodos ágeis  | :star2:       | :star2:        | :star2:        | :stars:     |
-|Testes         | :star:        | :star2:        | :star:         | :star:      |
-|Documentação   | :star:        | :star:         | :star:         | :stars:     |
+|Testes         | :star:        | :star:         | :star:         | :star:      |
+|Documentação   | :star:        | :star:         | :star:         | :star:      |
 |  | <a href="https://github.com/siliconemonster"> Github </a>       | <a href="https://github.com/myfavouriteaxe"> Github </a>        | <a href="https://github.com/lagaleno"> Github </a>        | <a href="https://github.com/tomazcuber"> Github </a>     |
 
 
