@@ -69,6 +69,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 
 ## Testes
 | Tipo de teste | Classe | Caso de Uso | Resultado | 
+|---------------| ------ | ------------| --------- |
 | --- | Calendario | Criar Relatório | --- |
 | --- | Escola | Cadastrar Escola | --- |
 | --- | MaisEducacao | Criar Relatório | --- |
