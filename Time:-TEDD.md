@@ -85,20 +85,27 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualizaç�
 
 ## Escopo das Telas
 
+**Tela de Login**
 ![](https://i.imgur.com/NGp43vJ.jpg)
-
+***
+**Home**
 ![](https://i.imgur.com/P3EbCbk.jpg)
-
+***
+**Cadastros**
 ![](https://i.imgur.com/aawUOhi.jpg)
-
+***
+**Relatórios**
 ![](https://i.imgur.com/ygQ0aR2.jpg)
-
+***
+**Consultas**
 ![](https://i.imgur.com/TQmFeGW.jpg)
-
+***
+**Perfil**
 ![](https://i.imgur.com/5Z3BC4j.jpg)
-
+***
+**Desconectar**
 ![](https://i.imgur.com/ksq74eq.jpg)
-
+***
 <br>
 
 ## Reações 
