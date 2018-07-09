@@ -68,7 +68,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como administrador quero poder excluir um usuário do banco de dados para que possa remover o acesso ao sistema de alguém | Done |
 
 ## Testes - R2
-| Tipo de teste | Classe | Caso de Uso | Resultado | 
+| Tipo de teste | Classe | Caso de Uso¹ | Resultado | 
 |---------------| ------ | ------------| --------- |
 | Unitário - I.M.| Calendario | Criar Relatório | [Aqui](https://i.imgur.com/v0bcWEp.jpg) |
 | Unitário - I.M. | Escola | Cadastrar Escola | [Aqui](https://i.imgur.com/pL0CrRx.jpg) |
@@ -81,6 +81,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Unitário - I.M. | TiposDeUsuario |  Editar Usuário | [Aqui](https://i.imgur.com/qtkKsvV.jpg) |
 | Unitário - I.M. | Usuario | Cadastrar Usuário | --- |
 
+1 - Um caso de uso em que a classe se insere
 I.M. - Interfaces do Módulo
 
 ## Tomate - 30/05/2018
