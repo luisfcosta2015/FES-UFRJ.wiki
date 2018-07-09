@@ -67,7 +67,7 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como administrador quero poder editar os dados de um usuário existente no banco de dados para que não precise excluir em caso de perda de senha. | Done |
 | Eu como administrador quero poder excluir um usuário do banco de dados para que possa remover o acesso ao sistema de alguém | Done |
 
-## Testes - R2
+## Testes
 | Tipo de teste | Classe | Caso de Uso¹ | Resultado | 
 |---------------| ------ | ------------| --------- |
 | Unitário - I.M.| Calendario | Criar Relatório | [Aqui](https://i.imgur.com/v0bcWEp.jpg) |
