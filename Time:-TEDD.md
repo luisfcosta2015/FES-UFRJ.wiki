@@ -44,31 +44,46 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 ### Lista de Tarefas
 - [x] :busts_in_silhouette: Formação dos Times  
 - [x] :memo: [Resenha - Semana 1](#semana-1---2603-2803): Os métodos ágeis e o Scrum 
+- [x] :memo: [Resenha - Semana 2](#semana-2---0204-0404): A ferramenta Trello e a entrega do Canvas   
+- [x] :memo: [Resenha - Semana 3](#semana-3---0904-1104)
+- [x] :memo: [Resenha - Semana 4](#semana-4---1604-1804) 
+- [x] :memo: [Resenha - Semana 5](#semana-5---2304-2504)
+- [x] :memo: [Resenha - Semana 6](#semana-6---0205)
+- [ ] :memo: [Resenha - Semana 7](#semana-7---0205)
+- [ ] :memo: [Resenha - Semana 8](#semana-8---0205)
+- [ ] :memo: [Resenha - Semana 9](#semana-9---0205)
+- [ ] :memo: [Resenha - Semana 10](#semana-10---0205)
+- [ ] :memo: [Resenha - Semana 11](#semana-11---0205)
+- [ ] :memo: [Resenha - Semana 12](#semana-12---0205)
+- [ ] :memo: [Resenha - Semana 13](#semana-13---0205)
+- [ ] :memo: [Resenha - Semana 14](#semana-14---0205)
+- [ ] :memo: [Resenha - Semana 15](#semana-15---0205)
+- [ ] :memo: [Resenha - Semana 16](#semana-16---0205)
+- [ ] :memo: [Resenha - Semana 17](#semana-17---0205)
 - [x] :rocket: [Project Model Canvas](#project-model-canvas---primeiro-modelo-desatualizado): Primeira demarcação de objetivos e ideias por parte da equipe 
 - [x] :question: Criação de uma Wiki própria para o Time  
-- [x] :memo: [Resenha - Semana 2](#semana-2---0204-0404): A ferramenta Trello e a entrega do Canvas   
 - [ ] :vertical_traffic_light: Etapas de Desenvolvimento
-- [x] :thought_balloon: [Mapa Mental](#mapa-mental)
+- [x] :thought_balloon: [Mapa Mental - Versão 1.0 - Projeto iEducar](#mapa-mental)
+- [ ] :thought_balloon: [Mapa Mental - Versão 2.0 - Projeto Merendinha](#mapa-mental-2.0)
 - [x] :zap: Preparação da Sprint #0
-- [x] :memo: [Resenha - Semana 3](#semana-3---0904-1104) 
 - [x] :rocket: Kanban
 - [x] :zap: Sprint **#0**
-- [x] :memo: [Resenha - Semana 4](#semana-4---1604-1804)
 - [x] :zap: Sprint **#1**: apresentação das histórias
-- [x] :memo: [Resenha - Semana 5](#semana-5---2304-2504)
 - [x] :zap: Sprint **#2**: apresentação de modelos de interfaces e primeiros entregáveis
-- [x] :memo: [Resenha - Semana 6](#semana-6---0205)
 - [x] :zap: Sprint **#3**: Entrega da Tela de Login com ajustes de Segurança e modelagem de perfil de usuários
 - [x] :zap: Sprint **#4**: Usuário capaz de logar no sistema e modelagem de perfis de usuários
 - [ ] :zap: ~~Sprint **#5**: Páginas de cadastro de usuários e escolas~~
-- [x] :memo: [Opinião: Como foi aplicar _Scrum_ no ambiente universitário](#opinião-como-foi-utilizar-a-metologia-scrum-no-ambiente-universitário)
 - [ ] :zap: ~~Sprint **#6**: Páginas de cadastro de usuários e escolas~~
+- [x] :zap: Sprint **#7.1**: Correndo contra o relógio
+- [ ] :zap: Sprint **#7.2**:
+- [x] :memo: [Opinião: Como foi aplicar _Scrum_ no ambiente universitário](#opinião-como-foi-utilizar-a-metologia-scrum-no-ambiente-universitário)
 - [x] :boat: [Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas](#sail-boat-ventos-em-falta-água-a-baixos-níveis-como-lidar-com-a-frustração-e-barreiras-enfrentadas)
-- [ ] :memo: [Resenha - Discussão da aula do dia 27/06](#resenha-aula-27/06)
-- [ ] :zap: Sprint **#7**: 
+- [x] :memo: [Decisões tomadas na discussão da aula do dia 27/06](#resenha-aula-27/06) 
 - [x] :o: Casos de Teste e **Casos de uso**: Publicado na pasta _Deliverables_ da branch **TEDD**. Resta escrever os casos de teste
 - [x] :fire: Burndown Chart 
 - [ ] :traffic_light: Testes no projeto
+- [ ] :book: Book do Projeto: Relatório completo com anexos que compõem a Wiki
+- [ ] :medal_sports: Apresentação do Projeto para o dia 11/07: Slides e Roteiro
 
 ***
 
