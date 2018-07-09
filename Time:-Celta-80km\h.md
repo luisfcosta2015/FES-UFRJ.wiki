@@ -68,20 +68,19 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como administrador quero poder excluir um usuário do banco de dados para que possa remover o acesso ao sistema de alguém | Done |
 
 ## Testes
-| Tipo de teste | Classe | Caso de Uso¹ | Resultado | 
-|---------------| ------ | ------------| --------- |
-| Unitário - I.M.| Calendario | Criar Relatório | [Aqui](https://i.imgur.com/v0bcWEp.jpg) |
-| Unitário - I.M. | Escola | Cadastrar Escola | [Aqui](https://i.imgur.com/pL0CrRx.jpg) |
-| Unitário - I.M. | MaisEducacao | Criar Relatório | --- |
-| Unitário - I.M. | Permissoes | Editar permissões de usuário | --- |
-| Unitário - I.M. | RefeicoesDados | Criar Relatório | --- |
-| Unitário - I.M. | Relatorio | Ver Relatório | --- |
-| Unitário - I.M. | TelaCadastro | Cadastrar usuário | --- |
-| Unitário - I.M. | TelaLogin | Acesso ao Sistema | --- |
-| Unitário - I.M. | TiposDeUsuario |  Editar Usuário | [Aqui](https://i.imgur.com/qtkKsvV.jpg) |
-| Unitário - I.M. | Usuario | Cadastrar Usuário | --- |
+| Tipo de teste | Classe | Resultado | 
+|---------------| ------ | --------- |
+| Unitário - I.M.| Calendario | [Aqui](https://i.imgur.com/v0bcWEp.jpg) |
+| Unitário - I.M. | Escola | [Aqui](https://i.imgur.com/pL0CrRx.jpg) |
+| Unitário - I.M. | MaisEducacao | --- |
+| Unitário - I.M. | Permissoes | --- |
+| Unitário - I.M. | RefeicoesDados | --- |
+| Unitário - I.M. | Relatorio | --- |
+| Unitário - I.M. | TelaCadastro | --- |
+| Unitário - I.M. | TelaLogin | --- |
+| Unitário - I.M. | TiposDeUsuario | [Aqui](https://i.imgur.com/qtkKsvV.jpg) |
+| Unitário - I.M. | Usuario | --- |
 
-1 - Um caso de uso em que a classe se insere
 I.M. - Interfaces do Módulo
 
 ## Tomate - 30/05/2018
