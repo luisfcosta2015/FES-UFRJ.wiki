@@ -12,7 +12,7 @@
 <h2> Equipe XGH </h2>
 <ul> André Cordeiro Santos - <a href="https://github.com/andrecsq"> GitHub </a></ul>
 <ul> Gabriel Silva Pereira - <a href="https://github.com/W1N3"> GitHub </a></ul>
-<ul> Matheus Souza Feitosa - <a href="#"> GitHub </a></ul>
+<ul> Matheus Souza Feitosa - <a href="https://github.com/MatheusFeitosa"> GitHub </a></ul>
 <ul> Victor Ribeiro Pires - <a href="https://github.com/slowhusky"> GitHub </a></ul>
 
 <h2>About Riders</h2>
