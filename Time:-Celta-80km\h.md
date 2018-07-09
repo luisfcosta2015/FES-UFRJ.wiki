@@ -70,15 +70,15 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 ## Testes
 | Tipo de teste | Classe | Caso de Uso | Resultado | 
 |---------------| ------ | ------------| --------- |
-| --- | Calendario | Criar Relatório | --- |
-| --- | Escola | Cadastrar Escola | --- |
+| --- | Calendario | Criar Relatório | [Aqui](https://i.imgur.com/v0bcWEp.jpg) |
+| --- | Escola | Cadastrar Escola | [Aqui](https://i.imgur.com/pL0CrRx.jpg) |
 | --- | MaisEducacao | Criar Relatório | --- |
 | --- | Permissoes | Editar permissões de usuário | --- |
 | --- | RefeicoesDados | Criar Relatório | --- |
 | --- | Relatorio | Ver Relatório | --- |
 | --- | TelaCadastro | Cadastrar usuário | --- |
 | --- | TelaLogin | Acesso ao Sistema | --- |
-| --- | TiposDeUsuario |  Editar Usuário | --- |
+| --- | TiposDeUsuario |  Editar Usuário | [Aqui](https://i.imgur.com/qtkKsvV.jpg) |
 | --- | Usuario | Cadastrar Usuário | --- |
 
 ## Tomate - 30/05/2018
