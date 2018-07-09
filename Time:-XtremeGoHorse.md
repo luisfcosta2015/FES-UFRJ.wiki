@@ -218,29 +218,81 @@
   </tr>
   <tr>
     <td>1</td>
-    <td>O secretário e o diretor de um colégio podem entrar no sistema de merendas.</td>
+    <td>Precisamos definir o que usaremos para nos organizar e trabalhar.</td>
   </tr>
   <tr>
     <td>2</td>
-    <td>As escolas cadastradas acompanham a entrega de alimentos e informam o que consomem.</td>
+    <td>Bancos são modelados para atender o sistema de merendas.</td>
   </tr>
   <tr>
     <td>3</td>
-    <td>A secretaria de educação cadastra o que pode ser comprado pelas escolas.</td>
+    <td>As escolas são cadastradas no sistema.</td>
   </tr>
   <tr>
     <td>4</td>
-    <td>A secretaria de educação deve acompanhar a situação das escolas, sem modificar os dados.</td>
+    <td>Os usuários logam no sistema.</td>
   </tr>
   <tr>
     <td>5</td>
-    <td>A secretaria de educação deve acompanhar a situação das escolas, sem modificar os dados.</td>
+    <td>Alimentos são cadastrados no sistema.</td>
   </tr>
   <tr>
     <td>6</td>
-    <td>Os itens que sobrarem do mês, devem ser incluidos na tabela de alimentos do mês seguinte.</td>
+    <td>Pessoas são criadas no sistema.</td>
   </tr>
- </table>
+  <tr>
+    <td>7</td>
+    <td>Testes tem que ser feitos no projeto.</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>Uma escola apresenta um cardápio semanal.</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>Testes tem que ser feitos no projeto.</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>Refatorar algumas tabelas antigas.</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td>Os itens atuais são armazenados no estoque.</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td>Usuários podem ser Leitores ou Diretores.</td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td>O projeto precisa ser implementado com mvc.</td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td>O acesso a dados do diretor é diferente do leitor</td>
+  </tr>
+  <tr>
+    <td>15</td>
+    <td>O acesso do administrador é total para crud.</td>
+  </tr>
+  <tr>
+    <td>16</td>
+    <td>Bugs precisam ser eliminados do projeto.</td>
+  </tr>
+  <tr>
+    <td>17</td>
+    <td>O estoque monitora a entrada e saída de lotes de produtos.</td>
+  </tr>
+  <tr>
+    <td>18</td>
+    <td>Casos de uso precisam ser implementados com os testes.</td>
+  </tr>
+  <tr>
+    <td>19</td>
+    <td>A documentação precisa ser executada.</td>
+  </tr> 
+</table>
  
  <h2>Tutorial de Instalação</h2>
 <table style="width:100%">
@@ -342,3 +394,13 @@ senha = 'root'
   </tr>
 
  </table>
+
+
+ <h2>Fotos</h2>
+<h3>Telas de interface<h3>
+![](https://i.imgur.com/5BYULlc.jpg)
+![](https://imgur.com/Us4JuVh.jpg)
+![](https://imgur.com/kHaacXW.jpg)
+![](https://imgur.com/eBwURgy.jpg)
+![](https://imgur.com/Oiw88vh.jpg)
+![](https://imgur.com/OCJZxXB.jpg)
