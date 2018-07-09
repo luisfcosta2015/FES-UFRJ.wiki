@@ -67,19 +67,21 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Eu como administrador quero poder editar os dados de um usuário existente no banco de dados para que não precise excluir em caso de perda de senha. | Done |
 | Eu como administrador quero poder excluir um usuário do banco de dados para que possa remover o acesso ao sistema de alguém | Done |
 
-## Testes
+## Testes - R2
 | Tipo de teste | Classe | Caso de Uso | Resultado | 
 |---------------| ------ | ------------| --------- |
-| --- | Calendario | Criar Relatório | [Aqui](https://i.imgur.com/v0bcWEp.jpg) |
-| --- | Escola | Cadastrar Escola | [Aqui](https://i.imgur.com/pL0CrRx.jpg) |
-| --- | MaisEducacao | Criar Relatório | --- |
-| --- | Permissoes | Editar permissões de usuário | --- |
-| --- | RefeicoesDados | Criar Relatório | --- |
-| --- | Relatorio | Ver Relatório | --- |
-| --- | TelaCadastro | Cadastrar usuário | --- |
-| --- | TelaLogin | Acesso ao Sistema | --- |
-| --- | TiposDeUsuario |  Editar Usuário | [Aqui](https://i.imgur.com/qtkKsvV.jpg) |
-| --- | Usuario | Cadastrar Usuário | --- |
+| Unitário - I.M.| Calendario | Criar Relatório | [Aqui](https://i.imgur.com/v0bcWEp.jpg) |
+| Unitário - I.M. | Escola | Cadastrar Escola | [Aqui](https://i.imgur.com/pL0CrRx.jpg) |
+| Unitário - I.M. | MaisEducacao | Criar Relatório | --- |
+| Unitário - I.M. | Permissoes | Editar permissões de usuário | --- |
+| Unitário - I.M. | RefeicoesDados | Criar Relatório | --- |
+| Unitário - I.M. | Relatorio | Ver Relatório | --- |
+| Unitário - I.M. | TelaCadastro | Cadastrar usuário | --- |
+| Unitário - I.M. | TelaLogin | Acesso ao Sistema | --- |
+| Unitário - I.M. | TiposDeUsuario |  Editar Usuário | [Aqui](https://i.imgur.com/qtkKsvV.jpg) |
+| Unitário - I.M. | Usuario | Cadastrar Usuário | --- |
+
+I.M. - Interfaces do Módulo
 
 ## Tomate - 30/05/2018
 * Organização de tarefas - Descobrimos para que serve o pull request e sua importância no uso do git para integração, como nosso projeto ja estava integrado no git, não precisamos fazer esta etapa.
