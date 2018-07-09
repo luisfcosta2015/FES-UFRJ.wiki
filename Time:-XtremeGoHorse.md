@@ -398,9 +398,15 @@ senha = 'root'
 
  <h2>Fotos</h2>
 <h3>Telas de interface<h3>
+
 ![](https://i.imgur.com/5BYULlc.jpg)
+***
 ![](https://imgur.com/Us4JuVh.jpg)
+***
 ![](https://imgur.com/kHaacXW.jpg)
+***
 ![](https://imgur.com/eBwURgy.jpg)
+***
 ![](https://imgur.com/Oiw88vh.jpg)
+***
 ![](https://imgur.com/OCJZxXB.jpg)
