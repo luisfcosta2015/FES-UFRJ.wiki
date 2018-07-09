@@ -51,14 +51,14 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :memo: [Resenha - Semana 6](#semana-6---0205)
 - [x] :memo: [Resenha - Semana 7](#semana-7---0705-0905)
 - [x] :memo: [Resenha - Semana 8](#semana-8---1405-1605)
-- [ ] :memo: [Resenha - Semana 9](#semana-9---2105-2305)
-- [ ] :memo: [Resenha - Semana 10](#semana-10---2805-3005)
-- [ ] :memo: [Resenha - Semana 11](#semana-11---0406-0606)
-- [ ] :memo: [Resenha - Semana 12](#semana-12---1106-1306)
-- [ ] :memo: [Resenha - Semana 13](#semana-13---1806--2006)
-- [ ] :memo: [Resenha - Semana 14](#semana-14---2506-2706)
-- [ ] :memo: [Resenha - Semana 15](#semana-15---0207-0407)
-- [ ] :memo: [Resenha - Semana 16](#semana-16---1107)
+- [x] :memo: [Resenha - Semana 9](#semana-9---2105-2305)
+- [x] :memo: [Resenha - Semana 10](#semana-10---2805-3005)
+- [x] :memo: [Resenha - Semana 11](#semana-11---0406-0606)
+- [x] :memo: [Resenha - Semana 12](#semana-12---1106-1306)
+- [x] :memo: [Resenha - Semana 13](#semana-13---1806--2006)
+- [x] :memo: [Resenha - Semana 14](#semana-14---2506-2706)
+- [x] :memo: [Resenha - Semana 15](#semana-15---0207-0407)
+- [x] :memo: [Resenha - Semana 16](#semana-16---1107)
 - [x] :rocket: [Project Model Canvas](#project-model-canvas---primeiro-modelo-desatualizado): Primeira demarcação de objetivos e ideias por parte da equipe 
 - [x] :question: Criação de uma Wiki própria para o Time  
 - [ ] :vertical_traffic_light: Etapas de Desenvolvimento
@@ -126,6 +126,8 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualizaç�
 ## Reações 
 
 &emsp;Semanalmente serão publicadas resenhas relacionadas ao que estamos desenvolvendo como um time e em relação às aulas. 
+
+**OBSERVAÇÃO:** Todas as reações serão disponibilizadas, a partir de hoje, 09/07, na pasta *Deliverables* do repositório do time TEDD.
 
 <br>
 
@@ -384,6 +386,12 @@ O professor Luis escreveu no quarto alguns detalhes e recomendações sobre a en
    * Reações
    * Conclusões
    * Anexos (gráficos, imagens, casos de teste e uso etc)
+
+### Semana 16 - 09/07, 11/07
+
+* [09/07] - Teste com 11 questões relacionados a metodologia ágil e processos de desenvolvimento de software :heavy_check_mark: 
+
+* [11/07] - Apresentação dos Projetos e conclusão do curso de Fundamentos de Engenharia de Software :white_check_mark: 
 
 ***
 
