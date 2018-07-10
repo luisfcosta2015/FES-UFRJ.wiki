@@ -93,6 +93,10 @@
 			<td><a href="#sprint">Go</a></td>
                </tr>
                <tr>
+			<td>Casos de Uso</td>
+			<td><a href="#usecase">Go</a></td>
+               </tr>
+               <tr>
 			<td>Extras</td>
 			<td><a href="#extra">Go</a></td>
                </tr>
@@ -363,6 +367,27 @@ As Sprints do time estão disponíves como markdown na branch do time Lechuga.<b
 <a href="#contents">Back</a>
 </div>
 
+<div>
+<h2 align ="center", id ="usecase"> Casos de Uso </h2>
+    <h3>Objetivo</h3>
+        <p>Gerar um relatório (em pdf) com a listagem nominal dos alunos de uma turma</p><br>
+    <h3>Atores</h3>
+        <p>Funcionário da escola</p><br>
+    <h3>Pré condição</h3>
+        <p>Selecionar corretamente no banco a série e ano que se deseja listar</p><br>
+    <h3>Pós condição</h3>
+        <p>Ter o relatório gerado</p><br>
+    <h3>Fluxo Básico</h3>
+    <ul>
+        <li>O Funcionário escolhe o relatório de listagem nominal de alunos</li>
+        <li>O Funcionário escolhe a série/ano a qual deseja listar</li>
+        <li>O Funcionário escolhe a turma</li>
+        <li>O Funcionário aperta o botão pra gerar o relatório</li>
+        <li>O sistema apresenta uma prévia do relatório</li>
+        <li>O Funcionário salva/imprime o relatório</li>
+    </ul>
+</div>
+<a href="#contents">Back</a
 <div>
    <h2 align = "center", id ="extra"> Extras: </h2>
      <ul>
