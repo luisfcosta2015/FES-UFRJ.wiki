@@ -35,7 +35,7 @@
 
 <h1> Andamento das Sprints - Gráfico Burndown</h1>
 <div align="center">
-    <a href="https://imgbb.com/"><img src="https://image.ibb.co/dCou1d/chart.png" alt="chart" border="0"></a><br />
+    <a href="https://imgbb.com/"><img src="https://image.ibb.co/gibU7T/chart.png" alt="chart" border="0"></a>
 </div>
 <p align="justify">O gráfico indica a quantidade de horas estimadas que deveriam ser trabalhadas durante a sprint (em rosa) e quanto realmente foi trabalhado (em verde). As datas indicam o início de cada sprint.</p>
 
