@@ -613,7 +613,7 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 
 <h2> Reação da semana 09/07 - 11/07 - Última Semana </h2>
 <p align="justify">
-Para essa última sprint, sprint#12, seguimos com a missão do Banco de dados que foi possível ser concluida, só checar em nossa retrospectiva. Em questão de aula, na segunda-feira não teve conteúdo e somente o teste final da matéria e na quarta-feira será a apresentação e encerramento. O material da nossa apresentação pode ser visto em:
+Para essa última sprint, sprint#12, seguimos com a missão do Banco de dados que foi possível ser concluida, só checar em nossa <a href="https://github.com/luisfcosta2015/FES-UFRJ/blob/Galine/Sprint/sprint%2312.md#-retrospectiva-">retrospectiva</a>. Em questão de aula, na segunda-feira não teve conteúdo e somente o teste final da matéria e na quarta-feira será a apresentação e encerramento. O material da nossa apresentação pode ser visto em:
 <li> <a href="https://docs.google.com/presentation/d/1ZPWyxtw1FM_19LyKWD_UWkMAdilEn2IK-2teW3U-naE/edit?usp=sharing"> Apresentação </a></li>
 <li> <a href="https://drive.google.com/file/d/19xvaEmH5ukB83TDoW8iiZLY2OqFqvOC_/view?usp=sharing"> Book </a></li>
 </p>
