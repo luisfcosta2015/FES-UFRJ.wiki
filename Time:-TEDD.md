@@ -61,8 +61,8 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :memo: [Reação - Semana 16](#semana-16---1107)
 - [x] :rocket: [Project Model Canvas](#project-model-canvas---primeiro-modelo-desatualizado): Primeira demarcação de objetivos e ideias por parte da equipe 
 - [x] :question: Criação de uma Wiki própria para o Time  
-- [x] :thought_balloon: [Mapa Mental - Versão 1.0 - Projeto iEducar](#mapa-mental)
-- [x] :thought_balloon: [Mapa Mental - Versão 2.0 - Projeto Merendinha](#mapa-mental-2.0)
+- [x] :thought_balloon: [Mapa Mental - Versão 1.0 - Projeto iEducar](#mapa-mental---primeiro-modelo)
+- [x] :thought_balloon: [Mapa Mental - Versão 2.0 - Projeto Merendinha](#mapa-mental---versão-final)
 - [x] :zap: Preparação da Sprint #0
 - [x] :rocket: Kanban
 - [x] :zap: Sprint **#0**: Preparação
