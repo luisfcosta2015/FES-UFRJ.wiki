@@ -243,7 +243,7 @@
     <td> Book</td>
     <td> Book contando sobre como foi o desenvolvimento, suas dificuldades e os materiais produzidos junto ao Software </td>
     <td> 11/07 </td>
-    <td><a href="https://docs.google.com/document/d/1yXLVV20W8HeXfcXDe_Y8JBomZ0NyEmCxLG5llsGGrsA/edit?usp=sharing">Link</td>
+    <td><a href="https://drive.google.com/file/d/19xvaEmH5ukB83TDoW8iiZLY2OqFqvOC_/view?usp=sharing">Link</td>
   </tr>
 </table> 
 <br>
@@ -613,6 +613,9 @@ https://en.wikipedia.org/wiki/Burn_down_chart.</p>
 
 <h2> Reação da semana 09/07 - 11/07 - Última Semana </h2>
 <p align="justify">
+Para essa última sprint, sprint#12, seguimos com a missão do Banco de dados que foi possível ser concluida, só checar em nossa retrospectiva. Em questão de aula, na segunda-feira não teve conteúdo e somente o teste final da matéria e na quarta-feira será a apresentação e encerramento. O material da nossa apresentação pode ser visto em:
+<li> <a href="https://docs.google.com/presentation/d/1ZPWyxtw1FM_19LyKWD_UWkMAdilEn2IK-2teW3U-naE/edit?usp=sharing"> Apresentação </a></li>
+<li> <a href="https://drive.google.com/file/d/19xvaEmH5ukB83TDoW8iiZLY2OqFqvOC_/view?usp=sharing"> Book </a></li>
 </p>
 
 <h2> Reação da semana 02/07 - 04/07 </h2>
