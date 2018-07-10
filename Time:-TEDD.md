@@ -84,7 +84,7 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [ ] :book: Book do Projeto: Relatório completo com anexos que compõem a Wiki
 - [ ] :medal_sports: Apresentação do Projeto para o dia 11/07: Slides e Roteiro
 - [ ] :books: Sobre o Manifesto Ágil
-
+- [x] :computer: [Escopo das Telas](#escopo-das-telas)
 ***
 
 ### Mapa Mental
@@ -97,30 +97,6 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualizaç�
 
 ![](https://goo.gl/aBhNWy)
 
-
-## Escopo das Telas
-
-**Tela de Login**
-![](https://i.imgur.com/NGp43vJ.jpg)
-***
-**Home**
-![](https://i.imgur.com/P3EbCbk.jpg)
-***
-**Cadastros**
-![](https://i.imgur.com/aawUOhi.jpg)
-***
-**Relatórios**
-![](https://i.imgur.com/ygQ0aR2.jpg)
-***
-**Consultas**
-![](https://i.imgur.com/TQmFeGW.jpg)
-***
-**Perfil**
-![](https://i.imgur.com/5Z3BC4j.jpg)
-***
-**Desconectar**
-![](https://i.imgur.com/ksq74eq.jpg)
-***
 <br>
 
 ## Reações 
@@ -132,8 +108,6 @@ Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualizaç�
 <br>
 
 ### Semana 1 - 26/03, 28/03
-
-***
 
 Como foi visto na última aula e debatido com o estimado Cesar Brod, o Scrum é uma metodologia derivada dos Métodos Ágeis que consiste numa série de passos que tem como objetivo tornar o processo de desenvolvimento de software mais eficiente, diminuindo o tempo necessário para entrega do produto final e acrescentando um maior valor de negócio.
 O nome de método ágil é uma expressão referente a um conjunto de métodos e boas práticas para o desenvolvimento de software. Ela surgiu para resolver os paradigmas que o desenvolvimento tradicional traziam, que eram: consumo de tempo superando o cronograma previsto, funcionalidades que não resolviam os problemas dos usuários, cancelamento do projeto por inviabilidade, dentre outros.
@@ -154,11 +128,9 @@ Concluindo, enxergamos o Scrum como mais uma forma de aprimorar o processo de de
 
 -Daniel e Dennison. 
 
-<br>
+***
 
 ###  Semana 2 - 02/04, 04/04
-
-***
 
 Nesta segunda semana, tivemos um conhecimento maior sobre a ferramenta Trello que foi apresentada pelo professor Luis Felipe. Além de tirar dúvidas sobre como utilizar e suas funcionalidades, foi apresentado a estrutura na ferramenta Trello de um projeto real que o professor trabalhou. Com esta conexão feita, o aprendizado e a aplicação sobre tal ferramenta elevou-se completamente, motivando a todos do meu time a utilizar a mesma. Na apresentação do projeto foi mostrado o conceito de boards, cards, backlog, sprints e a organização que segue o conceito de Kanban(“Backlog”, “Fazendo”, “Feito”).
 
@@ -167,22 +139,20 @@ Por fim, tivemos a entrega do nosso Canvas. Nosso time teve destaque em Justific
 
 -Dennison.
 
-<br>
+***
 
 ###  Semana 3 - 09/04, 11/04
-
-***
 
 Nesta semana tivemos o primeiro contato com a nossa "cliente", a Sandra, que é a principal pessoa na aplicação do iEducar nas escolas de Caxias. <br>
 Ela expôs algumas das dificuldades das escolas de Caxias em usar o sistema em tudo, dentre esses problemas existe a dificuldade de algumas escolas terem computadores conectados à rede, para que acessem e possam inserir os dados no banco centralizado.<br>
 A Sandra também explicou como funciona a aderência dos usuários (escolas) ao sistema. Antes do iEducar todos os formulários eram feitos em um trabalho extensivo, a fim de coletar todos os dados e colocá-los de uma forma organizada, e a maior proposta do sistema vem nesse ponto, simplificar os cálculos e exposição de relatórios. Ela falou também sobre os principais documentos que as escolas usam, o Livro de Matrículas e a Ata de Resultados.<br>
 Já na segunda aula tivemos a oportunidade de configurar as workstations, conhecer o laboratório, tirar as dúvidas relacionadas a isso.
 
-<br>
-
-###  Semana 4 - 16/04, 18/04
+-Dennison.
 
 ***
+
+###  Semana 4 - 16/04, 18/04
 
 ﻿Essa semana houve uma reunião completamente diferente, junto à Sandra veio Poliane, também da equipe de desenvolvimento da prefeitura de Caxias, junto delas encaramos o problema mais a fundo. Vimos a aplicação de produção e as dificuldades entre a aplicação, o banco e o gerador de relatórios iReport. Como o o controle e contato com o banco traz várias complicações para a equipe de desenvolvimento, e também como os relatórios se relacionam com o iReport e o sistema do iEducar.<br>
 Na segunda aula houve uma discussão sobre que rumo pegar em questão de que problemas atacar, e depois da discussão sobre dever ou não atacar o problema dos relatórios, nossa equipe chegou à conclusão de que o melhor caminho a ser tomado será resolver o problema das merendas.
@@ -229,6 +199,8 @@ Em relação ao conteúdo dado, essa semana por conta do feriado no dia 01/05 (t
 
 -Daniel.
 
+***
+
 ### Semana 7 - 07/05, 09/05
 
 Essa semana começamos os estudos referentes a Testes de Software, explicados pelo professor Éber (que a partir de agora nos dará aula durante todas as segundas-feiras).
@@ -236,6 +208,10 @@ Essa semana começamos os estudos referentes a Testes de Software, explicados pe
 Os conceitos explicados basicamente nos garantem a qualidade do software que está sendo desenvolvido e será entregue. De forma análoga, é como os brinquedos e outros produtos criados pelas empresas que precisam passar pelos testes do Inmetro para receber o selo de qualidade. Esse processo é feito idealmente durante as etapas de desenvolvimento, nos certificando que tudo está funcionando conforme é esperado. Foi falado das características gerais, que tratam das diferentes técnicas para verificação de funcionamento, os atores (time responsável apenas por realizar testes) e também os variados tipos de testes em si. 
 
 Não foi possível falar sobre tudo durante essa aula por questões de tempo, então o professor informou que o assunto viria a ser concluído na semana seguinte.
+
+-Daniel.
+
+***
 
 ### Semana 8 - 14/05, 16/05
 
@@ -259,6 +235,8 @@ Alguns testes relevantes:
      
 -Daniel
 
+***
+
 ### Semana 9 - 21/05, 23/05
 
 Na aula expositiva da segunda-feira, o professor Eber fez uma comparação entre os testes de Regressão e Fumaça, explicando que o primeiro é bastante demorado e computacionalmente tem um custo elevado, enquanto o outro pode ser feito a cada dia, checando e certificando de que tudo que foi feito no dia de trabalho anterior continua funcionando normalmente. 
@@ -266,6 +244,10 @@ Na aula expositiva da segunda-feira, o professor Eber fez uma comparação entre
 Em seguida, falamos um pouco sobre os tipos de Teste de Caixa Branca, englobando principalmente o Caminho básico e Cobertura de Comandos. O Eber explicou que a cobertura de comandos não é uma boa escolha porque só verifica se o comando foi executado uma única vez. O Teste de Caminho básico insere alguns conceitos como 'Caminho Independente', Grafo de Controle etc. 
 
 Na quarta-feira, como de costume, tivemos o laboratório onde fizemos o Sprint Review e as cerimônias padrão.
+
+-Daniel.
+
+***
 
 ### Semana 10 - 28/05, 30/05 (Greve dos Caminhoneiros)
 ## HackComb - HACKEANDO O COMBUSTÍVEL
@@ -281,6 +263,8 @@ Como foi usado desde o início um modelo onde os alunos tem acesso completo ao s
 * Hangout Entre Times - Assunto Livre: Neste hangout em específico foi feita uma apresentação com demonstração em tela, por mais rápido que tiver sido, de exemplos de testes automatizados em spring e também algo de JUnit.
 
 - Elvis.
+
+***
 
 ### Semana 11 - 04/06, 06/06
 
@@ -310,6 +294,10 @@ No que poderíamos chamar de segunda parte da aula, falamos sobre os casos de us
  
  Nessa aula, o professor pediu para que fizéssemos alguns casos de uso passa nosso software, e também questionou sobre ter sido um dos primeiros procedimentos a realizarmos assim que começamos o desenvolvimento do projeto. Os casos de uso feitos em sala e posteriormente já estão disponíveis na pasta *Deliverables* do nosso repositório. 
 
+-Daniel.
+
+***
+
 ### Semana 12 - 11/06, 13/06
 
 **GREVE DOS RODOVIÁRIOS: NÃO CONSEGUI CHEGAR NA FACULDADE PARA AULA DO EBER, SEGUNDA-FEIRA**
@@ -322,6 +310,10 @@ O fato de armazenarmos senhas em texto plano num banco de dados é um risco grav
 
 Em breve explicação, o *hash* é um algoritmo matemático de dispersão consegue trabalhar com uma enorme quantidade de dados e limitar a um tamanho específico. Existem vários tipos de *hash*, mas o grande porquê do mesmo ser utilizado é que ele é unidirecional. Uma vez que você converteu a senha do usuário em um *Hash*, você não consegue realizar o processo inverso. Claro que existem técnicas (como *brute force*) para buscar encontrar senhas comuns geradas por colisões, entretanto dificulta em milhares de vezes o trabalho dos atacantes ao tentar utilizar os dados roubados e fornece ao usuário uma camada a mais de proteção.
 
+-Daniel.
+
+***
+
 ### Semana 13 - 18/06, 20/06
 
 Nessa semana, o professor Eber iniciou a aula recordando sobre os casos de teste, mas principalmente em como uma boa especificação em relação ao software ajuda na escrita dos processos de teste propriamente ditos. Durante a semana me questionei um pouco sobre a diferença entre os "Casos de Uso" e "Casos de Teste", porque me gerou certa confusão. Acredito que principalmente por ter enxergado muita similaridade entre ambos. Numa reação de outrora, especifiquei sobre os casos de uso e como é o escopo de um relatório dos mesmos. Aqui, me limitando aos casos de teste, basicamente temos três partes, onde:
@@ -333,6 +325,10 @@ Nessa semana, o professor Eber iniciou a aula recordando sobre os casos de teste
    * Pós - memória: Similar ao que foi explicado acima, entretanto é feita a comparação com as pós-condições dos casos de uso 
 
 Por fim, na quarta tivemos a aula no laboratório onde os times se reuniram e fizeram o Planing e Review, bem como fizeram o acompanhamento em relação ao andamento dos projetos com o professor Luis. 
+
+-Daniel.
+
+***
 
 ### Semana 14 - 25/06, 27/06
 
@@ -366,6 +362,10 @@ No laboratório, quarta-feira, tivemos um excelente bate-papo com o Luis a respe
 * Teste será dia 02/07 (como dito pelo Éber) ou talvez dia 09/07, ainda será decidido
 * A segunda chamada, caso o teste seja dia 09/07, ocorrerá no dia das apresentações (**11/07**). Os grupos que contiverem pessoas que não fizeram o teste apresentarão primeiro para que os membros que precisem realizar o teste possam fazê-lo durante a apresentação
 
+-Daniel.
+
+***
+
 ### Semana 15 - 02/07, 04/07
 
 **NÃO HOUVE AULA NA SEGUNDA DEVIDO AO JOGO DA SELEÇÃO BRASILEIRA NA COPA DA RÚSSIA.**
@@ -387,13 +387,18 @@ O professor Luis escreveu no quarto alguns detalhes e recomendações sobre a en
    * Conclusões
    * Anexos (gráficos, imagens, casos de teste e uso etc)
 
-### Semana 16 - 09/07, 11/07
-
-* [09/07] - Teste com 11 questões relacionados a metodologia ágil e processos de desenvolvimento de software :heavy_check_mark: 
-
-* [11/07] - Apresentação dos Projetos e conclusão do curso de Fundamentos de Engenharia de Software :white_check_mark: 
+-Daniel.
 
 ***
+
+### Semana 16 - 09/07, 11/07
+
+* [09/07] - Teste com 11 questões relacionados a metodologia ágil e processos de desenvolvimento de software :white_check_mark: 
+
+* [11/07] - Apresentação dos Projetos e conclusão do curso de Fundamentos de Engenharia de Software 
+
+***
+<br>
 
 ## Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas
 
@@ -445,5 +450,44 @@ Concluindo, para não me estender excessivamente, no início do período eu come
 
 Daniel.
 
+<br>
+
+## Escopo das Telas
+
+**Tela de Login**
+
+![](https://i.imgur.com/NGp43vJ.jpg)
+
+***
+**Home**
+
+![](https://i.imgur.com/P3EbCbk.jpg)
+***
+
+**Cadastros**
+
+![](https://i.imgur.com/aawUOhi.jpg)
+***
+
+**Relatórios**
+
+![](https://i.imgur.com/ygQ0aR2.jpg)
+***
+
+**Consultas**
+
+![](https://i.imgur.com/TQmFeGW.jpg)
+***
+
+**Perfil**
+
+![](https://i.imgur.com/5Z3BC4j.jpg)
+***
+
+**Desconectar**
+
+![](https://i.imgur.com/ksq74eq.jpg)
+***
+<br>
 
 
