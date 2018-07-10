@@ -63,18 +63,18 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :question: Criação de uma Wiki própria para o Time  
 - [ ] :vertical_traffic_light: Etapas de Desenvolvimento
 - [x] :thought_balloon: [Mapa Mental - Versão 1.0 - Projeto iEducar](#mapa-mental)
-- [ ] :thought_balloon: [Mapa Mental - Versão 2.0 - Projeto Merendinha](#mapa-mental-2.0)
+- [x] :thought_balloon: [Mapa Mental - Versão 2.0 - Projeto Merendinha](#mapa-mental-2.0)
 - [x] :zap: Preparação da Sprint #0
 - [x] :rocket: Kanban
-- [x] :zap: Sprint **#0**
-- [x] :zap: Sprint **#1**: apresentação das histórias
-- [x] :zap: Sprint **#2**: apresentação de modelos de interfaces e primeiros entregáveis
+- [x] :zap: Sprint **#0**: Preparação
+- [x] :zap: Sprint **#1**: Apresentação das histórias
+- [x] :zap: Sprint **#2**: Apresentação de modelos de interfaces e primeiros entregáveis
 - [x] :zap: Sprint **#3**: Entrega da Tela de Login com ajustes de Segurança e modelagem de perfil de usuários
 - [x] :zap: Sprint **#4**: Usuário capaz de logar no sistema e modelagem de perfis de usuários
 - [ ] :zap: ~~Sprint **#5**: Páginas de cadastro de usuários e escolas~~
 - [ ] :zap: ~~Sprint **#6**: Páginas de cadastro de usuários e escolas~~
 - [x] :zap: Sprint **#7.1**: Correndo contra o relógio
-- [ ] :zap: Sprint **#7.2**:
+- [x] :zap: Sprint **#7.2**: The end is here.
 - [x] :memo: [Opinião: Como foi aplicar _Scrum_ no ambiente universitário](#opinião-como-foi-utilizar-a-metologia-scrum-no-ambiente-universitário)
 - [x] :boat: [Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas](#sail-boat-ventos-em-falta-água-a-baixos-níveis-como-lidar-com-a-frustração-e-barreiras-enfrentadas)
 - [x] :memo: [Decisões tomadas na discussão da aula do dia 27/06](#resenha-aula-27/06) 
@@ -82,9 +82,10 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :fire: [Burndown Chart](#burndown-chart) 
 - [ ] :traffic_light: Testes no projeto
 - [ ] :book: Book do Projeto: Relatório completo com anexos que compõem a Wiki
-- [ ] :medal_sports: Apresentação do Projeto para o dia 11/07: Slides e Roteiro
+- [x] :medal_sports: Apresentação do Projeto para o dia 11/07: Slides e Roteiro
 - [ ] :books: Sobre o Manifesto Ágil
 - [x] :computer: [Escopo das Telas](#escopo-das-telas)
+
 ***
 
 ### Mapa Mental - Primeiro modelo
@@ -420,21 +421,37 @@ Primeiramente havia feito o gráfico abaixo, acreditando ser uma saída fácil p
 
 Agora falando com os adultos, vamos aos gráficos que detalham melhor como foi a pontuação individual de cada membro, bem como a pontuação como time, fazendo um comparativo com o que era esperado e o que foi concluído.
 
-Serão mostrados três gráficos, com a mesma amostragem, apenas divididos para gerar certa clareza.
+Serão mostrados gráficos com a mesma amostragem, apenas divididos para gerar certa clareza. Como dividimos nossa Sprint em duas para que pudéssemos mostrar o andamento do nosso progresso (visto que não haverá oportunidade no dia da apresentação), serão mantidos os gráficos das duas semanas que a compuseram.
 
-**1º Burndown Chart Completo:**  
+### Sprint 7.1
+
+**1º - Burndown Chart Completo:**  
 
 ![Burndown Completo](https://i.imgur.com/piAaJbL.png)
 
-**2º Burndown Chart com a pontuação do time por Sprint:** 
+**2º - Burndown Chart com a pontuação do time por Sprint:** 
 
 ![Burndown Time](https://i.imgur.com/aH7HZL2.png)
 
-**3º Burndown Chart com a pontuação dos membros por Sprint:**
+**3º - Burndown Chart com a pontuação dos membros por Sprint:**
 
 ![Burndown Membros](https://i.imgur.com/A8kDD3v.png)
 
-Os três gráficos, bem como as pontuações formadoras dos mesmos, podem ser visualizados clicando [neste link](https://docs.google.com/spreadsheets/d/1WxG9e_4ro2Q8Wlx_WQrkxWyRGPdXZSjrrAu3Sp0nKPc/edit?usp=sharing)
+# Sprint 7.2
+
+**1º - Burndown Chart Completo:**  
+
+![Burndown Completo](https://i.imgur.com/Jkz8TcD.png)
+
+**2º - Burndown Chart com a pontuação do time por Sprint:** 
+
+![Burndown Time](https://i.imgur.com/VHwMtWY.png)
+
+**3º - Burndown Chart com a pontuação dos membros por Sprint:**
+
+![Burndown Membros](https://i.imgur.com/RAtvh0t.png)
+
+Os gráficos, bem como as pontuações formadoras dos mesmos, podem ser visualizados clicando [neste link](https://docs.google.com/spreadsheets/d/1WxG9e_4ro2Q8Wlx_WQrkxWyRGPdXZSjrrAu3Sp0nKPc/edit?usp=sharing)
 
 <br>
 
