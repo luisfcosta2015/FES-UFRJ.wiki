@@ -206,7 +206,7 @@
     <td>Modelo atual do Banco de Dados</td>
     <td> PDF gerado a partir do MySQL Workbench para visualização do modelo do banco de dados implementado no projeto. Importante de certa forma para se ter uma noção geral da base de dados que se sustenta o sistema de merendas.  </td>
     <td>-</td>
-    <td><a href="https://drive.google.com/open?id=1pu6DzLyBbJZVaYQJiyLpGFleLRaM1O_J">Link</a></td>
+    <td><a href="https://imgur.com/OdeXbE0.png">Link</a></td>
    </tr>
 </table>
 
@@ -406,16 +406,28 @@ senha = 'root'
 ***
 ![](https://imgur.com/7bavJge.jpg)
 ***
+![](https://imgur.com/OdeXbE0.png)
+***
+
 <h3>Telas de interface<h3>
 
-![](https://i.imgur.com/5BYULlc.jpg)
+![](https://imgur.com/5BYULlc.jpg)
 ***
 ![](https://imgur.com/Us4JuVh.jpg)
 ***
-![](https://imgur.com/kHaacXW.jpg)
-***
-![](https://imgur.com/eBwURgy.jpg)
+![](https://imgur.com/OCJZxXB.jpg)
 ***
 ![](https://imgur.com/Oiw88vh.jpg)
 ***
-![](https://imgur.com/OCJZxXB.jpg)
+![](https://imgur.com/kHaacXW.jpg)
+***
+![](https://imgur.com/q0cUrnZ.jpg)
+***
+![](https://imgur.com/eBwURgy.jpg)
+***
+![](https://imgur.com/XdIa1ZD.jpg)
+***
+![](https://imgur.com/YcLK6dj.jpg)
+***
+![](https://imgur.com/MNK6Y9k.jpg)
+***
