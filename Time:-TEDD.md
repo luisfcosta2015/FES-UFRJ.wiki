@@ -79,7 +79,7 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :boat: [Sail Boat: ventos em falta, água a baixos níveis; como lidar com a frustração e barreiras enfrentadas](#sail-boat-ventos-em-falta-água-a-baixos-níveis-como-lidar-com-a-frustração-e-barreiras-enfrentadas)
 - [x] :memo: [Decisões tomadas na discussão da aula do dia 27/06](#resenha-aula-27/06) 
 - [x] :o: Casos de Teste e **Casos de uso**: Publicado na pasta _Deliverables_ da branch **TEDD**. Resta escrever os casos de teste
-- [x] :fire: Burndown Chart 
+- [x] :fire: [Burndown Chart](#burndown-chart) 
 - [ ] :traffic_light: Testes no projeto
 - [ ] :book: Book do Projeto: Relatório completo com anexos que compõem a Wiki
 - [ ] :medal_sports: Apresentação do Projeto para o dia 11/07: Slides e Roteiro
@@ -399,10 +399,33 @@ O professor Luis escreveu no quarto alguns detalhes e recomendações sobre a en
 
 ![](https://i.imgur.com/bpoYCGe.jpg) 
 
+<br>
 
 ## Burndown Chart
 
+Primeiramente havia feito o gráfico abaixo, acreditando ser uma saída fácil para visualizar de forma básica e clara como havia sido a evolução do time em relação as tarefas que estavam no Backlog. Entretanto, após uma conversa com o Victor, do time *XtremeGoHorse*, vi que não era a solução ideal e muito menos a correta. Portanto o gráfico abaixo permanecerá na Wiki, mas faremos de conta que sua função é explicar para uma criança o quantas coisas os coleguinhas fizeram durante a semana! 
+
 ![](https://i.imgur.com/IptZ8Jc.jpg)
+
+Agora falando com os adultos, vamos aos gráficos que detalham melhor como foi a pontuação individual de cada membro, bem como a pontuação como time, fazendo um comparativo com o que era esperado e o que foi concluído.
+
+Serão mostrados três gráficos, com a mesma amostragem, apenas divididos para gerar certa clareza.
+
+**1º Burndown Chart Completo:**  
+
+![Burndown Completo](https://i.imgur.com/piAaJbL.png)
+
+**2º Burndown Chart com a pontuação do time por Sprint:** 
+
+![Burndown Time](https://i.imgur.com/aH7HZL2.png)
+
+**3º Burndown Chart com a pontuação dos membros por Sprint:**
+
+![Burndown Membros](https://i.imgur.com/A8kDD3v.png)
+
+Os três gráficos, bem como as pontuações formadoras dos mesmos, podem ser visualizados clicando [neste link](https://docs.google.com/spreadsheets/d/1WxG9e_4ro2Q8Wlx_WQrkxWyRGPdXZSjrrAu3Sp0nKPc/edit?usp=sharing)
+
+<br>
 
 # Opinião: Como foi utilizar a metologia Scrum no ambiente universitário
 
