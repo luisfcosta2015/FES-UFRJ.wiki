@@ -43,25 +43,24 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 
 ### Lista de Tarefas
 - [x] :busts_in_silhouette: Formação dos Times  
-- [x] :memo: [Resenha - Semana 1](#semana-1---2603-2803): Os métodos ágeis e o Scrum 
-- [x] :memo: [Resenha - Semana 2](#semana-2---0204-0404): A ferramenta Trello e a entrega do Canvas   
-- [x] :memo: [Resenha - Semana 3](#semana-3---0904-1104)
-- [x] :memo: [Resenha - Semana 4](#semana-4---1604-1804) 
-- [x] :memo: [Resenha - Semana 5](#semana-5---2304-2504)
-- [x] :memo: [Resenha - Semana 6](#semana-6---0205)
-- [x] :memo: [Resenha - Semana 7](#semana-7---0705-0905)
-- [x] :memo: [Resenha - Semana 8](#semana-8---1405-1605)
-- [x] :memo: [Resenha - Semana 9](#semana-9---2105-2305)
-- [x] :memo: [Resenha - Semana 10](#semana-10---2805-3005)
-- [x] :memo: [Resenha - Semana 11](#semana-11---0406-0606)
-- [x] :memo: [Resenha - Semana 12](#semana-12---1106-1306)
-- [x] :memo: [Resenha - Semana 13](#semana-13---1806--2006)
-- [x] :memo: [Resenha - Semana 14](#semana-14---2506-2706)
-- [x] :memo: [Resenha - Semana 15](#semana-15---0207-0407)
-- [x] :memo: [Resenha - Semana 16](#semana-16---1107)
+- [x] :memo: [Reação - Semana 1](#semana-1---2603-2803): Os métodos ágeis e o Scrum 
+- [x] :memo: [Reação - Semana 2](#semana-2---0204-0404): A ferramenta Trello e a entrega do Canvas   
+- [x] :memo: [Reação - Semana 3](#semana-3---0904-1104)
+- [x] :memo: [Reação - Semana 4](#semana-4---1604-1804) 
+- [x] :memo: [Reação - Semana 5](#semana-5---2304-2504)
+- [x] :memo: [Reação - Semana 6](#semana-6---0205)
+- [x] :memo: [Reação - Semana 7](#semana-7---0705-0905)
+- [x] :memo: [Reação - Semana 8](#semana-8---1405-1605)
+- [x] :memo: [Reação - Semana 9](#semana-9---2105-2305)
+- [x] :memo: [Reação - Semana 10](#semana-10---2805-3005)
+- [x] :memo: [Reação - Semana 11](#semana-11---0406-0606)
+- [x] :memo: [Reação - Semana 12](#semana-12---1106-1306)
+- [x] :memo: [Reação - Semana 13](#semana-13---1806--2006)
+- [x] :memo: [Reação - Semana 14](#semana-14---2506-2706)
+- [x] :memo: [Reação - Semana 15](#semana-15---0207-0407)
+- [x] :memo: [Reação - Semana 16](#semana-16---1107)
 - [x] :rocket: [Project Model Canvas](#project-model-canvas---primeiro-modelo-desatualizado): Primeira demarcação de objetivos e ideias por parte da equipe 
 - [x] :question: Criação de uma Wiki própria para o Time  
-- [ ] :vertical_traffic_light: Etapas de Desenvolvimento
 - [x] :thought_balloon: [Mapa Mental - Versão 1.0 - Projeto iEducar](#mapa-mental)
 - [x] :thought_balloon: [Mapa Mental - Versão 2.0 - Projeto Merendinha](#mapa-mental-2.0)
 - [x] :zap: Preparação da Sprint #0
@@ -437,7 +436,7 @@ Serão mostrados gráficos com a mesma amostragem, apenas divididos para gerar c
 
 ![Burndown Membros](https://i.imgur.com/A8kDD3v.png)
 
-# Sprint 7.2
+### Sprint 7.2
 
 **1º - Burndown Chart Completo:**  
 
