@@ -87,11 +87,17 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :computer: [Escopo das Telas](#escopo-das-telas)
 ***
 
-### Mapa Mental
+### Mapa Mental - Primeiro modelo
 
 Conforme requisitado, desenvolvemos um mapa mental para facilitar a visualização e reunião das informações que temos no momento. (Lucas)
 
 ![](https://i.imgur.com/5QPbdMn.png)
+
+### Mapa Mental - Versão Final
+
+Alterações para o projeto de merenda e suas respectivas visualizações em forma de mapa mental (Dennison)
+
+![](https://i.imgur.com/pgNKtiO.png)
 
 ### Project Model Canvas - Primeiro modelo [v0.1]
 
