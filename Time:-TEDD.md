@@ -440,15 +440,15 @@ Serão mostrados gráficos com a mesma amostragem, apenas divididos para gerar c
 
 **1º - Burndown Chart Completo:**  
 
-![Burndown Completo](https://i.imgur.com/Jkz8TcD.png)
+![Burndown Completo](https://i.imgur.com/nBm914A.png)
 
 **2º - Burndown Chart com a pontuação do time por Sprint:** 
 
-![Burndown Time](https://i.imgur.com/VHwMtWY.png)
+![Burndown Time](https://i.imgur.com/vyjQ4X3.png)
 
 **3º - Burndown Chart com a pontuação dos membros por Sprint:**
 
-![Burndown Membros](https://i.imgur.com/RAtvh0t.png)
+![Burndown Membros](https://i.imgur.com/VYD4nIJ.png)
 
 Os gráficos, bem como as pontuações formadoras dos mesmos, podem ser visualizados clicando [neste link](https://docs.google.com/spreadsheets/d/1WxG9e_4ro2Q8Wlx_WQrkxWyRGPdXZSjrrAu3Sp0nKPc/edit?usp=sharing)
 
