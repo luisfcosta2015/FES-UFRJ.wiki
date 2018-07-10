@@ -71,14 +71,14 @@ Desenvolver uma extensão para formatar relatórios gerados pelo software livre 
 | Tipo de teste | Classe | Resultado | 
 |---------------| ------ | --------- |
 | Unitário - I.M.| Calendario | ![](https://i.imgur.com/v0bcWEp.jpg) |
-| Unitário - I.M. | Escola | [Aqui](https://i.imgur.com/pL0CrRx.jpg) |
+| Unitário - I.M. | Escola | ![](https://i.imgur.com/pL0CrRx.jpg) |
 | Unitário - I.M. | MaisEducacao | --- |
 | Unitário - I.M. | Permissoes | --- |
 | Unitário - I.M. | RefeicoesDados | --- |
 | Unitário - I.M. | Relatorio | --- |
 | Unitário - I.M. | TelaCadastro | --- |
 | Unitário - I.M. | TelaLogin | --- |
-| Unitário - I.M. | TiposDeUsuario | [Aqui](https://i.imgur.com/qtkKsvV.jpg) |
+| Unitário - I.M. | TiposDeUsuario | ![](https://i.imgur.com/qtkKsvV.jpg) |
 | Unitário - I.M. | Usuario | --- |
 
 I.M. - Interfaces do Módulo
