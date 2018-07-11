@@ -178,7 +178,8 @@
   </table>
 
 <h2> Sail Boat </h2>
-![](https://i.redditmedia.com/NliuaNECMDdXO_TiAefkztM4G8FKAukX1L-ctSijA7s.png)
+![](https://imgur.com/RxcmbgT.jpg)
+***
 <b>Ancora</b>
 
 <p>-Ociosidade dos alunos na sala de aula.</p>
