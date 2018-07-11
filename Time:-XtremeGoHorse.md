@@ -9,11 +9,18 @@
 <p align="justify"> Seus membros tem como meta aprender as tecnologias de desenvolvimento ágil e as usar para desenvolver as tarefas da matéria. Porém, como segunda opção caso a meta não seja atingida, eles podem sempre recorrer ao método XtremeGoHourse de produção, pois nada é mais veloz.</p>
 <p align="justify"> No momento, usamos nosso<a href="https://trello.com/b/Bs6L98UC/xtremegohorse"> Trello</a> como a principalforma de manter o grupo organizado, bem como mantemos o contato pelo Telegram do grupo.</p>
 
+
 <h2> Equipe XGH </h2>
 <ul> André Cordeiro Santos - <a href="https://github.com/andrecsq"> GitHub </a></ul>
 <ul> Gabriel Silva Pereira - <a href="https://github.com/W1N3"> GitHub </a></ul>
 <ul> Matheus Souza Feitosa - <a href="https://github.com/MatheusFeitosa"> GitHub </a></ul>
 <ul> Victor Ribeiro Pires - <a href="https://github.com/slowhusky"> GitHub </a></ul>
+
+**André**: Programador principal, primeiro Scrum Master e duas contas diamantes
+**Gabriel**: DBA e programador pistola
+**Matheus**: Programador, dançarino de Forró e o Rei dos testes
+**Victor**: Documentador e segundo Scrum Master
+
 
 <h2>About Riders</h2>
 <table style="width:100%">
@@ -270,25 +277,25 @@
 
 ![](http://imgur.com/lziBRXql.png)
 ***
-<b>What?</b>
+<b>What? </b>
 Sistema de Organização de Merendas que consiga ajudar a prefeitura de Duque de Caxias a organizar compras, distribuição e cardápio das escolas.
 
-<b>Who?</b>
+<b>Who? </b>
 Fornece a integração entre Escolas, Diretores, Fornecedores e Prefeitura.
 
-<b>When?</b>
+<b>When? </b>
 Do presente do seu desenvolvimento até não cumprir mais a meta de forma eficiente.
 
-<b>Where</b>
+<b>Where? </b>
 Caxias.
 
-<b>Why</b>
+<b>Why? </b>
 O sistema atual além de criar problemas como o caso das cenouras da Páscoa, não tem conseguido apresentar desempenho satisfatório.
 
-<b>How?</b>
+<b>How? </b>
 Através de uma plataforma computacional.
 
-<b>How Much?<b>
+<b>How Much? <b>
 O custo é de ter compudador, luz e internet para acessar o sistema.
 
 <h2>Lista de histórias</h2>
