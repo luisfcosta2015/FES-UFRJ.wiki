@@ -17,9 +17,13 @@
 <ul> Victor Ribeiro Pires - <a href="https://github.com/slowhusky"> GitHub </a></ul>
 
 **André**: Programador principal, primeiro Scrum Master e duas contas diamantes
+
 **Gabriel**: DBA e programador pistola
+
 **Matheus**: Programador, dançarino de Forró e o Rei dos testes
+
 **Victor**: Documentador e segundo Scrum Master
+
 
 
 <h2>About Riders</h2>
