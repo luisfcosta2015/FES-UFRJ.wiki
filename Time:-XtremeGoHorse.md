@@ -30,7 +30,7 @@
     <td>X</td>
     <td>9</td>
     <td>9</td>
-    <td>8</td>
+    <td>7</td>
     <td> </td>
   </tr>
   <tr>
@@ -46,7 +46,7 @@
     <td>X</td>
     <td>9</td>
     <td>9</td>
-    <td>8</td>
+    <td>5</td>
     <td> </td>
   </tr>
   <tr>
@@ -93,8 +93,32 @@
     <td><a href="https://www.goconqr.com/pt-BR/p/13090447-Relatorio-Costumizavel-mind_maps"> Link</a></td>
   </tr>
   <tr>
+	<td>Reação 3</td>
+	<td>Tivemos um encontro com a Sandra que nos informou detalhes do projeto do Ieducar. Nessa semana fomos na engenharia conhecer o local onde teremos as aulas práticas.</td>
+	<td>11/04</td>
+	<td>-</td>
+  </tr>
+   <tr>
+	<td>Reação 4</td>
+	<td>Conhecemos a Poliana, que vem a ser nosso oráculo sobre o funcionamento dos sistemas que vamos desenvolver. Nessa semana, vimos que o sistema de merendas seria mais proveitoso para a gente.</td>
+	<td>18/04</td>
+	<td>-</td>
+  </tr>
+   <tr>
+	<td>Reação 5</td>
+	<td>Decidimo graças a especialidade do André que iríamos usar o JFrame para fazer as telas e o MySQL workbench para nos guiar pela sobrevivência do banco de dados. Victor retorna das dores da chikunguinya.</td>
+	<td>25/04</td>
+	<td>-</td>
+  </tr>
+    <tr>
+	<td>Reação 6</td>
+	<td>Tomamos uma bela patada do Luiz pelo desempenho da semana. Com isso, nos sentamos e fizermos um planejamento para conseguirmos sobreviver a essa matéria. Não nos conhecíamos mas temos certeza que nossa união vai conseguir superar as dificuldades.</td>
+	<td>02/05</td>
+	<td>-</td>
+  </tr>
+  <tr>
     <td> Reação 7</td>
-    <td>Foi discutido entre o grupo que nossos encontros de time ocorrem todos os domingos, 20h. Nossa sprint tem como data de encerramento os domingos e isso nos fez melhorar nosso rendimento. Conseguimos produzir uma série de itens. Nossas reuniões diárias tem ocorrido via telegram. Com essas mudanças, reparamos uma crescente evolução no desenvolvimento do projeto.</td>
+    <td>Foi discutido entre o grupo que nossos encontros de time ocorrem todos os domingos, 20h. Nossa sprint tem como data de encerramento os domingos e isso nos fez melhorar nosso rendimento. Conseguimos produzir uma série de itens. Nossas reuniões diárias tem ocorrido via telegram. Com essas mudanças, reparamos uma crescente evolução no desenvolvimento do projeto. Victor vira o novo scrum master.</td>
     <td> 06/05 </td>
     <td>  -  </td>
   <tr>
@@ -106,7 +130,7 @@
   <tr>
     <td> Reação 9</td>
     <td>Em sala foi continuada a visão sobre a importancia dos testes durante a criação de softwares. Falamos sobre os testes experimentais e emṕíricos, casos de teste (caixas pretas e brancas), particionamento e análise do valor limite. Continuamos o desenvolvimento do software merenda,  mantendo os encontros de domingo e a análise semanal. Para um grupo que os membros não se conheciam no início da matéria, o grupo tem conseguido manter bem a comunicação e o senso de divisão das tarefas.</td>
-    <td> 20/05 </td>
+    <td> 23/05 </td>
     <td>  -  </td>
   <tr>
   <tr>
@@ -114,20 +138,44 @@
     <td>Tivemos a continuação da matéria de testes. Na semana seguinte, não tivemos aula devido a greve dos caminhoneiros. Por conta disso, a matéria teve um dia de GoHorse com via hangouts e presencial. Tivemos uma sequência de interação muito positiva com os outros grupos nesse dia, bem como uma intensa troca de experiências.</td>
     <td> 1/06 </td>
     <td>  -  </td>
+  </tr>
+    <tr>
+	<td>Reação 11</td>
+	<td>Greve dos caminhoneiros então tivemos que fazer as coisas um sistema pomodoro numa aula onde Victor apareceu online com o André e Matheus presencialmente. O Celta foi nosso paceiro nesse dia :p </td>
+	<td></td>
+	<td></td>
+  </tr>
   <tr>
-  <tr>
-    <td> Reação 11</td>
+    <td> Reação 12</td>
     <td>Não ouve aula na segunda feira por conta da greve de ônibus. Na quarta feira ouve a divisão da aula por tempo para se dedicar ao projeto. O problema das aulas de quarta para essa finalidade é que os computadores da sala não apresentam todos os softwares necessários para a tarefa.</td>
     <td> 14/06 </td>
     <td>  -  </td>
   <tr>
     <tr>
-    <td> Reação 12</td>
+    <td> Reação 13</td>
     <td>O grupo se reuniu na quinta para fazer um encontro que mostrava detalhes do projeto e se organizava para a sprint final. Os tópicos que faltam para o término da matéria são: Cadastro de turmas, relatórios, montar apresentação, testes, estoque, book, meta e casos. para ajudar na parte de relatórios, vamos usar como referência a parte do Celta, uma vez que as tecnologias usadas no projeto são parecidas na sua totalidade.</td>
-    <td> 1/04 </td>
+    <td> 20/06 </td>
     <td>  -  </td>
-  <tr>     
-  </tr></table>
+  </tr>     
+  <tr>
+	<td>Reação 14</td>
+	<td>O time deu uma relaxada essa semana devido ao número excessivo de provas devido as muitas interrupções do período.</td>
+	<td>27/06</td>
+	<td></td>
+  </tr>
+  <tr>
+	<td>Reação 15</td>
+	<td><O time fez seu encontro pra programar os últimos detalhes do projeto que são possíveis até a entrega. Chamamos esse encontro de Crackaton. No fim dele, Matheus foi para o forró.</td>
+	<td>04/07</td>
+	<td>-</td>
+  </tr>
+   <tr>
+	<td>Reação 16</td>
+	<td>Quase morremos mais com certeza foi a sprint que era tudo pra completarmos um bom trabalho. Fizemos o possível. Obrigrado professores por nos acompanhar até esse momento!</td>
+	<td>10/07</td>
+	<td><3</td>
+  </tr>
+  </table>
 
 <h2> Sail Boat </h2>
 
