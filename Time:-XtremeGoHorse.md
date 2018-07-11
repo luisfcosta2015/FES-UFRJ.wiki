@@ -299,7 +299,7 @@ O sistema atual além de criar problemas como o caso das cenouras da Páscoa, n�
 <b>How? </b>
 Através de uma plataforma computacional.
 
-<b>How Much? <b>
+<b>How Much? </b>
 O custo é de ter compudador, luz e internet para acessar o sistema.
 
 <h2>Lista de histórias</h2>
@@ -385,6 +385,10 @@ O custo é de ter compudador, luz e internet para acessar o sistema.
     <td>A documentação precisa ser executada.</td>
   </tr> 
 </table>
+
+<h2>Burndown</h2>
+
+![](https://i.imgur.com/j22mMjd.png)
  
  <h2>Tutorial de Instalação</h2>
 <table style="width:100%">
