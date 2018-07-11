@@ -178,7 +178,7 @@
   </table>
 
 <h2> Sail Boat </h2>
-![](https://imgur.com/RxcmbgT.jpg)
+![](https://i.imgur.com/RxcmbgT.png)
 ***
 <b>Ancora</b>
 
