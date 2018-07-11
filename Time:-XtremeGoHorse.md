@@ -260,7 +260,10 @@
     <td><a href="https://imgur.com/OdeXbE0.png">Link</a></td>
    </tr>
 </table>
-
+<h3> Mapa mental</h3>
+***
+![](https://i.imgur.com/SQMI5r6.png)
+***
 <h2>Lista de histórias</h2>
 <table style="width:100%">
   <tr>
