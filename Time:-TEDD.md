@@ -80,7 +80,7 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :o: Casos de Teste e **Casos de uso**: Publicado na pasta _Deliverables_ da branch **TEDD**. Resta escrever os casos de teste
 - [x] :fire: [Burndown Chart](#burndown-chart) 
 - [ ] :traffic_light: Testes no projeto
-- [ ] :book: Book do Projeto: Relatório completo com anexos que compõem a Wiki
+- [x] :book: Book do Projeto: Relatório completo com anexos que compõem a Wiki
 - [x] :medal_sports: Apresentação do Projeto para o dia 11/07: Slides e Roteiro
 - [ ] :books: Sobre o Manifesto Ágil
 - [x] :computer: [Escopo das Telas](#escopo-das-telas)
@@ -518,3 +518,7 @@ Daniel.
 Como nossa aplicação é Web, não temos necessariamente uma instalação. O processo que ocorre é subir os arquivos no servidor juntamente com o banco de dados, tornando acessível localmente. Aqui estará sendo explicado o processo para rodar a aplicação LOCALMENTE:
 
 -Tabela com as instruções
+
+## Book do Projeto
+
+Conforme requisitado pelo professor, organizamos as informações contidas na Wiki e fizemos algumas adições para criar o Book do nosso projeto. Lá estão contidas todas as reações, bem como gráficos, opiniões e afins. Para fazer o download, basta clicar [neste link](https://drive.google.com/file/d/1RXaxV2P52PHAe5Okz4ze7V--AzFlx6OB/view).
