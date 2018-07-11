@@ -165,7 +165,7 @@
   </tr>
   <tr>
 	<td>Reação 15</td>
-	<td><O time fez seu encontro pra programar os últimos detalhes do projeto que são possíveis até a entrega. Chamamos esse encontro de Crackaton. No fim dele, Matheus foi para o forró.</td>
+	<td>O time fez seu encontro pra programar os últimos detalhes do projeto que são possíveis até a entrega. Chamamos esse encontro de Crackaton. No fim dele, Matheus foi para o forró.</td>
 	<td>04/07</td>
 	<td>-</td>
   </tr>
