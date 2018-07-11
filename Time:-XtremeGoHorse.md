@@ -265,6 +265,12 @@
 
 ![](https://i.imgur.com/SQMI5r6.png)
 ***
+
+<h3>5W2H</h3>
+
+![](http://imgur.com/lziBRXql.png)
+***
+
 <h2>Lista de histórias</h2>
 <table style="width:100%">
   <tr>
