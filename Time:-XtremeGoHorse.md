@@ -451,7 +451,10 @@ senha = 'root'
 
 
  <h2>Fotos</h2>
-
+<h3> Imagens durante o projeto <h3>
+***
+![](https://i.imgur.com/0U6h7o9.jpg)
+***
 <h3>Evolução do banco de dados<h3>
 
 ![](https://imgur.com/m6c5BCU.jpg)
