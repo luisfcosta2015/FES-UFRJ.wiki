@@ -257,7 +257,7 @@
     <td>Modelo atual do Banco de Dados</td>
     <td> PDF gerado a partir do MySQL Workbench para visualização do modelo do banco de dados implementado no projeto. Importante de certa forma para se ter uma noção geral da base de dados que se sustenta o sistema de merendas.  </td>
     <td>-</td>
-    <td><a href="https://imgur.com/OdeXbE0.png">Link</a></td>
+    <td><a href="https://i.imgur.com/zDf0iGS.png">Link</a></td>
    </tr>
 </table>
 
@@ -466,6 +466,8 @@ senha = 'root'
 ![](https://imgur.com/7bavJge.jpg)
 ***
 ![](https://imgur.com/OdeXbE0.png)
+***
+![](https://i.imgur.com/zDf0iGS.png)
 ***
 
 <h3>Telas de interface<h3>
