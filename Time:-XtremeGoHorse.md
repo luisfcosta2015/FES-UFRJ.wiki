@@ -178,8 +178,10 @@
   </table>
 
 <h2> Sail Boat </h2>
+
 ![](https://i.imgur.com/RxcmbgT.png)
 ***
+
 <b>Ancora</b>
 
 <p>-Ociosidade dos alunos na sala de aula.</p>
