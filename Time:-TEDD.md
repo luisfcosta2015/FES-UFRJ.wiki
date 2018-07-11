@@ -80,7 +80,7 @@ Basicamente, nosso projeto surge em meio a uma necessidade de substituir a atual
 - [x] :o: Casos de Teste e **Casos de uso**: Publicado na pasta _Deliverables_ da branch **TEDD**. Resta escrever os casos de teste
 - [x] :fire: [Burndown Chart](#burndown-chart) 
 - [ ] :traffic_light: Testes no projeto
-- [x] :book: Book do Projeto: Relatório completo com anexos que compõem a Wiki
+- [x] :book: [Book do Projeto](#book-do-projeto): Relatório completo com anexos que compõem a Wiki
 - [x] :medal_sports: Apresentação do Projeto para o dia 11/07: Slides e Roteiro
 - [ ] :books: Sobre o Manifesto Ágil
 - [x] :computer: [Escopo das Telas](#escopo-das-telas)
