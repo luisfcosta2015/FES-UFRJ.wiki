@@ -270,6 +270,26 @@
 
 ![](http://imgur.com/lziBRXql.png)
 ***
+<p>What?</p>
+Sistema de Organização de Merendas que consiga ajudar a prefeitura de Duque de Caxias a organizar compras, distribuição e cardápio das escolas.
+
+<p>Who?</p>
+Fornece a integração entre Escolas, Diretores, Fornecedores e Prefeitura.
+
+<p>When?</p>
+Do presente do seu desenvolvimento até não cumprir mais a meta de forma eficiente.
+
+<p>Where</p>
+Caxias.
+
+<p>Why</p>
+O sistema atual além de criar problemas como o caso das cenouras da Páscoa, não tem conseguido apresentar desempenho satisfatório.
+
+<p>How?</p>
+Através de uma plataforma computacional.
+
+<p>How Much?<p>
+O custo é de ter compudador, luz e internet para acessar o sistema.
 
 <h2>Lista de histórias</h2>
 <table style="width:100%">
