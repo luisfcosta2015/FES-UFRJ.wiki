@@ -524,6 +524,7 @@ Como nossa aplicação é Web, não temos necessariamente uma instalação. O pr
 | 1  | Baixar a aplicação no repositório do projeto ([link](https://github.com/luisfcosta2015/FES-UFRJ/tree/TEDD/projetoMerendinha))  |
 | 2  | Rodar a aplicação no Terminal do Linux utilizando o comando ` ./mvwn spring-boot:run` (É necessário possuir o Maven) |
 | 3  | Subir o Docker-Compose para deixar o banco de dados acessível  |
+| 4  | Aguardando o elvis disponibilizar o compose!! |
 . . . 
 
 ## Book do Projeto
