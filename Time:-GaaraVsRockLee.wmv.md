@@ -35,10 +35,10 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
      <td>Trello contendo o workflow de Scrum, backlog e tarefas em andamento do grupo.</td>
   </tr>
   <tr>
-    <td><a href="#">Apresentação final do grupo</a></td>
+    <td><a href="#">Apresentação final do grupo</a>Slides do dia 11/7/2018, apresentados no final da discilpina.</td>
   </tr>
   <tr>
-    <td><a href="#">Book GaaraVSRockLee.wmv</a></td>
+    <td><a href="#">Book GaaraVSRockLee.wmv</a>Documento final da disciplina.</td>
   </tr>
     <td>
 <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#mapa-mental">Mapa Mental</a> </td>
