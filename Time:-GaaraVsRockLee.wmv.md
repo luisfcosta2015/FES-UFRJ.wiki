@@ -34,6 +34,12 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
      <td><a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVsRockLee.wmv#trello-principal-em-uso">Trello principal</a></td>
      <td>Trello contendo o workflow de Scrum, backlog e tarefas em andamento do grupo.</td>
   </tr>
+  <tr>
+    <td><a href="#">Apresentação final do grupo</a></td>
+  </tr>
+  <tr>
+    <td><a href="#">Book GaaraVSRockLee.wmv</a></td>
+  </tr>
     <td>
 <a href="https://github.com/luisfcosta2015/FES-UFRJ/wiki/Time:-GaaraVSRockLee.wmv#mapa-mental">Mapa Mental</a> </td>
     <td>Esquema confeccionado para auxiliar e guiar nossos objetivos iniciais e fases de planejamento do projeto</td> 
@@ -93,6 +99,11 @@ Aqui relataremos os conhecimentos obtidos durante as principais etapas do proces
 <br>
 <br>
 
+## [Apresentação Final do Grupo](https://slides.com/henriquev/openreport/fullscreen)
+Esta é a apresentação final que resume todo o conteúdo produzido pelo grupo GaaraVsRockLee.wmv.
+
+## [Book GaaraVsRockLee.wmv](https://docs.google.com/document/d/1oeXjfBFh7CIBM-iYwpNyNDPTrmIUXzaF_IF_m49ZjU4/edit?usp=sharing)
+Esse documento possui um detalhamento maior do que a apresentação, contendo toda a trajetória do grupo.
 ## [Trello principal em uso](https://trello.com/b/CSv2qY3L/fes-20181-gvrlwmv)
 Por motivos de agilização de workflow, este trello contém materiais disponíveis aqui como **mockups, canvas, tirinhas**, assim como ferramentas e links úteis convenientemente organizados na primeira coluna. 
 
