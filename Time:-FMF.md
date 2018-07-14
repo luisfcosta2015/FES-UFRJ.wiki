@@ -37,12 +37,12 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
     - Visualiza a lista de **informações** que será requerida ao usuário final para este modelo de relatório 
 - **Especialista em BD**
     - Responsável por criar a lista de **atributos**
-    - Para cada **atributo**, listará as **informações** necessárias para realizar tal consulta
-    - Para cada **atributo** criará um arquivo que contenha a consulta em SQL que pega as **informações** necessárias para retornar o valor específico do **atributo** 
+    - Para cada **modelo**, listará aso**atributos** necessárias para realizar tal consulta
+    - Para cada **modelo** criará um arquivo que contenha a consulta em SQL que pega os **atributos** necessários para retornar o valor específico da consulta 
 
 ### Glossário
 - **Modelo de relatório**: Como a ferramenta pode gerar vários tipos de relatórios diferentes, cada um deles será um modelo de relatório, ex: "Boletim", "Lista de Presença"...
-- **Atributo**: é um recurso que irá conectar o banco de dados com a ferramenta. Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar um atributo a partir de uma lista de **Informações necessárias**. Exemplo: retornar nome de aluno a partir do número de matrícula, logo, o atributo é nome e a lista de inforações necessárias é apenas o número de matrícula.
+- **Atributo**: é um campo de uma tabela do BD. Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar uma lista de atributos a partir de uma lista de **parâmetros de consulta**. Exemplo: retornar nome, idade e turma de um aluno a partir do número de matrícula.
 
 ## Sprints
 
