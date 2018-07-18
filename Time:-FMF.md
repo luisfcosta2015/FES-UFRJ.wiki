@@ -117,9 +117,8 @@ Como conclusão, resolvemos realizar a retrospectiva do barco à vela.
     - **Competitividade e colaboração**: consultar as *wikis* ou até mesmo pessoalmente outros grupos (fator colaboração) nos deu um norte quando estávamos perdido. Além disso, quando nos sentimos "deixados para trás" no quesito desenvolvimento, o fator competitividade foi crucial para que pudéssemos dar andamento ao projeto.
     - **Brainstorm de protótipos**: sem dúvida foi o maior momento de produção da equipe, quando percebemos que nos comunicar através de simulações de fluxo de execução com a explicitação do usuário facilitou o entendimento do problema pela equipe.
 
-Nosso objetivo é único e claro: fornecer um software funcional que atendesse às necessidades das escolas públicas. Para isso, organizamos, em ordem temporal, os 3 objetivos que tivemos ao longo do processo, além da descrição do porquê resolvemos abandoná-lo ou adotá-lo.
-
 - **Objetivos**
+Nosso objetivo é único e claro: fornecer um software funcional que atendesse às necessidades das escolas públicas. Para isso, organizamos, em ordem temporal, os 3 objetivos que tivemos ao longo do processo, além da descrição do porquê resolvemos abandoná-lo ou adotá-lo.
     - **iReport secundário**: abandonamos rapidamente este objetivo, já que o iReport é um software bem sofisticado e desenvolvido por uma equipe profissional fortemente dedicada.
     - **Gerar relatórios**: abandonamos este por conta do tempo e não falta de conhecimento, pois com a estratégia do HTML, para gerar uma lista de presença, por exemplo, precisaríamos gerar HTML dinamicamente, o que era inviável para a situação.
     - **Gerar um boletim**: por fim, nos conformamos em gerar um boletim, cuja estrutura HTML é estática, isto é, uma quantidade fixa de páginas, bastando apenas substituir os parâmetros digitados pelo usuário, mas a estrutura do relatório em si é pré-definida.
