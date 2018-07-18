@@ -62,6 +62,7 @@ Nosso banco de dados é bem simples e modela os elementos básicos de um colégi
 
 ### Consultas
 Realizamos, também, algumas [consultas](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/Consultas.md) teste para termos noção da profundidade das informações do banco. 
+
 **OBS.**: novas [consultas](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/Consultas(2%C2%AAVersao).md) foram realizadas com o novo banco.
 
 ### Conectar Java ao BD
