@@ -47,6 +47,16 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 - **Modelo de relatório**: Como a ferramenta pode gerar vários tipos de relatórios diferentes, cada um deles será um modelo de relatório, ex: "Boletim", "Lista de Presença"...
 - **Atributo**: é um campo de uma tabela do BD. Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar uma lista de atributos a partir de uma lista de **parâmetros de consulta**. Exemplo: retornar nome, idade e turma de um aluno a partir do número de matrícula.
 
+## Banco de Dados
+### Mini-Minimundo
+Nosso banco de dados é bem simples e modela os elementos básicos de um colégio, como alunos, turmas, provas, presenças e professores, bem como suas relações. 
+
+|  Modelo | Link  |
+|:---:|:---:|
+| Conceitual | [ER](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/ER.jpg) |
+| Relacional | [Lógico](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/TABREL.jpeg) |
+
+
 ## Sprints
 
 ### Sprint 1
