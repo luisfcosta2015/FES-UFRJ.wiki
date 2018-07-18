@@ -49,7 +49,7 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 
 ## Banco de Dados
 ### Mini-Minimundo
-    Nosso banco de dados é bem simples e modela os elementos básicos de um colégio, como alunos, turmas, provas, presenças e professores, bem como suas relações. 
+  Nosso banco de dados é bem simples e modela os elementos básicos de um colégio, como alunos, turmas, provas, presenças e professores, bem como suas relações. 
 
 |  Modelo | Link  |
 |:---:|:---:|
