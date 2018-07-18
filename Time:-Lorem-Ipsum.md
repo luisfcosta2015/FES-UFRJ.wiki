@@ -33,16 +33,23 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 ## Entregáveis
 
-| Entregável            	  | Descrição                                                                                                   | Data de Entrega |
-|:----------------------------|:------------------------------------------------------------------------------------------------------------|:---------------:|
-| [Reação 1](#reação-1)       | Texto de até 250 palavras sobre as aulas com os temas: métodos ágeis e SCRUM                                | 26/03/2018      |
-| [Canvas](#canvas)           | Project Model Canvas do projeto de componente                                                               | 26/03/2018      |
-| [Reação 2](#reação-2)       | Texto de até 250 palavras sobre as aulas com os temas: processos de software e canvas                       | 02/04/2018      |
-| [Mapa mental](#mapa-mental) | Mapa mental do projeto para identificar melhor suas componentes                                             | 02/04/2018      |
-| [Reação 3](#reação-3)       | Texto de até 250 palavras sobre as aulas com os temas: Testes de usabilidade e iEducar em Caxias            | 09/04/2018      |
-| [Reação 4](#reação-4)       | Texto de até 250 palavras sobre as aulas com os temas: Novo levantamento iEducar e nova proposta de projeto | 16/04/2018      |
-| [Sail Boat](#sail-boat)     | Sail Boat do time                                                                                           | 23/04/2018      |
-| [Reação 5](#reação-5)       | Texto de até 250 palavras sobre as aulas com os temas: Começo do projeto e primeira Sprint                  | 23/04/2018      |
+| Entregável            	   	     | Descrição                                                                                                   | Data de Entrega |
+|:-----------------------------------|:------------------------------------------------------------------------------------------------------------|:---------------:|
+| [Reação 1](#reação-1)       	 	 | Texto de até 250 palavras sobre as aulas com os temas: métodos ágeis e SCRUM                                | 26/03/2018      |
+| [Canvas](#canvas)         	     | Project Model Canvas do projeto de componente                                                               | 26/03/2018      |
+| [Reação 2](#reação-2)     	     | Texto de até 250 palavras sobre as aulas com os temas: processos de software e canvas                       | 02/04/2018      |
+| [Mapa mental](#mapa-mental)		 | Mapa mental do projeto para identificar melhor suas componentes                                             | 02/04/2018      |
+| [Reação 3](#reação-3)      		 | Texto de até 250 palavras sobre as aulas com os temas: Testes de usabilidade e iEducar em Caxias            | 09/04/2018      |
+| [Mockups](#mockups)                | Mockups das telas do sistema                     						                                   |        -        |
+| [Reação 4](#reação-4)      		 | Texto de até 250 palavras sobre as aulas com os temas: Novo levantamento iEducar e nova proposta de projeto | 16/04/2018      |
+| [Sail Boat](#sail-boat)    		 | Sail Boat do time                                                                                           | 23/04/2018      |
+| [Reação 5](#reação-5)     	     | Texto de até 250 palavras sobre as aulas com os temas: Começo do projeto e primeira Sprint                  | 23/04/2018      |
+| [Histórias de usuário](#histórias-de-usuário) | Histórias de usuário do projeto                   	   			                                           |        -        |
+| [Reação 9](#reação-9)     	     | Texto de até 250 palavras sobre as aulas com os temas: Testes de Software                                   | 21/05/2018      |
+| [Burndown](#burndown)              | Gráfico burndown do time                        						                                       |        -        |
+| [Tutorial](#tutorial)              | Tutorial de instalação do banco e da aplicação                    						                   |        -        |
+| [Apresentação Final](#apresentacao)| Apresentação final do projeto                    						                   				   |        -        |
+| [Book do Projeto](#book)           | Documentação do projeto e sistema                    						                  			   |        -        |
 
 
 ## Canvas
@@ -84,6 +91,72 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 * Entregar um software eficiente que receba informações do banco de dados e os organize nos relatórios correspondentes
 * O usuário pode se logar e, dependendo do seu nível de permissão, modificar informações.
+
+## Histórias de Usuário
+
+* Como diretor da escola quero cadastrar a quantidade de alunos matriculados em cada modalidade.
+* Como diretor da escola quero cadastrar a quantidade de alunos que consumiram alguma refeição.
+* Como diretor da escola quero cadastrar o total de refeições servidas.
+* Como diretor quero cadastrar as informações sobre o cardápio especificando cada refeição.
+Como secretário quero cadastrar os usuários do sistema, determinando o nível de permissão de cada um.
+Como secretário quero cadastrar as informações sobre cada escola.
+Como secretário quero cadastrar o estoque de alimentos.
+Como secretário quero gerar um relatório com todos os alimentos cadastrados.
+Como secretário quero quando necessário realizar o remanejamento dos alimentos, cadastrando informações sobre os alimentos, o mês, o motivo, a escola de origem e a escola de destino.
+Como secretário quero gerar um relatório para cada mês contendo todas as informações sobre os alimentos, cardápio, estoque e remanejamento.
+Como secretário, diretor ou funcionário quero visualizar as informações sobre os alimentos.
+Como secretário, diretor ou funcionário quero visualizar as informações sobre cardápio.
+Como secretário, diretor ou funcionário quero visualizar as informações sobre estoque e remanejamento.
+
+## Burndown
+
+[![Burndown](https://docs.google.com/uc?id=1xNSNyGCALVXi_mk4rizh7atAC7t9eBNm "Gráfico Burndown")][burndown-link]
+
+[burndown-link]: https://docs.google.com/spreadsheets/d/1RZ-dSVL3dmDgjTNioTbuQIvhdP8jxWOS3MIwLdKr-p4/edit?usp=sharing
+
+## Tutorial
+
+Inicialmente precisamos fazer o download dos seguintes programas: 
+
+Xampp (versão 5.6.8):
+
+* [Windows](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.8/xampp-win32-5.6.8-0-VC11-installer.exe/download) 
+* [Linux](https://sourceforge.net/projects/xampp/files/XAMPP%20Linux/5.6.8/) 
+ 
+MySQL Workbench 6.3: 
+
+* [Windows](https://dev.mysql.com/get/Downloads/MySQLGUITools/mysql-workbench-community-6.3.10-winx64.msi) 
+* [Linux](https://dev.mysql.com/downloads/workbench/)
+ 
+ 
+Para instalar o xampp e o MySQL Workbench é só ir avançando mesmo, não tem segredo. 
+ 
+### Fazendo a conexão 
+ 
+Ao iniciar o Xampp é só clicar em start ao lado de MySQL, se der certo embaixo vai aparecer escrito: 
+
+`03:08:29  [mysql]  Attempting to start MySQL app... `
+`03:08:29  [mysql]  Status change detected: running `
+
+Se você estiver com o SQL Server instalado, ou com algum programa que usa a porta 3306 provavelmente vai dar erro, para resolver isso basta desinstalar o SQL Server. Se mesmo assim não der certo dá para mudar a porta, aí é só seguir esse [vídeo](https://www.youtube.com/watch?v=gVWVTsTPxRk). 
+
+Agora  abra  o MySQL  Workbench,  na  tela  principal  está  escrito  MySQL Connections  clique  no  botão  que  tem  o  sinal  de  mais,  coloca  qualquer  nome  lá  em Connection Name e dá OK. 
+
+Vai  abrir  uma  Query,  aí  é  só  copiar  o  script  do  [merenda.sql](https://drive.google.com/file/d/1cXgkO6giS3Y-NlGOZyjuIGtFnGpwe5mV/view?usp=sharing) e colar e em seguida clica no primeiro botão que tem um sinal de raio. Do lado esquerdo, lá embaixo vai tá escrito SCHEMAS e do lado tem um sinal de atualização, clica nesse sinal e se tudo der certo vai aparecer escrito o nome do banco (mydb) nesse lugar. 
+
+Vamos precisar fazer o download do [executável](https://drive.google.com/file/d/1ez6obksZNC8xX5N5m46riCxuCwn1Jaw1/view?usp=sharing) do projeto ou do [projeto](https://github.com/luisfcosta2015/FES-UFRJ/tree/LoremIpsum) em si no repositório no Github gerando o executável com o Netbeans. 
+
+Caso baixe diretamente o executável, é  só  extrair  o  arquivo  e executar  o  arquivo Merenda_escolar.jar,  para  obter sucesso na execução é necessário ter o JRE instalado em seu computador. 
+
+Ao  executar  é  exibido  a  tela  de  login, se  tudo  estiver  correto no  canto  inferior esquerdo aparecerá escrito em verde a mensagem: “Conectado” e em seguida usamos o usuário  admin  e  a  senha  admin  para  logar  no sistema. Caso  apareça escrito “Não Conectado” em vermelho quer dizer que não está conectado ao banco, para resolver isso desinstalamos todos os programas e instalamos novamente repetindo todos os passos aqui descritos. 
+
+## Apresentação
+
+[Apresentação final](https://docs.google.com/presentation/d/1qMGkzB235TxGO1BeBsf4M7hZ2EC2T3QRgm-EDCmjYDI/edit?usp=sharing) do projeto do time Lorem Ipsum.
+
+## Book
+
+[Book](https://docs.google.com/document/d/1fTngUel4oZLaOrvGYeMKKGzeaTygDakK9elIKPq254k/edit?usp=sharing) do projeto final do time Lorem Ipsum.
 
 ## Reações às aulas
 
@@ -136,20 +209,10 @@ Outro ponto importante que foi passado durante esse período foram as instruçõ
 
 Com o início da Sprint o grupo encontrou dificuldades em achar seu ritmo e dedicar o tempo necessário à realização das tarefas iniciais. Parte disso ocorreu por causa de tentativas mal sucedidas de instalação e configuração do ambiente de desenvolvimento. Isso também ocorreu por conta da má distribuição de tarefas. No começo da sprint não foram definidas quais tarefas seriam realizadas por quais membros e isso prejudicou a produtividade da equipe. Assim, as tarefas não foram executadas até o momento e não há mais o tempo necessário para a realização de todas elas.
 
-## Pomodoro
+### Reação 9
 
-Método utilizado para dividir tarefas em parcelas pequenas de tempo, aumentando produtividade entre períodos de trabalho com intervalos de descanso.
+Testes constituem uma parte essencial do desenvolvimento de software e tem como objetivo revelar falhas no projeto para que estas sejam corrigidas de modo que o produto final atinja a qualidade desejada. Os testes constituem aproximadamente 50% de todo o esforço e tempo de trabalho durante o desenvolvimento de um projeto.
 
-Para tarefa a ser realizada com o pomodoro, será realizado a Database, que tem sido um obstaculo para o resto do desenvolvimento para conseguir aliviar esta parte que tem sido mais difícil para o grupo.
+Existem diferentes abordagens para se atacar o problema do teste de software. Entre as principais estão: testes de unidade, integração, validação e sistema. Nos testes de unidade o foco se encontra nos componentes individuais do sistema. Nos testes de integração, o foco está na correção da integração dos componentes. Já nos testes de validação, o foco reside na verificação do atendimento dos requisitos. Finalmente, nos testes de sistema o foco está no funcionamento correto da combinação do software com os outros elementos do sistema, tais como hardware, pessoas e dados.
 
-começar o uso do dos frameworks de teste testng ou JUnit.
-
-5\30
-
-conseguimos avançar com o projeto e principalmente resolver dificuldades com o banco de dados para começar na proxima sprint com as implementaçao e iniciar os testes.
-A confraternização dos grupos foi beneficial para todos. Minha impresão hoje foi que tivemos um nivel maior de produtividade com a divisão do trabalho em pequenos periodos com o metodo pomodoro e com a ajuda de outros grupos.
-
-
-##Relatório sobre sprints finais do trabalho
-
-Com duas semanas para fechar o projeto, falta a integração do banco de dados ao sistema do cardápio, seguido pela implementação de todas as chamadas de funções no código que utilizam o banco. Por ultimo falta a documentação do código, junto com os testes a serem aplicados assim como os casos de usos.
+Como as possibilidades de entrada de testes crescem exponencialmente, é importante saber até quando aplicar testes ao sistema. Existem basicamente duas possibilidades ou critérios de finalização de testes: os testes param (nesse caso, é preciso determinar quando eles param); os testes não param (nesse caso, é preciso determinar transferência da incubência de testes). Se os testes param em algum momento, podem ser usados modelos matemáticos para determinar o momento de parada (modelar falhas como função do tempo de execução). Se os testes não param, apenas ocorrem transferências da responsabilidade de testar, do desenvolvedor para o usuário, por exemplo.
