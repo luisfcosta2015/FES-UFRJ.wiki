@@ -48,14 +48,29 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 - **Atributo**: é um campo de uma tabela do BD. Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar uma lista de atributos a partir de uma lista de **parâmetros de consulta**. Exemplo: retornar nome, idade e turma de um aluno a partir do número de matrícula.
 
 ## Banco de Dados
-Optamos por utilizar o clássico MySQL juntamente com a ferramenta gráfica MySQK Workbench, para facilitar a interação com e visualização das tabelas. Antes de mais nada, criamos um breve tutorial de como instalar o bando de dados para Linux [aqui](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/serverSQL.md)
+Optamos por utilizar o clássico MySQL juntamente com a ferramenta gráfica MySQK Workbench, para facilitar a interação com e visualização das tabelas. Antes de mais nada, criamos um breve tutorial de como instalar o bando de dados para Linux [aqui](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/serverSQL.md).
 ### Mini-Minimundo
 Nosso banco de dados é bem simples e modela os elementos básicos de um colégio, como alunos, turmas, provas, presenças e professores, bem como suas relações. Abaixo constam os modelos conceitual (entidade e relacionamento), relacional (lógico, com a visão das tabelas) e físico (script de criação das tabelas e população do banco).
 
+**OBS.**: nossa ideia inicial da estrutura do banco **não** satisfaz o mínimo necessário para se gerar um relatório (boletim, por exemplo, faltavam algumas informações como **semestre**, **notas**, etc.) decentemente. Por conta disso, criamos um novo mini-banco sem formalidade nenhuma para fins de teste de resultados do software
+ 
 |  Modelo | Link  |
 |:---:|:---:|
 | Conceitual | [ER](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/ER.jpg) |
-| Relacional | [Lógico](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/TABREL.jpeg) | Físico | [Script](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/criarBanco.md) |
+| Relacional | [Lógico](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/TABREL.jpeg) | Físico 1 | [Script](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/criarBanco.md) |
+| Físico 2 | [Script](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/criarBanco(2%C2%AAVersao).md)
+
+### Consultas
+Realizamos, também, algumas [consultas](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/Consultas.md) teste para termos noção da profundidade das informações do banco. 
+
+### Conectar Java ao BD
+Beleza, agora que temos um banco criado, precisamos utilizá-lo em alguma aplicação, que no caso é uma aplicação Java. Um [tutorial](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/conectarJavaBD.md) ensinando os procedimentos foi feito. Nele, há também um exemplo de consulta feita que é retornada em um **result set**.
+
+### Result Set
+Result Set é o tipo de estrutura retornada quando realizamos uma consulta a algum banco de dados em Java. [Documentamos](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/conectarJavaBD.md) como utilizá-lo.
+
+Maravilha! Agora temos um banco pronto para uso. Mas como nós fizemos o uso dele para nossa aplicação?
+
 
 
 ## Sprints
