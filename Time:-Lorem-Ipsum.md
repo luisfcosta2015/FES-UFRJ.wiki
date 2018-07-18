@@ -94,23 +94,24 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 ## Histórias de Usuário
 
-* Como diretor da escola quero cadastrar a quantidade de alunos matriculados em cada modalidade.
-* Como diretor da escola quero cadastrar a quantidade de alunos que consumiram alguma refeição.
-* Como diretor da escola quero cadastrar o total de refeições servidas.
-* Como diretor quero cadastrar as informações sobre o cardápio especificando cada refeição.
-Como secretário quero cadastrar os usuários do sistema, determinando o nível de permissão de cada um.
-Como secretário quero cadastrar as informações sobre cada escola.
-Como secretário quero cadastrar o estoque de alimentos.
-Como secretário quero gerar um relatório com todos os alimentos cadastrados.
-Como secretário quero quando necessário realizar o remanejamento dos alimentos, cadastrando informações sobre os alimentos, o mês, o motivo, a escola de origem e a escola de destino.
-Como secretário quero gerar um relatório para cada mês contendo todas as informações sobre os alimentos, cardápio, estoque e remanejamento.
-Como secretário, diretor ou funcionário quero visualizar as informações sobre os alimentos.
-Como secretário, diretor ou funcionário quero visualizar as informações sobre cardápio.
-Como secretário, diretor ou funcionário quero visualizar as informações sobre estoque e remanejamento.
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Como diretor da escola quero cadastrar a quantidade de alunos matriculados em cada modalidade.																						 |
+| Como diretor da escola quero cadastrar a quantidade de alunos que consumiram alguma refeição.																							 |
+| Como diretor da escola quero cadastrar o total de refeições servidas.																													 |
+| Como diretor quero cadastrar as informações sobre o cardápio especificando cada refeição.																								 |
+| Como secretário quero cadastrar os usuários do sistema, determinando o nível de permissão de cada um.																					 |
+| Como secretário quero cadastrar as informações sobre cada escola.																														 |
+| Como secretário quero cadastrar o estoque de alimentos.																																 |
+| Como secretário quero gerar um relatório com todos os alimentos cadastrados.																											 |
+| Como secretário quero quando necessário realizar o remanejamento dos alimentos, cadastrando informações sobre os alimentos, o mês, o motivo, a escola de origem e a escola de destino. |
+| Como secretário quero gerar um relatório para cada mês contendo todas as informações sobre os alimentos, cardápio, estoque e remanejamento.											 |
+| Como secretário, diretor ou funcionário quero visualizar as informações sobre os alimentos.																							 |
+| Como secretário, diretor ou funcionário quero visualizar as informações sobre cardápio.																								 |
+| Como secretário, diretor ou funcionário quero visualizar as informações sobre estoque e remanejamento.																				 |
 
 ## Burndown
 
-[![Burndown](https://docs.google.com/uc?id=1xNSNyGCALVXi_mk4rizh7atAC7t9eBNm "Gráfico Burndown")][burndown-link]
+[![Burndown](https://docs.google.com/uc?id=1DlFpBPbrE38pRCgEBf7JXnlEcwvpTYjL "Gráfico Burndown")][burndown-link]
 
 [burndown-link]: https://docs.google.com/spreadsheets/d/1RZ-dSVL3dmDgjTNioTbuQIvhdP8jxWOS3MIwLdKr-p4/edit?usp=sharing
 
@@ -136,6 +137,7 @@ Para instalar o xampp e o MySQL Workbench é só ir avançando mesmo, não tem s
 Ao iniciar o Xampp é só clicar em start ao lado de MySQL, se der certo embaixo vai aparecer escrito: 
 
 `03:08:29  [mysql]  Attempting to start MySQL app... `
+
 `03:08:29  [mysql]  Status change detected: running `
 
 Se você estiver com o SQL Server instalado, ou com algum programa que usa a porta 3306 provavelmente vai dar erro, para resolver isso basta desinstalar o SQL Server. Se mesmo assim não der certo dá para mudar a porta, aí é só seguir esse [vídeo](https://www.youtube.com/watch?v=gVWVTsTPxRk). 
