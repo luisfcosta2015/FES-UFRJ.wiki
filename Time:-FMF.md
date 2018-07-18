@@ -75,6 +75,12 @@ Result Set é o tipo de estrutura retornada quando realizamos uma consulta a alg
 Maravilha! Agora temos um banco pronto para uso. Mas como nós fizemos o uso dele para nossa aplicação?
 Como citado anteriormente, fazemos uso de um arquivo de consulta. Primeiramente, nós [abrimos](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/leituraArquivosJava.md) o arquivo e fazemos um tratamento de String em Java. Mas se os arquivos de consulta são feito previamente, como o **Usuário Final** teria a liberdade de escolher os parâmetros da consulta? [Aqui](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/sintaxeArquivoConsulta.md) é explicado como resolvemos isso.
 
+## Gerando relatório
+Inicialmente, tentamos gerar o PDF utilizando a biblioteca **[PDF Writer]**(https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/Configura%C3%A7%C3%B5es%20do%20Relat%C3%B3rio.md), mas encontramos uma documentação extensa, complexa e nada amigável. Portanto, após apanhar bastante, resolvemos usar o clássico HTML como *front-end* da aplicação. 
+
+
+[Aqui](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/Relat%C3%B3rio%20heyReport.pdf) é explicado o passo a passo de alguns fluxos de execução do software.
+
 
 
 ## Sprints
