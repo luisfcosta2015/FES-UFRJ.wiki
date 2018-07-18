@@ -38,7 +38,10 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 - **Especialista em BD**
     - Responsável por criar a lista de **atributos**
     - Para cada **modelo**, listará aso**atributos** necessárias para realizar tal consulta
-    - Para cada **modelo** criará um arquivo que contenha a consulta em SQL que pega os **atributos** necessários para retornar o valor específico da consulta 
+    - Para cada **modelo** criará um arquivo que contenha a consulta em SQL que pega os **atributos** necessários para retornar o valor específico da consulta
+- **Designer**
+    - Responsável por gerar templates HTML dos modelos existentes
+    - Para cada modelo, vários templates podem ser criados 
 
 ### Glossário
 - **Modelo de relatório**: Como a ferramenta pode gerar vários tipos de relatórios diferentes, cada um deles será um modelo de relatório, ex: "Boletim", "Lista de Presença"...
