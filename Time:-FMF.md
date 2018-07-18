@@ -57,7 +57,8 @@ Nosso banco de dados é bem simples e modela os elementos básicos de um colégi
 |  Modelo | Link  |
 |:---:|:---:|
 | Conceitual | [ER](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/ER.jpg) |
-| Relacional | [Lógico](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/TABREL.jpeg) | Físico 1 | [Script](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/criarBanco.md)|
+| Relacional | [Lógico](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/TABREL.jpeg)|
+| Físico 1 | [Script](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/criarBanco.md)|
 | Físico 2 | [Script](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/criarBanco(2%C2%AAVersao).md)
 
 ### Consultas
