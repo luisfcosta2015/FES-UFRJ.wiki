@@ -94,7 +94,7 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 ## Histórias de Usuário
 
-|[]()|
+| Histórias 																																											 |
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Como diretor da escola quero cadastrar a quantidade de alunos matriculados em cada modalidade.																						 |
 | Como diretor da escola quero cadastrar a quantidade de alunos que consumiram alguma refeição.																							 |
