@@ -36,9 +36,9 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
     - Escolhe um atributo e o posiciona no relatório.
     - Visualiza a lista de **informações** que será requerida ao usuário final para este modelo de relatório. 
 - **Especialista em BD**
-    - Responsável por criar a lista de **atributos**.
-    - Para cada **modelo**, listará aso**atributos** necessárias para realizar tal consulta.
-    - Para cada **modelo** criará um arquivo que contenha a consulta em SQL que pega os **atributos** necessários para retornar o valor específico da consulta.
+    - Responsável por criar um **arquivo de consulta**.
+    - Para cada **modelo**, criará um **arquivo de consulta** necessário para realizá-la.
+    - Para cada **modelo** criará um arquivo que contenha a consulta em SQL que pega os **atributos**, a partir do **arquivo de consulta**, necessários para retornar o valor específico da consulta.
 - **Designer**
     - Responsável por gerar templates HTML dos modelos existentes.
     - Para cada modelo, vários templates podem ser criados.
@@ -48,11 +48,11 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 - **Atributo**: é um campo de uma tabela do BD. Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar uma lista de atributos a partir de uma lista de **parâmetros de consulta**. Exemplo: retornar nome, idade e turma de um aluno a partir do número de matrícula.
 
 ## Banco de Dados
-Optamos por utilizar o clássico MySQL juntamente com a ferramenta gráfica MySQK Workbench, para facilitar a interação com e visualização das tabelas. Antes de mais nada, criamos um breve tutorial de como instalar o bando de dados para Linux [aqui](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/serverSQL.md).
+Optamos por utilizar o clássico MySQL juntamente com a ferramenta gráfica MySQK Workbench, para facilitar a interação com e visualização das tabelas. Antes de mais nada, criamos um breve tutorial de como instalar o banco de dados para Linux [aqui](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/serverSQL.md).
 ### Mini-Minimundo
-Nosso banco de dados é bem simples e modela os elementos básicos de um colégio, como alunos, turmas, provas, presenças e professores, bem como suas relações. Abaixo constam os modelos conceitual (entidade e relacionamento), relacional (lógico, com a visão das tabelas) e físico (script de criação das tabelas e população do banco).
+Nosso banco de dados é bem simples e modela os elementos básicos de um colégio, como alunos, turmas, provas, presenças e professores, bem como suas relações. Abaixo constam os modelos **conceitual** (entidade e relacionamento), **relacional** (lógico, com a visão das tabelas) e **físico** (script de criação das tabelas e população do banco).
 
-**OBS.**: nossa ideia inicial da estrutura do banco **não** satisfaz o mínimo necessário para se gerar um relatório (boletim, por exemplo, faltavam algumas informações como **semestre**, **notas**, etc.) decentemente. Por conta disso, criamos um novo mini-banco sem formalidade nenhuma para fins de teste de resultados do software
+**OBS.**: nossa ideia inicial da estrutura do banco **não** satisfaz o mínimo necessário para se gerar um relatório (boletim, por exemplo, faltavam algumas informações como **semestre**, **notas**, etc.) decentemente. Por conta disso, criamos um novo mini-banco sem formalidade nenhuma para fins de teste de resultados do software.
  
 |  Modelo | Link  |
 |:---:|:---:|
@@ -62,6 +62,7 @@ Nosso banco de dados é bem simples e modela os elementos básicos de um colégi
 
 ### Consultas
 Realizamos, também, algumas [consultas](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/Consultas.md) teste para termos noção da profundidade das informações do banco. 
+**OBS.**: novas [consultas](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/Consultas(2%C2%AAVersao).md) foram realizadas com o novo banco.
 
 ### Conectar Java ao BD
 Beleza, agora que temos um banco criado, precisamos utilizá-lo em alguma aplicação, que no caso é uma aplicação Java. Um [tutorial](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/conectarJavaBD.md) ensinando os procedimentos foi feito. Nele, há também um exemplo de consulta feita que é retornada em um **result set**.
@@ -70,6 +71,7 @@ Beleza, agora que temos um banco criado, precisamos utilizá-lo em alguma aplica
 Result Set é o tipo de estrutura retornada quando realizamos uma consulta a algum banco de dados em Java. [Documentamos](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/conectarJavaBD.md) como utilizá-lo.
 
 Maravilha! Agora temos um banco pronto para uso. Mas como nós fizemos o uso dele para nossa aplicação?
+Como citado anteriormente, fazemos uso de um arquivo de consulta. Primeiramente, nós [abrimos](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/leituraArquivosJava.md) o arquivo e fazemos um tratamento de String em Java. Mas se os arquivos de consulta são feito previamente, como o **Usuário Final** teria a liberdade de escolher os parâmetros da consulta? [Aqui](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/sintaxeArquivoConsulta.md) é explicado como resolvemos isso.
 
 
 
