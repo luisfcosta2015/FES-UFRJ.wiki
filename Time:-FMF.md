@@ -4,7 +4,7 @@ A equipe FMF (Fundação Mábio Farinho), popularmente conhecida como Mábio Far
 
 ### Integrantes do time
 
-Lucas Rampazzo, Matheus Panno, Lucca Martins Félix e Thiago Henrique Coelho
+Lucas Rampazzo, Matheus Panno, Lucca Martins Félix e Thiago Henrique Coelho.
 
 ### Objetivo
 
@@ -24,33 +24,33 @@ Permitir a customização de relatórios (fonte, layout, etc) criados pela plata
 ## Como funcionará a nossa ferramenta:
 ### Visão inicial:
 - Produzir uma ferramenta capaz de gerar relatórios a partir de um banco de dados.
-- Personalizar os relatórios de acordo com o desejo do usuário
-- Tornar a ferramenta flexível para acessar e gerar relatórios a partir de qualquer banco de dados
+- Personalizar os relatórios de acordo com o desejo do usuário.
+- Tornar a ferramenta flexível para acessar e gerar relatórios a partir de qualquer banco de dados.
         
 ### Usuários da ferramenta
 - **Usuário Final**
-    - Escolhe um **modelo de relatório** preenche a lista de **informações** requeridas para este modelo escolhido e recebe uma visualização ou gera o arquivo pdf deste relatório
+    - Escolhe um **modelo de relatório** preenche a lista de **informações** requeridas para este modelo escolhido e recebe uma visualização ou gera o arquivo pdf deste relatório.
 - **Modelador de relatórios**
-    - Cria um **modelo de relatório** ou seleciona um para editar
-    - Tem acesso a uma lista completa com todos os **atributos** disponíveis
-    - Escolhe um atributo e o posiciona no relatório
-    - Visualiza a lista de **informações** que será requerida ao usuário final para este modelo de relatório 
+    - Cria um **modelo de relatório** ou seleciona um para editar.
+    - Tem acesso a uma lista completa com todos os **atributos** disponíveis.
+    - Escolhe um atributo e o posiciona no relatório.
+    - Visualiza a lista de **informações** que será requerida ao usuário final para este modelo de relatório. 
 - **Especialista em BD**
-    - Responsável por criar a lista de **atributos**
-    - Para cada **modelo**, listará aso**atributos** necessárias para realizar tal consulta
-    - Para cada **modelo** criará um arquivo que contenha a consulta em SQL que pega os **atributos** necessários para retornar o valor específico da consulta
+    - Responsável por criar a lista de **atributos**.
+    - Para cada **modelo**, listará aso**atributos** necessárias para realizar tal consulta.
+    - Para cada **modelo** criará um arquivo que contenha a consulta em SQL que pega os **atributos** necessários para retornar o valor específico da consulta.
 - **Designer**
-    - Responsável por gerar templates HTML dos modelos existentes
-    - Para cada modelo, vários templates podem ser criados 
+    - Responsável por gerar templates HTML dos modelos existentes.
+    - Para cada modelo, vários templates podem ser criados.
 
 ### Glossário
-- **Modelo de relatório**: Como a ferramenta pode gerar vários tipos de relatórios diferentes, cada um deles será um modelo de relatório, ex: "Boletim", "Lista de Presença"...
+- **Modelo de relatório**: Como a ferramenta pode gerar vários tipos de relatórios diferentes, cada um deles será um modelo de relatório, ex: "Boletim", "Lista de Presença", etc.
 - **Atributo**: é um campo de uma tabela do BD. Na prática, o especialista em banco de dados irá criar um arquivo de consulta, onde ele promete retornar uma lista de atributos a partir de uma lista de **parâmetros de consulta**. Exemplo: retornar nome, idade e turma de um aluno a partir do número de matrícula.
 
 ## Banco de Dados
 Optamos por utilizar o clássico MySQL juntamente com a ferramenta gráfica MySQK Workbench, para facilitar a interação com e visualização das tabelas. Antes de mais nada, criamos um breve tutorial de como instalar o bando de dados para Linux [aqui](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/serverSQL.md)
 ### Mini-Minimundo
-Nosso banco de dados é bem simples e modela os elementos básicos de um colégio, como alunos, turmas, provas, presenças e professores, bem como suas relações. Abaixo constam os modelos conceitual (entidade e relacionamento), relacional (lógico, com a visão das tabelas) e físico (script de criação das tabelas e população do banco)
+Nosso banco de dados é bem simples e modela os elementos básicos de um colégio, como alunos, turmas, provas, presenças e professores, bem como suas relações. Abaixo constam os modelos conceitual (entidade e relacionamento), relacional (lógico, com a visão das tabelas) e físico (script de criação das tabelas e população do banco).
 
 |  Modelo | Link  |
 |:---:|:---:|
