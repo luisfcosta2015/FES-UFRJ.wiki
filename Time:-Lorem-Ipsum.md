@@ -94,6 +94,7 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 ## Histórias de Usuário
 
+|                                                        																																 |
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Como diretor da escola quero cadastrar a quantidade de alunos matriculados em cada modalidade.																						 |
 | Como diretor da escola quero cadastrar a quantidade de alunos que consumiram alguma refeição.																							 |
@@ -119,15 +120,9 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 Inicialmente precisamos fazer o download dos seguintes programas: 
 
-Xampp (versão 5.6.8):
-
-* [Windows](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.8/xampp-win32-5.6.8-0-VC11-installer.exe/download) 
-* [Linux](https://sourceforge.net/projects/xampp/files/XAMPP%20Linux/5.6.8/) 
+Xampp (versão 5.6.8): [Windows](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.8/xampp-win32-5.6.8-0-VC11-installer.exe/download), [Linux](https://sourceforge.net/projects/xampp/files/XAMPP%20Linux/5.6.8/) 
  
-MySQL Workbench 6.3: 
-
-* [Windows](https://dev.mysql.com/get/Downloads/MySQLGUITools/mysql-workbench-community-6.3.10-winx64.msi) 
-* [Linux](https://dev.mysql.com/downloads/workbench/)
+MySQL Workbench 6.3: [Windows](https://dev.mysql.com/get/Downloads/MySQLGUITools/mysql-workbench-community-6.3.10-winx64.msi), [Linux](https://dev.mysql.com/downloads/workbench/)
  
  
 Para instalar o xampp e o MySQL Workbench é só ir avançando mesmo, não tem segredo. 
