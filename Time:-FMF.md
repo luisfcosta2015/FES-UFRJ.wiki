@@ -100,6 +100,31 @@ Inicialmente, tentamos gerar o PDF utilizando a biblioteca **[PDF Writer](https:
 
 ![](https://image.ibb.co/dJwJvd/Sprint_Review_2_gr_fico.png)
 
+## Sailboat
+Como conclusão, resolvemos realizar a retrospectiva do barco à vela.
+![](https://image.ibb.co/cVF83d/Sail_Boat_Exercise_Sailboat_Retrospective_luis_goncalves.png)
+
+- **Riscos**
+    - **Não rodar algo efetivamente**: uma semana antes da entrega do projeto, nosso software ainda não estava integrado, apesar de os componentes estarem devidamente funcionais e testados, mas a impressão que passa se não houver algo rodando efetivamente é que nada foi feito.
+
+- **Âncoras**
+    - **Desmotivação**: com o pouco tempo de desenvolvimento que tínhamos, perdê-lo tentando entender bibliotecas muitas vezes complexas era muito desmotivador. 
+    - **Ferramentas novas**: por mais que a documentação de alguma ferramenta estivesse clara, nada é como ter prática de como utilizá-la.
+    **Arq Comp e BD**: as disciplinas de Arquitetura de Computadores e Banco de Dados possuem uma carga de trabalho muito elevada, requerendo atenção semanal obrigatória, fazendo com que perdêssemos diversas sprints. Compensamos algumas juntando o backlog de duas em uma única sprint.
+
+- **Ventos a favor**
+    - **Luis**: nos ajudou profundamente com suas motivações em momentos de desmotivações, se mostrou bastante flexível perante a impasses encontrados pelo grupo e ministrou muito bem o ensino do conteúdo dos métodos ágeis.
+    - **Competitividade e colaboração**: consultar as *wikis* ou até mesmo pessoalmente outros grupos (fator colaboração) nos deu um norte quando estávamos perdido. Além disso, quando nos sentimos "deixados para trás" no quesito desenvolvimento, o fator competitividade foi crucial para que pudéssemos dar andamento ao projeto.
+    - **Brainstorm de protótipos**: sem dúvida foi o maior momento de produção da equipe, quando percebemos que nos comunicar através de simulações de fluxo de execução com a explicitação do usuário facilitou o entendimento do problema pela equipe.
+
+- **Objetivos**
+Nosso objetivo é único e claro: fornecer um software funcional que atendesse às necessidades das escolas públicas. Para isso, organizamos, em ordem temporal, os 3 objetivos que tivemos ao longo do processo, além da descrição do porquê resolvemos abandoná-lo ou adotá-lo.
+    -**iReport secundário**: abandonamos rapidamente este objetivo, já que o iReport é um software bem sofisticado e desenvolvido por uma equipe profissional fortemente dedicada.
+    -**Gerar relatórios**: abandonamos este por conta do tempo e não falta de conhecimento, pois com a estratégia do HTML, para gerar uma lista de presença, por exemplo, precisaríamos gerar HTML dinamicamente, o que era inviável para a situação.
+    -**Gerar um boletim**: por fim, nos conformamos em gerar um boletim, cuja estrutura HTML é estática, isto é, uma quantidade fixa de páginas, bastando apenas substituir os parâmetros digitados pelo usuário, mas a estrutura do relatório em si é pré-definida.
+
+
+
 
 ### Sprint 3
 ## Burndown
