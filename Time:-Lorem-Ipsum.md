@@ -94,7 +94,7 @@ Desenvolver um sistema de gerenciamento de merendas para substituir as planilhas
 
 ## Histórias de Usuário
 
-| Como diretor da escola quero cadastrar a quantidade de alunos matriculados em cada modalidade.																						 |
+| <span style="font-weight:normal">Como diretor da escola quero cadastrar a quantidade de alunos matriculados em cada modalidade.</span>  												 |
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Como diretor da escola quero cadastrar a quantidade de alunos que consumiram alguma refeição.																							 |
 | Como diretor da escola quero cadastrar o total de refeições servidas.																													 |
