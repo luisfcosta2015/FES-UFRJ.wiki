@@ -83,7 +83,7 @@ Inicialmente, tentamos gerar o PDF utilizando a biblioteca **[PDF Writer](https:
 
 ## Ferramentas
 ### Comunicação
-Como plataforma principal de comunicação, utilizamos o discord ![](https://image.ibb.co/c54VJd/social_media_discord_128.png)
+Como plataforma principal de comunicação, utilizamos o discord ![](https://image.ibb.co/bH5sWy/social_media_discord_128.png)
 
 
 
