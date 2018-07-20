@@ -114,6 +114,15 @@ Nosso objetivo é único e claro: fornecer um software funcional que atendesse �
     - **Gerar um boletim**: por fim, nos conformamos em gerar um boletim, cuja estrutura HTML é estática, isto é, uma quantidade fixa de páginas, bastando apenas substituir os parâmetros digitados pelo usuário, mas a estrutura do relatório em si é pré-definida.
 
 
+## Testes
+
+### Testes de Unidade
+Foram feitos testes em JUnit para os métodos das classes modelo.
+Para tornar possível o teste de métodos privados, nós criamos métodos públicos específicos para teste (com essa especificação declarada em seu nome, inclusive), que tinham como única funcionalidade retornar os métodos privados.
+![](https://image.ibb.co/iiaXEJ/tst.png)
+
+### Testes de Integração
+Os testes de integração foram feitos ao longo de todo o desenvolvimento do projeto, sendo intensificado após sua conclusão.
 
 ## Sprints
 
