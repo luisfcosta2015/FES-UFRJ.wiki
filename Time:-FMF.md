@@ -86,7 +86,7 @@ Inicialmente, tentamos gerar o PDF utilizando a biblioteca **[PDF Writer](https:
 Para marcar nossas reuniões, fazer comentários sobre o projeto, comentar sobre a aula, etc, utilizamos o Telegram ![](https://image.ibb.co/g9pY4J/68747470733a2f2f696d6167652e6962622e636f2f6341714379642f315f625f555f5662745f574a5a4b45474b534e62706a323766672e706e67.png), mas realizamos nossas reuniões efetivamente no Discord ![](https://image.ibb.co/bH5sWy/social_media_discord_128.png). Lá as sprints eram realizadas, algumas vezes usufruindo do recurso de compartilhamento de tela para não haver falhas de comunicação e, no Trello ![](https://image.ibb.co/k9ohyd/44042585718_0e6a837d5b63fd1cfc07_512.png) guardávamos nosso sprint backlog.
 
 ### Desenvolvimento
-A linguagem utilizada foi Java ![](https://image.ibb.co/izAvJd/java_625.jpg) (além de bibliotecas gráficas como JavaFX) com a IDE NetBeans ![](https://image.ibb.co/e7vjBy/capa.jpg) e, para o nosso banco de dados, utilizamos o clássico MySQL e MySQL Workbench ![](https://image.ibb.co/jn0HWy/mysql_logos.gif)
+A linguagem utilizada foi Java ![](https://image.ibb.co/izAvJd/java_625.jpg) (além de bibliotecas gráficas como JavaFX) com a IDE NetBeans ![](https://image.ibb.co/e7vjBy/capa.jpg) e, para o nosso banco de dados, utilizamos o clássico MySQL e MySQL Workbench ![](https://image.ibb.co/jn0HWy/mysql_logos.gif). E, por fim, a ferramenta **wkhtmltopdf** foi crucial para que conseguíssemos converter templates HTML para o formato final PDF.
 
 ## Sailboat
 Como conclusão, resolvemos realizar a retrospectiva do barco à vela.
