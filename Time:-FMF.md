@@ -123,7 +123,7 @@ Para tornar possível o teste de métodos privados, nós criamos métodos públi
 ![](https://image.ibb.co/iiaXEJ/tst.png)
 
 ### Testes de Integração
-Os testes de integração foram feitos ao longo de todo o desenvolvimento do projeto, sendo intensificado após sua conclusão.
+Os testes de integração foram feitos ao longo de todo o desenvolvimento do projeto, sendo intensificados após sua conclusão.
 
 ## Sprints
 
