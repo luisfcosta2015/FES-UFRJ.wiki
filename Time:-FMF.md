@@ -81,6 +81,10 @@ Inicialmente, tentamos gerar o PDF utilizando a biblioteca **[PDF Writer](https:
 
 [Aqui](https://github.com/luisfcosta2015/FES-UFRJ/blob/FMF/Documenta%C3%A7%C3%A3o/Relat%C3%B3rio%20heyReport.pdf) é explicado o passo a passo de alguns fluxos de execução do software.
 
+## Ferramentas
+### Comunicação
+Como plataforma principal de comunicação, utilizamos o discord ![](https://image.ibb.co/c54VJd/social_media_discord_128.png)
+
 
 
 ## Sprints
