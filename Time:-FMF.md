@@ -119,6 +119,7 @@ Nosso objetivo é único e claro: fornecer um software funcional que atendesse �
 ### Testes de Unidade
 Foram feitos testes em JUnit para os métodos das classes modelo.
 Para tornar possível o teste de métodos privados, nós criamos métodos públicos específicos para teste (com essa especificação declarada em seu nome, inclusive), que tinham como única funcionalidade retornar os métodos privados.
+
 ![](https://image.ibb.co/iiaXEJ/tst.png)
 
 ### Testes de Integração
