@@ -83,26 +83,10 @@ Inicialmente, tentamos gerar o PDF utilizando a biblioteca **[PDF Writer](https:
 
 ## Ferramentas
 ### Comunicação
-Como plataforma principal de comunicação, utilizamos o discord ![](https://image.ibb.co/bH5sWy/social_media_discord_128.png)
+Para marcar nossas reuniões, fazer comentários sobre o projeto, comentar sobre a aula, etc, utilizamos o Telegram ![](https://image.ibb.co/cAqCyd/1_b_U_Vbt_WJZKEGKSNbpj27fg.png), mas realizamos nossas reuniões efetivamente no Discord ![](https://image.ibb.co/bH5sWy/social_media_discord_128.png). Lá as sprints eram realizadas, algumas vezes usufruindo do recurso de compartilhamento de tela para não haver falhas de comunicação e, no Trello ![](https://image.ibb.co/cGESWy/44042585718_0e6a837d5b63fd1cfc07_512.png) guardávamos nosso sprint backlog.
 
-
-
-## Sprints
-
-### Sprint 1
-- Entender o funcionamento de um banco de dados e produzir um banco de dados de teste para ser utilizado durante o desenvolvimento da ferramenta.
-![](https://image.ibb.co/h7OVJn/sprint1.png)
-
-### Sprint 2
-- Entender como tratar o resultado de uma consulta de SQL em Java, leitura de arquivos em Java e como tratar uma requisição em SQL com passagem de parâmetros pelo usuário.
-
-## Relação de pontuação planejada pelo time vs Relação de pontuação real pós-Sprint
-
-![](https://image.ibb.co/c36U1J/Sprint_Review_2.png) 
-
-## Gráfico referente à pontuação real
-
-![](https://image.ibb.co/dJwJvd/Sprint_Review_2_gr_fico.png)
+### Desenvolvimento
+A linguagem utilizada foi Java ![](https://image.ibb.co/fuGPBy/java_625.jpg) (além de bibliotecas gráficas como JavaFX) com a IDE NetBeans ![](https://image.ibb.co/fro4By/capa.jpg) e, para o nosso banco de dados, utilizamos o clássico MySQL e MySQL Workbench ![](https://image.ibb.co/jiz5Jd/mysql_logos.gif)
 
 ## Sailboat
 Como conclusão, resolvemos realizar a retrospectiva do barco à vela.
@@ -131,6 +115,22 @@ Nosso objetivo é único e claro: fornecer um software funcional que atendesse �
 
 
 
+## Sprints
+
+### Sprint 1
+- Entender o funcionamento de um banco de dados e produzir um banco de dados de teste para ser utilizado durante o desenvolvimento da ferramenta.
+![](https://image.ibb.co/h7OVJn/sprint1.png)
+
+### Sprint 2
+- Entender como tratar o resultado de uma consulta de SQL em Java, leitura de arquivos em Java e como tratar uma requisição em SQL com passagem de parâmetros pelo usuário.
+
+## Relação de pontuação planejada pelo time vs Relação de pontuação real pós-Sprint
+
+![](https://image.ibb.co/c36U1J/Sprint_Review_2.png) 
+
+## Gráfico referente à pontuação real
+
+![](https://image.ibb.co/dJwJvd/Sprint_Review_2_gr_fico.png)
 
 ### Sprint 3
 ## Burndown
