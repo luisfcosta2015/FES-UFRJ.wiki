@@ -125,18 +125,6 @@ Para tornar possível o teste de métodos privados, nós criamos métodos públi
 ### Testes de Integração
 Os testes de integração foram feitos ao longo de todo o desenvolvimento do projeto, sendo intensificados após sua conclusão.
 
-## O que falta fazer? (Backlog)
-
-- HTML dinâmico para gerar relatórios com número indefinido de linhas
-- Gerar relatórios com mais de uma página
-- Menu de edição de relatórios
-- Estilizar as telas
-- Melhorar a experiência do usuário sobre como o PDF é entregue
-- Gerar pré visualização do PDF
-- Pré visualizar o template na tela de edição
-- Gerenciamento de seção para as escolas (login, senha)
-- Criar uma tela onde o usuário configure a conexão do banco de dados
-
 ## Sprints
 
 ### Sprint 1
@@ -157,3 +145,15 @@ Os testes de integração foram feitos ao longo de todo o desenvolvimento do pro
 ### Sprint 3
 ## Burndown
 ![](https://image.ibb.co/eXqefd/Sprint3brundown.png)
+
+## O que falta fazer? (Backlog)
+
+- HTML dinâmico para gerar relatórios com número indefinido de linhas
+- Gerar relatórios com mais de uma página
+- Menu de edição de relatórios
+- Estilizar as telas
+- Melhorar a experiência do usuário sobre como o PDF é entregue
+- Gerar pré visualização do PDF
+- Pré visualizar o template na tela de edição
+- Gerenciamento de seção para as escolas (login, senha)
+- Criar uma tela onde o usuário configure a conexão do banco de dados
